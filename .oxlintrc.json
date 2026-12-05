@@ -1,10 +1,17 @@
 {
   "$schema": "./node_modules/oxlint/configuration_schema.json",
   "plugins": ["typescript", "react", "import", "node", "unicorn"],
-  "jsPlugins": ["eslint-plugin-sonarjs", "@shadcn/lint"],
+  "jsPlugins": [
+    "eslint-plugin-sonarjs",
+    "@shadcn/lint",
+    { "name": "design-system", "specifier": "outtrue" }
+  ],
   "settings": {
     "shadcn": {
       "note": "Design rules are in CLAUDE.md. GOTCHAS.md says how to pass a dynamic value and what a new allow entry needs."
+    },
+    "design-system": {
+      "primitives": "src/registry/ui"
     }
   },
   "categories": {
@@ -265,7 +272,28 @@
       }
     ],
     "shadcn/no-inline-styles": "error",
-    "shadcn/no-unknown-classes": "error"
+    "shadcn/no-unknown-classes": "error",
+    "design-system/single-export-default": "error",
+    "design-system/no-duplicate-primitives": "error",
+    "design-system/one-way-imports": [
+      "error",
+      {
+        "layers": [
+          "src/registry",
+          "src/components",
+          "src/examples",
+          "src/routes"
+        ]
+      }
+    ],
+    "design-system/wrapped-libraries": "error",
+    "design-system/classname-passthrough": "error",
+    "design-system/closed-variants": "error",
+    "design-system/icon-button-label": "error",
+    "design-system/no-theme-overrides": "error",
+    "design-system/no-template-classname": "error",
+    "design-system/no-important": "error",
+    "design-system/prefer-shorthand": "error"
   },
   "overrides": [
     {
@@ -284,7 +312,8 @@
       "files": ["src/routes/**"],
       "rules": {
         "import/default": "off",
-        "import/no-duplicates": "off"
+        "import/no-duplicates": "off",
+        "design-system/single-export-default": "off"
       }
     },
     {

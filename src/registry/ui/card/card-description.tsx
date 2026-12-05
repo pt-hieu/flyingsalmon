@@ -6,7 +6,10 @@ import { cardDescriptionVariants } from './classnames'
 import { CardInteractiveContext } from './context'
 import type { CardSlotProps } from './types'
 
-export function CardDescription({ className, ...props }: CardSlotProps) {
+export default function CardDescription({
+  className,
+  ...props
+}: CardSlotProps) {
   const interactive = use(CardInteractiveContext)
 
   return (

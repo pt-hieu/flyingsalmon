@@ -7,7 +7,7 @@ import {
 
 const tripDays = ['Day 1', 'Day 2', 'Day 3', 'Day 4', 'Day 5', 'Day 6', 'Day 7']
 
-export function TimelineStrip() {
+export default function TimelineStrip() {
   return (
     <div className="w-full max-w-md">
       <Timeline orientation={TimelineOrientation.Horizontal}>

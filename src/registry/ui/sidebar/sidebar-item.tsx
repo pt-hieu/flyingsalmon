@@ -17,7 +17,7 @@ import {
 } from './classnames'
 import { SidebarNestContext, SidebarNestItemsContext } from './context'
 import { ownsCurrentMark } from './owns-current-mark'
-import { SidebarNestToggle } from './sidebar-nest-toggle'
+import SidebarNestToggle from './sidebar-nest-toggle'
 import { SidebarLayout } from './types'
 import { useSidebarSharedState } from './use-sidebar'
 import { slottedItem } from './utils'
@@ -27,7 +27,7 @@ export interface SidebarItemProps extends React.ComponentProps<'button'> {
   asChild?: boolean
 }
 
-export function SidebarItem({
+export default function SidebarItem({
   icon,
   asChild = false,
   className,

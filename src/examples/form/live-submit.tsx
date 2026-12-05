@@ -11,7 +11,7 @@ import { Form, FormActions } from '@/registry/ui/form'
 import { Input } from '@/registry/ui/input'
 import { Textarea } from '@/registry/ui/textarea'
 
-export function FormLiveSubmit() {
+export default function FormLiveSubmit() {
   const [saving, setSaving] = useState(false)
   const [savedDestination, setSavedDestination] = useState<string | null>(null)
 

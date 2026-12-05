@@ -13,7 +13,7 @@ import {
   SidebarTrigger,
 } from '@/registry/ui/sidebar'
 
-export function SidebarGroups() {
+export default function SidebarGroups() {
   const [currentKey, setCurrentKey] = useState('itinerary')
 
   function currentProps(key: string) {

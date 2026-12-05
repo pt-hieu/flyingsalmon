@@ -12,7 +12,7 @@ export interface ComboboxChipProps extends React.ComponentProps<'span'> {
   children: string
 }
 
-export function ComboboxChip({
+export default function ComboboxChip({
   onRemove,
   className,
   children,

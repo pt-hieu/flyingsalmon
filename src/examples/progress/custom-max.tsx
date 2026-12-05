@@ -1,6 +1,6 @@
 import { Progress } from '@/registry/ui/progress'
 
-export function ProgressCustomMax() {
+export default function ProgressCustomMax() {
   return (
     <div className="w-full max-w-xs space-y-2">
       <Progress value={5} max={7} label="Planning days" />

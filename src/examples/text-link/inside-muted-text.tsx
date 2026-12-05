@@ -6,7 +6,7 @@ import {
 } from '@/registry/ui/alert'
 import { TextLink } from '@/registry/ui/text-link'
 
-export function TextLinkInsideMutedText() {
+export default function TextLinkInsideMutedText() {
   return (
     <div className="w-full max-w-sm">
       <Alert variant={AlertVariant.Warning} animateOpen={false}>

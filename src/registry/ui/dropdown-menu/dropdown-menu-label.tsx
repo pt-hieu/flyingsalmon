@@ -7,7 +7,7 @@ export interface DropdownMenuLabelProps extends React.ComponentProps<
   typeof DropdownMenuPrimitive.Label
 > {}
 
-export function DropdownMenuLabel({
+export default function DropdownMenuLabel({
   className,
   ...props
 }: DropdownMenuLabelProps) {

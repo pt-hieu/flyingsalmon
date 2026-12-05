@@ -1,6 +1,6 @@
 import { Tabs, TabsContent, TabsList, TabsTrigger } from '@/registry/ui/tabs'
 
-export function TabsDisabledTrigger() {
+export default function TabsDisabledTrigger() {
   return (
     <Tabs defaultValue="itinerary" className="w-full max-w-sm">
       <TabsList>

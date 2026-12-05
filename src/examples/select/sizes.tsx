@@ -1,6 +1,6 @@
 import { Select, SelectItem, SelectSize } from '@/registry/ui/select'
 
-export function SelectSizes() {
+export default function SelectSizes() {
   return (
     <>
       <Select className="w-64" label="Currency" placeholder="Choose a currency">

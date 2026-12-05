@@ -7,7 +7,7 @@ import {
   TimelineTitle,
 } from '@/registry/ui/timeline'
 
-export function TripRoute() {
+export default function TripRoute() {
   return (
     <Timeline>
       <TimelineItem>

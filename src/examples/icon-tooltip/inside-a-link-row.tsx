@@ -29,7 +29,7 @@ const days = [
   },
 ]
 
-export function IconTooltipInsideALinkRow() {
+export default function IconTooltipInsideALinkRow() {
   return (
     <ul className="border-border divide-border w-full max-w-md divide-y overflow-hidden rounded-lg border">
       {days.map((day) => (

@@ -2,7 +2,7 @@ import { useState } from 'react'
 
 import { Pagination } from '@/registry/ui/pagination'
 
-export function PaginationCompact() {
+export default function PaginationCompact() {
   const [page, setPage] = useState(3)
 
   return (

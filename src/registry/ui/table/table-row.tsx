@@ -8,7 +8,7 @@ export interface TableRowProps extends ComponentProps<'tr'> {
   interactive?: boolean
 }
 
-export function TableRow({
+export default function TableRow({
   interactive = false,
   className,
   ...props

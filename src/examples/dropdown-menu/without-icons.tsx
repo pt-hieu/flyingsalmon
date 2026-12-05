@@ -6,7 +6,7 @@ import {
   DropdownMenuTrigger,
 } from '@/registry/ui/dropdown-menu'
 
-export function DropdownMenuWithoutIcons() {
+export default function DropdownMenuWithoutIcons() {
   return (
     <DropdownMenu>
       <DropdownMenuTrigger>

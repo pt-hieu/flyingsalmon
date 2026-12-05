@@ -1,6 +1,6 @@
 import { Stepper } from '@/registry/ui/stepper'
 
-export function StepperDemo() {
+export default function StepperDemo() {
   return (
     <div className="w-full max-w-xs space-y-2">
       <div className="flex items-baseline justify-between text-sm">

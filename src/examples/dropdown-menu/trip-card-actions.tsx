@@ -39,7 +39,7 @@ const initialTrips: Trip[] = [
   { id: 2, name: 'Lisbon long weekend', summary: '3 to 6 Mar, 2 travellers' },
 ]
 
-export function DropdownMenuTripCardActions() {
+export default function DropdownMenuTripCardActions() {
   const [trips, setTrips] = useState(initialTrips)
   const [tripToDelete, setTripToDelete] = useState<Trip | null>(null)
   const [confirmingDelete, setConfirmingDelete] = useState(false)

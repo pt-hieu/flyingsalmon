@@ -46,7 +46,7 @@ export interface ToggleGroupMultipleProps extends ToggleGroupBaseProps {
 
 export type ToggleGroupProps = ToggleGroupSingleProps | ToggleGroupMultipleProps
 
-export function ToggleGroup(props: ToggleGroupProps) {
+export default function ToggleGroup(props: ToggleGroupProps) {
   const { max, ...propsWithoutMax } =
     props.mode === ToggleGroupMode.Multiple
       ? props

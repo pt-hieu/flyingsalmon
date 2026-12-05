@@ -8,7 +8,7 @@ export interface TableCellProps extends ComponentProps<'td'> {
   rowLink?: boolean
 }
 
-export function TableCell({
+export default function TableCell({
   rowLink = false,
   className,
   ...props

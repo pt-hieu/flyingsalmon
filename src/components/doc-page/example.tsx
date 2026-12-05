@@ -1,6 +1,6 @@
 import { exampleClassName, exampleDescriptionClassName } from './classnames'
-import { DocSubheading } from './doc-subheading'
-import { ExampleFrame } from './example-frame'
+import DocSubheading from './doc-subheading'
+import ExampleFrame from './example-frame'
 import { toAnchorId } from './utils'
 
 export interface ExampleProps {
@@ -10,7 +10,7 @@ export interface ExampleProps {
   children: React.ReactNode
 }
 
-export function Example({
+export default function Example({
   caption,
   description,
   source,

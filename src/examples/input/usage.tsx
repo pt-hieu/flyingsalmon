@@ -2,7 +2,7 @@ import { useState } from 'react'
 
 import { Input } from '@/registry/ui/input'
 
-export function InputUsage() {
+export default function InputUsage() {
   const [tripName, setTripName] = useState('')
 
   return (

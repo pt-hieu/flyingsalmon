@@ -43,7 +43,7 @@ const stops = [
   },
 ]
 
-export function DrawerRowDetail() {
+export default function DrawerRowDetail() {
   const [selectedStop, setSelectedStop] = useState(stops[0])
   const [open, setOpen] = useState(false)
 

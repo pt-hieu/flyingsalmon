@@ -1,6 +1,6 @@
 import { NumberField } from '@/registry/ui/number-field'
 
-export function NumberFieldReadOnly() {
+export default function NumberFieldReadOnly() {
   return (
     <NumberField
       className="w-64"

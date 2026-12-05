@@ -29,7 +29,7 @@ export interface CheckboxProps extends Omit<CheckboxRootProps, 'children'> {
   error?: string
 }
 
-export function Checkbox({
+export default function Checkbox({
   label,
   error,
   className,

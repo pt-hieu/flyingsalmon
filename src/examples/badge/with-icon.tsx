@@ -2,7 +2,7 @@ import { CircleAlert, CircleCheck, Sparkles, TriangleAlert } from 'lucide-react'
 
 import { Badge, BadgeVariant } from '@/registry/ui/badge'
 
-export function BadgeWithIcon() {
+export default function BadgeWithIcon() {
   return (
     <>
       <Badge icon={<Sparkles />}>New</Badge>

@@ -3,7 +3,7 @@ import { cn } from '@/lib/utils'
 import { timelineDescriptionClassName } from './classnames'
 import type { TimelineSlotProps } from './types'
 
-export function TimelineDescription({
+export default function TimelineDescription({
   className,
   ...props
 }: TimelineSlotProps) {

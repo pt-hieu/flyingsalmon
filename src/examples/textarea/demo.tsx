@@ -1,6 +1,6 @@
 import { Textarea } from '@/registry/ui/textarea'
 
-export function TextareaDemo() {
+export default function TextareaDemo() {
   return (
     <Textarea
       className="w-80"

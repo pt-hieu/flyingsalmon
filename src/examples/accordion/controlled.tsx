@@ -26,7 +26,7 @@ const days = [
   },
 ]
 
-export function AccordionControlled() {
+export default function AccordionControlled() {
   const [openDays, setOpenDays] = useState<string[]>(['day-one'])
 
   const allExpanded = openDays.length === days.length

@@ -9,7 +9,7 @@ export interface EmptyStateProps extends React.ComponentProps<'section'> {
   size?: EmptyStateSize
 }
 
-export function EmptyState({
+export default function EmptyState({
   size = EmptyStateSize.Default,
   className,
   ...props

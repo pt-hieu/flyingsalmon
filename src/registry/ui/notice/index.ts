@@ -1,4 +1,7 @@
-export { NoticeProvider, type NoticeProviderProps } from './notice-provider'
+export {
+  default as NoticeProvider,
+  type NoticeProviderProps,
+} from './notice-provider'
 export {
   NoticeDismissReason,
   type NoticeContextValue,

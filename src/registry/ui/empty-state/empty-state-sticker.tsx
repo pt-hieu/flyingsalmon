@@ -9,7 +9,7 @@ import { EmptyStateContext } from './context'
 
 export interface EmptyStateStickerProps extends StickerProps {}
 
-export function EmptyStateSticker({
+export default function EmptyStateSticker({
   className,
   ...props
 }: EmptyStateStickerProps) {

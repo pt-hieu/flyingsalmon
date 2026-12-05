@@ -21,7 +21,7 @@ export interface BreadcrumbEllipsisProps extends Omit<
   children: React.ReactNode
 }
 
-export function BreadcrumbEllipsis({
+export default function BreadcrumbEllipsis({
   'aria-label': ariaLabel = 'Show hidden levels',
   className,
   children,

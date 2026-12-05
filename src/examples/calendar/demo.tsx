@@ -5,7 +5,7 @@ import { Calendar } from '@/registry/ui/calendar'
 
 const localToday = today(getLocalTimeZone())
 
-export function CalendarDemo() {
+export default function CalendarDemo() {
   const [departure, setDeparture] = useState<string | null>(
     localToday.add({ days: 3 }).toString(),
   )

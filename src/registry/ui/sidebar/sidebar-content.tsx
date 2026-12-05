@@ -16,7 +16,10 @@ import { useSidebarSharedState } from './use-sidebar'
 
 export type SidebarContentProps = React.ComponentProps<'div'>
 
-export function SidebarContent({ className, ...props }: SidebarContentProps) {
+export default function SidebarContent({
+  className,
+  ...props
+}: SidebarContentProps) {
   const { layout, menuId, menuOpen, setMenuOpen } = useSidebarSharedState()
   const containerRef = useRef<HTMLDivElement>(null)
   const scrolledItemRef = useRef<Element | null>(null)

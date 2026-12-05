@@ -7,7 +7,7 @@ export interface NoticeFrameProps {
   ownsAppShell?: boolean
 }
 
-export function NoticeFrame({
+export default function NoticeFrame({
   children,
   ownsAppShell = false,
 }: NoticeFrameProps) {

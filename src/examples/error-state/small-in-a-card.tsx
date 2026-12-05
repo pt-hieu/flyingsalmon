@@ -12,7 +12,7 @@ import {
 } from '@/registry/ui/empty-state'
 import { ErrorState } from '@/registry/ui/error-state'
 
-export function ErrorStateSmallInACard() {
+export default function ErrorStateSmallInACard() {
   return (
     <Card className="w-full max-w-md">
       <CardContent>

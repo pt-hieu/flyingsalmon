@@ -10,7 +10,7 @@ import {
   ComboboxSeparator,
 } from '@/registry/ui/combobox'
 
-export function ComboboxGroups() {
+export default function ComboboxGroups() {
   const [placeId, setPlaceId] = useState<string | null>(null)
 
   return (

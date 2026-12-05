@@ -1,6 +1,6 @@
 import { Progress } from '@/registry/ui/progress'
 
-export function ProgressIndeterminate() {
+export default function ProgressIndeterminate() {
   return (
     <div className="w-full max-w-xs space-y-2">
       <Progress label="Contacting the planner" />

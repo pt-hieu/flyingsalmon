@@ -1,6 +1,6 @@
 import { Tabs, TabsContent, TabsList, TabsTrigger } from '@/registry/ui/tabs'
 
-export function TabsAutomaticActivation() {
+export default function TabsAutomaticActivation() {
   return (
     <Tabs defaultValue="overview" className="w-full max-w-sm">
       <TabsList>

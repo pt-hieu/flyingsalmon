@@ -31,7 +31,7 @@ export interface SliderProps {
   className?: string
 }
 
-export function Slider({
+export default function Slider({
   label,
   value,
   onValueChange,

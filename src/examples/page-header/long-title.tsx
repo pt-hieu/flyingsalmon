@@ -5,7 +5,7 @@ import {
   PageHeaderTitle,
 } from '@/registry/ui/page-header'
 
-export function PageHeaderLongTitle() {
+export default function PageHeaderLongTitle() {
   return (
     <div className="w-full">
       <PageHeader>

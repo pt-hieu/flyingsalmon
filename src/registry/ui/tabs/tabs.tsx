@@ -8,7 +8,7 @@ import { TabsSharedStateContext } from './context'
 
 export type TabsProps = React.ComponentProps<typeof TabsPrimitive.Root>
 
-export function Tabs({
+export default function Tabs({
   value,
   defaultValue,
   onValueChange,

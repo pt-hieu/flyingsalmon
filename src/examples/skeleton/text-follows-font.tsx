@@ -1,6 +1,6 @@
 import { Skeleton } from '@/registry/ui/skeleton'
 
-export function SkeletonTextFollowsFont() {
+export default function SkeletonTextFollowsFont() {
   return (
     <>
       <div className="w-full max-w-xs space-y-3 text-xs">

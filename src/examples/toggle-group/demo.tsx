@@ -6,7 +6,7 @@ import {
   ToggleGroupMode,
 } from '@/registry/ui/toggle-group'
 
-export function ToggleGroupDemo() {
+export default function ToggleGroupDemo() {
   const [interests, setInterests] = useState(['food', 'museums'])
 
   return (

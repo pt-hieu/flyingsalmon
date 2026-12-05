@@ -1,5 +1,5 @@
 import { Spinner } from '@/registry/ui/spinner'
 
-export function SpinnerUsage() {
+export default function SpinnerUsage() {
   return <Spinner label="Saving trip" />
 }

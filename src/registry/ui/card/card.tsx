@@ -8,7 +8,11 @@ export interface CardProps extends CardSlotProps {
   interactive?: boolean
 }
 
-export function Card({ interactive = false, className, ...props }: CardProps) {
+export default function Card({
+  interactive = false,
+  className,
+  ...props
+}: CardProps) {
   return (
     <CardInteractiveContext value={interactive}>
       <div

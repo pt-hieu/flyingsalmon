@@ -24,7 +24,7 @@ export interface SwitchProps extends Omit<
   loading?: boolean
 }
 
-export function Switch({
+export default function Switch({
   label,
   size = SwitchSize.Default,
   loading = false,

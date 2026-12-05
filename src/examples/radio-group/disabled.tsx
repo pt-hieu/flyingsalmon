@@ -1,6 +1,6 @@
 import { RadioGroup, RadioGroupItem } from '@/registry/ui/radio-group'
 
-export function RadioGroupDisabled() {
+export default function RadioGroupDisabled() {
   return (
     <div className="flex flex-col gap-8">
       <RadioGroup label="Boat tour" defaultValue="sunset">

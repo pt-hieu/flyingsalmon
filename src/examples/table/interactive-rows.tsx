@@ -13,7 +13,7 @@ const stops = [
   { id: 'kanazawa', name: 'Kanazawa', lodging: 'Hotel Higashi' },
 ]
 
-export function TableInteractiveRows() {
+export default function TableInteractiveRows() {
   return (
     <Table>
       <TableHeader>

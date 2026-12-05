@@ -6,7 +6,7 @@ import {
 
 const placeName = 'Fushimi Inari and the thousand torii gates'
 
-export function BreadcrumbLongPageTitle() {
+export default function BreadcrumbLongPageTitle() {
   return (
     <div className="w-full max-w-xs">
       <Breadcrumb>

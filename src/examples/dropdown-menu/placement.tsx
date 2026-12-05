@@ -7,7 +7,7 @@ import {
   DropdownMenuTrigger,
 } from '@/registry/ui/dropdown-menu'
 
-export function DropdownMenuPlacement() {
+export default function DropdownMenuPlacement() {
   return (
     <div className="flex w-full justify-end">
       <DropdownMenu>

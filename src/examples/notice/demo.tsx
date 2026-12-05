@@ -4,7 +4,7 @@ import { AlertVariant } from '@/registry/ui/alert'
 import { Button, ButtonVariant } from '@/registry/ui/button'
 import { useNotice } from '@/registry/ui/notice'
 
-export function NoticeDemo() {
+export default function NoticeDemo() {
   const { show } = useNotice()
 
   function copyTripLink() {

@@ -5,7 +5,7 @@ import {
   AlertVariant,
 } from '@/registry/ui/alert'
 
-export function AlertUsage() {
+export default function AlertUsage() {
   return (
     <Alert variant={AlertVariant.Success}>
       <AlertTitle>Trip saved</AlertTitle>

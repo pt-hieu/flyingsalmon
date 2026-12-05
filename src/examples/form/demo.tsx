@@ -3,7 +3,7 @@ import { DatePicker, DatePickerMode } from '@/registry/ui/date-picker'
 import { Form, FormActions } from '@/registry/ui/form'
 import { Input } from '@/registry/ui/input'
 
-export function FormDemo() {
+export default function FormDemo() {
   return (
     <Form
       className="w-full max-w-sm"

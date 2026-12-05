@@ -7,7 +7,7 @@ import {
   PageHeaderTitle,
 } from '@/registry/ui/page-header'
 
-export function PageHeaderContentWidth() {
+export default function PageHeaderContentWidth() {
   return (
     <div className="w-full [--page-header-max-width:--spacing(160)]">
       <PageHeader>

@@ -7,7 +7,7 @@ export interface DialogCloseProps extends Omit<
   children: React.ReactElement
 }
 
-export function DialogClose({ children, ...props }: DialogCloseProps) {
+export default function DialogClose({ children, ...props }: DialogCloseProps) {
   return (
     <DialogPrimitive.Close asChild {...props}>
       {children}

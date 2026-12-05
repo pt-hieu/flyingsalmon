@@ -23,7 +23,7 @@ export interface DatePickerPanelProps extends DatePickerLimits {
   onCloseAutoFocus: (event: Event) => void
 }
 
-export function DatePickerPanel({
+export default function DatePickerPanel({
   'aria-label': ariaLabel,
   mode,
   value,

@@ -14,7 +14,7 @@ export interface SidebarTriggerProps extends Omit<
   children: React.ReactNode
 }
 
-export function SidebarTrigger({
+export default function SidebarTrigger({
   className,
   onClick,
   ...props

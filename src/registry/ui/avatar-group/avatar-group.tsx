@@ -25,7 +25,7 @@ export interface AvatarGroupProps extends Omit<
   cap?: number
 }
 
-export function AvatarGroup({
+export default function AvatarGroup({
   items,
   size = AvatarSize.Default,
   max = 4,

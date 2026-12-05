@@ -1,6 +1,6 @@
 import { Switch } from '@/registry/ui/switch'
 
-export function SwitchLoading() {
+export default function SwitchLoading() {
   return (
     <div className="flex flex-wrap items-center gap-6">
       <Switch label="Saving, off" loading />

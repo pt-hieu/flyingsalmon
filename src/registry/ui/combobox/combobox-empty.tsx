@@ -2,7 +2,7 @@ import { cn } from '@/lib/utils'
 
 import { comboboxEmptyClassName } from './classnames'
 
-export function ComboboxEmpty({
+export default function ComboboxEmpty({
   className,
   ...props
 }: React.ComponentProps<'div'>) {

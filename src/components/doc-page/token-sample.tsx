@@ -6,6 +6,6 @@ export interface TokenSampleProps {
   className: string
 }
 
-export function TokenSample({ className }: TokenSampleProps) {
+export default function TokenSample({ className }: TokenSampleProps) {
   return <span aria-hidden className={cn(tokenSampleClassName, className)} />
 }

@@ -1,6 +1,6 @@
 import { Skeleton } from '@/registry/ui/skeleton'
 
-export function SkeletonUsage() {
+export default function SkeletonUsage() {
   return (
     <div aria-busy="true">
       <Skeleton />

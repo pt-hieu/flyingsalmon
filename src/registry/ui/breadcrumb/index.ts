@@ -3,13 +3,16 @@ export {
   type DropdownMenuItemProps as BreadcrumbEllipsisMenuItemProps,
 } from '../dropdown-menu'
 
-export { Breadcrumb, type BreadcrumbProps } from './breadcrumb'
+export { default as Breadcrumb, type BreadcrumbProps } from './breadcrumb'
 export {
-  BreadcrumbEllipsis,
+  default as BreadcrumbEllipsis,
   type BreadcrumbEllipsisProps,
 } from './breadcrumb-ellipsis'
-export { BreadcrumbItem, type BreadcrumbItemProps } from './breadcrumb-item'
 export {
-  BreadcrumbSeparator,
+  default as BreadcrumbItem,
+  type BreadcrumbItemProps,
+} from './breadcrumb-item'
+export {
+  default as BreadcrumbSeparator,
   type BreadcrumbSeparatorProps,
 } from './breadcrumb-separator'

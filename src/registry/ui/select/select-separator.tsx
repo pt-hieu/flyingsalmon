@@ -4,7 +4,7 @@ import { cn } from '@/lib/utils'
 
 import { selectSeparatorClassName } from './classnames'
 
-export function SelectSeparator({
+export default function SelectSeparator({
   className,
   ...props
 }: React.ComponentProps<typeof SelectPrimitive.Separator>) {

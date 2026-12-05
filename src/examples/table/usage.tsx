@@ -12,7 +12,7 @@ const stops = [
   { id: 'tokyo', name: 'Tokyo', nights: 4 },
 ]
 
-export function TripStops() {
+export default function TripStops() {
   return (
     <Table>
       <TableHeader>

@@ -20,7 +20,7 @@ import {
   DialogTrigger,
 } from '@/registry/ui/dialog'
 
-export function DialogDestructiveConfirm() {
+export default function DialogDestructiveConfirm() {
   const [tripDeleted, setTripDeleted] = useState(false)
 
   if (tripDeleted) {

@@ -8,7 +8,10 @@ export type AccordionItemProps = React.ComponentProps<
   typeof AccordionPrimitive.Item
 >
 
-export function AccordionItem({ className, ...props }: AccordionItemProps) {
+export default function AccordionItem({
+  className,
+  ...props
+}: AccordionItemProps) {
   return (
     <AccordionPrimitive.Item
       className={cn(accordionItemClassName, className)}

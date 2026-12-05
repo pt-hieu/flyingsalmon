@@ -4,7 +4,7 @@ import { AlertVariant } from '@/registry/ui/alert'
 import { Button, ButtonSize, ButtonVariant } from '@/registry/ui/button'
 import { useNotice } from '@/registry/ui/notice'
 
-export function NoticeReplacement() {
+export default function NoticeReplacement() {
   const { show } = useNotice()
 
   const tripLink = <Link to="/components/notice">View the trip</Link>

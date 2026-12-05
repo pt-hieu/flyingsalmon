@@ -8,7 +8,7 @@ const places = [
   { id: 'place-hakone', name: 'Hakone' },
 ]
 
-export function ComboboxFreeText() {
+export default function ComboboxFreeText() {
   const [destination, setDestination] = useState<string | null>(null)
 
   return (

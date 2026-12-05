@@ -7,7 +7,7 @@ import {
   CardTitleElement,
 } from '@/registry/ui/card'
 
-export function CardSpacing() {
+export default function CardSpacing() {
   return (
     <div className="flex flex-wrap items-start gap-4">
       <Card className="w-56">

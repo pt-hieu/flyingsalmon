@@ -9,7 +9,7 @@ import {
   DropdownMenuTrigger,
 } from '@/registry/ui/dropdown-menu'
 
-export function DropdownMenuGroups() {
+export default function DropdownMenuGroups() {
   return (
     <DropdownMenu>
       <DropdownMenuTrigger>

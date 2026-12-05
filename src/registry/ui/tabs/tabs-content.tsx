@@ -6,7 +6,11 @@ export type TabsContentProps = React.ComponentProps<
   typeof TabsPrimitive.Content
 >
 
-export function TabsContent({ value, forceMount, ...props }: TabsContentProps) {
+export default function TabsContent({
+  value,
+  forceMount,
+  ...props
+}: TabsContentProps) {
   const { activeValue } = useTabsSharedState()
   const isSelected = activeValue === value
   const forceMountedHiddenProps = forceMount ? { hidden: !isSelected } : {}

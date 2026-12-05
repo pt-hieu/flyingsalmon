@@ -26,8 +26,8 @@ import {
   comboboxSpinnerSlotVariants,
   comboboxWrapperClassName,
 } from './classnames'
-import { ComboboxChip } from './combobox-chip'
-import { ComboboxPanel } from './combobox-panel'
+import ComboboxChip from './combobox-chip'
+import ComboboxPanel from './combobox-panel'
 import { createComboboxStateReducer } from './combobox-state-reducer'
 import { ComboboxSharedStateContext } from './context'
 import { hasPanelContent } from './has-panel-content'
@@ -81,7 +81,7 @@ function leaveKeyToTheCaret(event: React.KeyboardEvent) {
   Object.assign(event.nativeEvent, { preventDownshiftDefault: true })
 }
 
-export function Combobox(props: ComboboxProps) {
+export default function Combobox(props: ComboboxProps) {
   const {
     label,
     error,

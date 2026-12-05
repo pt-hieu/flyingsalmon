@@ -10,7 +10,7 @@ const interests = [
   { id: 'beaches', name: 'Beaches' },
 ]
 
-export function ComboboxMultiple() {
+export default function ComboboxMultiple() {
   const [interestIds, setInterestIds] = useState<string[]>(['museums'])
 
   return (

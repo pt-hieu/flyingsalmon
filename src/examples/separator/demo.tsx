@@ -1,6 +1,6 @@
 import { Separator } from '@/registry/ui/separator'
 
-export function SeparatorDemo() {
+export default function SeparatorDemo() {
   return (
     <div className="flex w-full max-w-xs flex-col gap-3">
       <p className="text-sm">Kyoto</p>

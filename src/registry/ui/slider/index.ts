@@ -1,1 +1,1 @@
-export { Slider, type SliderProps } from './slider'
+export { default as Slider, type SliderProps } from './slider'

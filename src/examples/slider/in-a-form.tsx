@@ -12,7 +12,7 @@ import {
 import { Form, FormActions } from '@/registry/ui/form'
 import { Slider } from '@/registry/ui/slider'
 
-export function SliderInAForm() {
+export default function SliderInAForm() {
   const [savedBudget, setSavedBudget] = useState(150)
   const [draftBudget, setDraftBudget] = useState(150)
   const [saving, setSaving] = useState(false)

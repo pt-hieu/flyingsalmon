@@ -14,7 +14,7 @@ import {
 import { cn } from '@/lib/utils'
 import { formatIsoDate, parseOptionalIsoDate } from '@/registry/lib/iso-date'
 
-import { CalendarMonths } from './calendar-months'
+import CalendarMonths from './calendar-months'
 import { calendarRootClassName } from './classnames'
 import { CalendarAppearanceContext } from './context'
 import { CalendarMode, type CalendarRange } from './types'
@@ -46,7 +46,7 @@ export interface CalendarRangeProps extends CalendarBaseProps {
 
 export type CalendarProps = CalendarSingleProps | CalendarRangeProps
 
-export function Calendar(props: CalendarProps) {
+export default function Calendar(props: CalendarProps) {
   const {
     'aria-label': ariaLabel,
     months = 1,

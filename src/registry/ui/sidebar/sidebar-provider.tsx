@@ -21,7 +21,7 @@ export interface SidebarProviderProps extends React.ComponentProps<'div'> {
   onCollapsedChange?: (collapsed: boolean) => void
 }
 
-export function SidebarProvider({
+export default function SidebarProvider({
   collapsed: collapsedProp,
   defaultCollapsed = false,
   onCollapsedChange,

@@ -2,7 +2,7 @@ import { getLocalTimeZone, today } from '@internationalized/date'
 
 import { DatePicker } from '@/registry/ui/date-picker'
 
-export function DatePickerReadOnly() {
+export default function DatePickerReadOnly() {
   return (
     <DatePicker
       className="w-64"

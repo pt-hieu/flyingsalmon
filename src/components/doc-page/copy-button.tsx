@@ -10,7 +10,7 @@ export interface CopyButtonProps {
   text: string
 }
 
-export function CopyButton({ text }: CopyButtonProps) {
+export default function CopyButton({ text }: CopyButtonProps) {
   const [copyState, setCopyState] = useState(CopyState.Idle)
 
   const content = copyButtonContentByState[copyState]

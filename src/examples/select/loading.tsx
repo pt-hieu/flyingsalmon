@@ -16,7 +16,7 @@ const visibilityOptions = [
   { value: 'public', label: 'Anyone with the link' },
 ]
 
-export function SelectLoading() {
+export default function SelectLoading() {
   const [visibility, setVisibility] = useState('private')
   const [saving, setSaving] = useState(false)
   const [error, setError] = useState<string>()

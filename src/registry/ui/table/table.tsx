@@ -10,7 +10,11 @@ export interface TableProps extends ComponentProps<'table'> {
   scrollRegionLabel?: string
 }
 
-export function Table({ scrollRegionLabel, className, ...props }: TableProps) {
+export default function Table({
+  scrollRegionLabel,
+  className,
+  ...props
+}: TableProps) {
   const containerRef = useRef<HTMLDivElement>(null)
   const overflows = useHorizontalOverflow(containerRef)
 

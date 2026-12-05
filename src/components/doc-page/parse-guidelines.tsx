@@ -2,7 +2,7 @@ import { createElement, Fragment } from 'react'
 
 import { isDocRoute } from '@/components/doc-routes'
 
-import { DocTextLink } from './doc-text-link'
+import DocTextLink from './doc-text-link'
 import { GuidelineVerdict } from './types'
 import type {
   AlternativeComponent,

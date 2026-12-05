@@ -1,6 +1,6 @@
 import { TextLink } from '@/registry/ui/text-link'
 
-export function TextLinkDemo() {
+export default function TextLinkDemo() {
   return (
     <p className="max-w-sm text-sm">
       Every itinerary starts from a template, and the one Brian Nguyen reaches

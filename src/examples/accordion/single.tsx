@@ -6,7 +6,7 @@ import {
   AccordionType,
 } from '@/registry/ui/accordion'
 
-export function AccordionSingle() {
+export default function AccordionSingle() {
   return (
     <Accordion
       className="w-full max-w-sm"

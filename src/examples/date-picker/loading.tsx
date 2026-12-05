@@ -8,7 +8,7 @@ import { useRef, useState } from 'react'
 
 import { DatePicker } from '@/registry/ui/date-picker'
 
-export function DatePickerLoading() {
+export default function DatePickerLoading() {
   const [departure, setDeparture] = useState<string | null>(null)
   const [checking, setChecking] = useState(false)
   const [error, setError] = useState<string>()

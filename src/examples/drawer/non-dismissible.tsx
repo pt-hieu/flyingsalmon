@@ -11,7 +11,7 @@ import {
 } from '@/registry/ui/drawer'
 import { Input } from '@/registry/ui/input'
 
-export function DrawerNonDismissible() {
+export default function DrawerNonDismissible() {
   return (
     <Drawer dismissible={false}>
       <DrawerTrigger>

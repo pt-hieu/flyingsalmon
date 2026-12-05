@@ -1,7 +1,7 @@
 import { Button, ButtonSize, ButtonVariant } from '@/registry/ui/button'
 import { Separator, SeparatorOrientation } from '@/registry/ui/separator'
 
-export function SeparatorVertical() {
+export default function SeparatorVertical() {
   return (
     <div className="flex items-center gap-3">
       <Button variant={ButtonVariant.Ghost} size={ButtonSize.Small}>

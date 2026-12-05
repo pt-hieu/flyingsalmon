@@ -2,7 +2,7 @@ import { useState } from 'react'
 
 import { Switch } from '@/registry/ui/switch'
 
-export function SwitchConfirmFirst() {
+export default function SwitchConfirmFirst() {
   const [offlineMaps, setOfflineMaps] = useState(false)
   const [saving, setSaving] = useState(false)
 

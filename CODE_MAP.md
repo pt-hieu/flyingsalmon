@@ -125,7 +125,7 @@ Where things live in this repo, one fact per line.
 - `tsr.config.json` configures `tsr generate`, which writes the route tree.
 - `tsconfig.json` configures the TypeScript compiler.
 - `pnpm-workspace.yaml` holds the pnpm settings: the release-age delay and the build scripts allowed to run.
-- `.oxlintrc.json` configures oxlint.
+- `.oxlintrc.json` configures oxlint, with the `@shadcn/lint` rules (`shadcn/`) and the outtrue rules (`design-system/`).
 - `.oxfmtrc.json` configures the formatter.
 - `wrangler.jsonc` configures the Cloudflare deploy.
 - `package.json` holds the scripts: `dev`, `build`, `registry:build`, `stickers:draw`, `deploy`, `lint`, `format`, `test`, and `check`.
@@ -135,10 +135,10 @@ Where things live in this repo, one fact per line.
 
 - **Add, rename, or remove a component, a component file, an enum member, or a theme token:** `docs/agents/change-recipes.md` lists every file that moves with it.
 - **Add or edit a docs page:** `docs/agents/docs-page-template.md` gives the page format.
-- **Add a component:** the folder goes in `src/registry/ui/<name>/`, its item in `registry.json`, its entry in `src/components/component-catalog.ts`, its overview tile in `src/components/component-preview.tsx`, and its page in `src/routes/_docs/components/<name>.tsx`.
+- **Add a component:** the folder goes in `src/registry/ui/<name>/`, its item in `registry.json`, its entry in `src/components/component-catalog.ts`, its overview tile in `src/components/component-preview.tsx`, and its page in `src/routes/_docs/components/<name>/index.tsx`.
 - **Add a component:** its demos go in `src/examples/<name>/`, its preview in `.design-sync/previews/` with its export in `GROUPS` in `.design-sync/prepare.mjs`, and `pnpm check` runs afterwards.
 - **Rename or remove a component:** search `.design-sync/previews/` too, because the root type check skips it, and fix the links in other components' `src/registry/ui/<name>/guidelines.md`.
-- **Add an example to a component page:** the file goes in `src/examples/<name>/` and is imported as an `Example` in `src/routes/_docs/components/<name>.tsx`.
+- **Add an example to a component page:** the file goes in `src/examples/<name>/` and is imported as an `Example` in `src/routes/_docs/components/<name>/index.tsx`.
 - **Change a component's guidelines (when to use, do and don't):** edit `src/registry/ui/<name>/guidelines.md`; `src/components/doc-page/__test__/parse-guidelines.test.tsx` checks its format and links.
 - **Add a search alias or change a component's category or description:** `componentCatalog` in `src/components/component-catalog.ts`.
 - **Add a foundation page:** the page goes in `src/routes/_docs/<name>.tsx` and its entry in `src/components/foundation-pages.ts`.
@@ -146,6 +146,7 @@ Where things live in this repo, one fact per line.
 - **Change a theme token:** a spacing-shaped token also gets a row in `variableRows` in `src/routes/_docs/spacing.tsx`, and a colour change also updates `contrastRatios` in `src/components/contrast-ratios.ts` and the ADR that owns the colour.
 - **Change a focus ring, the disabled state, a field label, or the menu item highlight across components:** `src/registry/lib/interaction.ts`, `src/registry/lib/field.tsx`, or `src/registry/lib/menu.ts`, then run every component test with `pnpm test`.
 - **Debug a consumer's `shadcn add`, or edit a registry item's `css`, `cssVars`, or imports:** `GOTCHAS.md`.
+- **Fix an outtrue (`design-system/`) or `@shadcn/lint` (`shadcn/`) lint error:** `GOTCHAS.md`, and the rules in `node_modules/outtrue/README.md` and `node_modules/outtrue/OPTIONS.md`.
 - **Look up a domain term:** `GLOSSARY.md`.
 - **Look up a design decision:** `docs/adr/`.
 - **Change a sticker's art:** edit its script in `scripts/` and run `pnpm stickers:draw`.
@@ -157,7 +158,7 @@ Where things live in this repo, one fact per line.
 - A registry component lives in `src/registry/ui/<kebab-name>/`; `CODING_STANDARDS.md` gives the files in the folder.
 - A component's tests live in `src/registry/ui/<kebab-name>/__test__/`.
 - A component's usage rules live in `src/registry/ui/<kebab-name>/guidelines.md`.
-- A component's docs page lives at `src/routes/_docs/components/<kebab-name>.tsx`.
+- A component's docs page lives at `src/routes/_docs/components/<kebab-name>/index.tsx`, a folder because a file named like the primitive breaks outtrue's `no-duplicate-primitives`.
 - A component's demos live in `src/examples/<kebab-name>/`.
 - A test sits in a `<dir>/__test__/` folder beside the file it tests and is named after it, such as `src/registry/ui/avatar/__test__/utils.test.ts` for `src/registry/ui/avatar/utils.ts`.
 - A docs-site chrome folder in `src/components/` follows the same folder layout as a registry component.

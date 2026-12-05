@@ -31,7 +31,7 @@ export interface InputProps extends Omit<
   endAdornment?: React.ReactNode
 }
 
-export function Input({
+export default function Input({
   label,
   size = InputSize.Default,
   type = InputType.Text,

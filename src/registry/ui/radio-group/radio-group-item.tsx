@@ -24,7 +24,7 @@ export interface RadioGroupItemProps extends Omit<
   label?: string
 }
 
-export function RadioGroupItem({
+export default function RadioGroupItem({
   label,
   className,
   id,

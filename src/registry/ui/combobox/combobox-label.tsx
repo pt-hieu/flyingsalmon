@@ -2,7 +2,7 @@ import { cn } from '@/lib/utils'
 
 import { comboboxLabelClassName } from './classnames'
 
-export function ComboboxLabel({
+export default function ComboboxLabel({
   className,
   ...props
 }: React.ComponentProps<'div'>) {

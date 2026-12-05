@@ -542,6 +542,6 @@ const previewByRoute: Record<ComponentRoute, React.ReactNode> = {
   ),
 }
 
-export function ComponentPreview({ to }: { to: ComponentRoute }) {
+export default function ComponentPreview({ to }: { to: ComponentRoute }) {
   return previewByRoute[to]
 }

@@ -16,7 +16,7 @@ export interface ProgressProps extends React.ComponentProps<'div'> {
   label?: string
 }
 
-export function Progress({
+export default function Progress({
   value,
   max = 100,
   label = 'Loading',

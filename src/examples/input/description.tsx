@@ -1,6 +1,6 @@
 import { Input, InputType } from '@/registry/ui/input'
 
-export function InputDescription() {
+export default function InputDescription() {
   return (
     <Input
       className="w-72"

@@ -8,7 +8,7 @@ export interface DrawerContentProps extends DialogSurfaceProps {
   fitContent?: boolean
 }
 
-export function DrawerContent({
+export default function DrawerContent({
   className,
   fitContent = false,
   ...props

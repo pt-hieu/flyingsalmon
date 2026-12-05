@@ -5,7 +5,7 @@ import {
   AccordionTrigger,
 } from '@/registry/ui/accordion'
 
-export function AccordionUsage() {
+export default function AccordionUsage() {
   return (
     <Accordion>
       <AccordionItem value="itinerary">

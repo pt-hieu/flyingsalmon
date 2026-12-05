@@ -17,7 +17,7 @@ export interface StepperProps extends React.ComponentProps<'div'> {
   label?: string
 }
 
-export function Stepper({
+export default function Stepper({
   count,
   current,
   label = 'Progress',

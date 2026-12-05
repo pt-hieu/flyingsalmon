@@ -2,7 +2,11 @@ import { Button } from '@/registry/ui/button'
 import { Form, FormActions } from '@/registry/ui/form'
 import { Input } from '@/registry/ui/input'
 
-export function FormUsage({ onSave }: { onSave: (tripName: string) => void }) {
+export default function FormUsage({
+  onSave,
+}: {
+  onSave: (tripName: string) => void
+}) {
   function saveTrip(event: React.FormEvent<HTMLFormElement>) {
     event.preventDefault()
     onSave(String(new FormData(event.currentTarget).get('tripName')))

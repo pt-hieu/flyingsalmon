@@ -21,6 +21,15 @@ How the shadcn CLI transforms a registry item when a consumer runs `shadcn add`.
 - A new allow entry in `.oxlintrc.json` needs a spec or ADR behind the value, the same bar ADR 0006 sets for a shared class string.
 - `no-unknown-classes` skips cva variant entries keyed by an enum member (shadcn-ui/lint#70), so a misspelled class there still passes.
 
+## outtrue
+
+`pnpm lint` also runs outtrue, an oxlint plugin whose rules carry the `design-system/` prefix in `.oxlintrc.json`, beside `@shadcn/lint`.
+
+- outtrue reads classes only inside `cn`, `cva`, `clsx`, `twMerge`, and a `className` attribute. A class string in a plain constant, such as one in `classnames.ts`, is checked only by `@shadcn/lint`, whose `scanAllStrings` reads every string.
+- `single-export-default` is off for `src/routes/**`: a route file's only export is the `Route` that TanStack Router requires by that name.
+- A component's docs page is `src/routes/_docs/components/<name>/index.tsx`, because `no-duplicate-primitives` rejects any file named like a primitive in `src/registry/ui`, and `<name>.tsx` is. The folder keeps the URL at `/components/<name>`.
+- `no-duplicate-primitives` counts every file in a component folder, so an example file named `types`, `utils`, or `classnames` fails as well; name it for what it shows.
+
 ## Sticker drawing scripts
 
 `pnpm stickers:draw` runs `scripts/draw-*-sticker.ts` with Node, which strips TypeScript types instead of compiling them.

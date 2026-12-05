@@ -8,7 +8,7 @@ import {
   TimelineTitle,
 } from '@/registry/ui/timeline'
 
-export function TimelineHorizontal() {
+export default function TimelineHorizontal() {
   return (
     <div className="w-full max-w-lg">
       <Timeline orientation={TimelineOrientation.Horizontal}>

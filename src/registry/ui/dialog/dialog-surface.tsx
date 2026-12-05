@@ -12,7 +12,10 @@ export interface DialogSurfaceProps extends Omit<
   'onEscapeKeyDown' | 'onPointerDownOutside' | 'onInteractOutside'
 > {}
 
-export function DialogSurface({ children, ...props }: DialogSurfaceProps) {
+export default function DialogSurface({
+  children,
+  ...props
+}: DialogSurfaceProps) {
   const { dismissible, pending } = use(DialogContext)
 
   return (

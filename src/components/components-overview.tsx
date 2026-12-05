@@ -2,7 +2,7 @@ import { Link } from '@tanstack/react-router'
 import { SearchX } from 'lucide-react'
 
 import { componentCatalog } from '@/components/component-catalog'
-import { ComponentPreview } from '@/components/component-preview'
+import ComponentPreview from '@/components/component-preview'
 import {
   groupComponentsByCategory,
   searchComponents,
@@ -28,7 +28,7 @@ export interface ComponentsOverviewProps {
   onQueryChange: (query: string) => void
 }
 
-export function ComponentsOverview({
+export default function ComponentsOverview({
   query,
   onQueryChange,
 }: ComponentsOverviewProps) {

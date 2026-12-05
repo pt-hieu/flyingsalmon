@@ -3,7 +3,7 @@ import { useState } from 'react'
 
 import { ToggleGroup, ToggleGroupItem } from '@/registry/ui/toggle-group'
 
-export function ToggleGroupSingle() {
+export default function ToggleGroupSingle() {
   const [selectedActivity, setSelectedActivity] = useState('food')
 
   return (

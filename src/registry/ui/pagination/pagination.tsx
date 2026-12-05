@@ -10,7 +10,7 @@ import {
   paginationEllipsisClassName,
   paginationListClassName,
 } from './classnames'
-import { PaginationItem } from './pagination-item'
+import PaginationItem from './pagination-item'
 import type {
   PaginationPageLabelFormatter,
   PaginationPageLinkRenderer,
@@ -30,7 +30,7 @@ export interface PaginationProps extends Omit<
   renderPageLink?: PaginationPageLinkRenderer
 }
 
-export function Pagination({
+export default function Pagination({
   page,
   pageCount,
   onPageChange,

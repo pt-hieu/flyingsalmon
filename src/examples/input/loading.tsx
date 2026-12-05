@@ -2,7 +2,7 @@ import { useRef, useState } from 'react'
 
 import { Input, InputType } from '@/registry/ui/input'
 
-export function InputLoading() {
+export default function InputLoading() {
   const [email, setEmail] = useState('')
   const [checking, setChecking] = useState(false)
   const [error, setError] = useState<string>()

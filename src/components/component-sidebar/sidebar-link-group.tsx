@@ -15,7 +15,11 @@ export interface SidebarLinkGroupProps {
   links: { to: DocRoute; label: string }[]
 }
 
-export function SidebarLinkGroup({ id, label, links }: SidebarLinkGroupProps) {
+export default function SidebarLinkGroup({
+  id,
+  label,
+  links,
+}: SidebarLinkGroupProps) {
   return (
     <div
       role="group"

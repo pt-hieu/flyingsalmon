@@ -15,7 +15,7 @@ export interface ComboboxPanelProps {
   children?: React.ReactNode
 }
 
-export function ComboboxPanel({
+export default function ComboboxPanel({
   open,
   side,
   align,

@@ -11,7 +11,7 @@ export interface BadgeProps extends Omit<
   icon?: React.ReactNode
 }
 
-export function Badge({
+export default function Badge({
   variant = BadgeVariant.Default,
   icon,
   className,

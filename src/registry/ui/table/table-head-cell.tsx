@@ -12,7 +12,7 @@ export interface TableHeadCellProps extends Omit<
   scope?: TableHeadCellScope
 }
 
-export function TableHeadCell({
+export default function TableHeadCell({
   scope = TableHeadCellScope.Column,
   className,
   ...props

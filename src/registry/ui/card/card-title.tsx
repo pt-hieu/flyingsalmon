@@ -10,7 +10,7 @@ export interface CardTitleProps extends ComponentProps<'h3'> {
   as?: CardTitleElement
 }
 
-export function CardTitle({
+export default function CardTitle({
   as = CardTitleElement.H3,
   className,
   ...props

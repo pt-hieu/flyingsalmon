@@ -1,6 +1,6 @@
 import { Input } from '@/registry/ui/input'
 
-export function InputReadOnly() {
+export default function InputReadOnly() {
   return (
     <Input
       className="w-72"

@@ -4,7 +4,7 @@ import {
   examplePreviewClassName,
   exampleTabsContentClassName,
 } from './classnames'
-import { CodeBlock } from './code-block'
+import CodeBlock from './code-block'
 import type { ExampleSource } from './types'
 import { toConsumerSource } from './utils'
 
@@ -12,7 +12,11 @@ export interface ExampleFrameProps extends ExampleSource {
   label: string
 }
 
-export function ExampleFrame({ source, demo, label }: ExampleFrameProps) {
+export default function ExampleFrame({
+  source,
+  demo,
+  label,
+}: ExampleFrameProps) {
   const consumerSource = toConsumerSource(source)
 
   return (

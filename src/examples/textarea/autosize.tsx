@@ -11,7 +11,7 @@ const itinerary = [
   'Day 8: fly home.',
 ].join('\n')
 
-export function TextareaAutosize() {
+export default function TextareaAutosize() {
   return (
     <Textarea
       className="w-80"

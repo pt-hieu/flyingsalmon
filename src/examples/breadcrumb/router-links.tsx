@@ -6,7 +6,7 @@ import {
   BreadcrumbSeparator,
 } from '@/registry/ui/breadcrumb'
 
-export function BreadcrumbRouterLinks() {
+export default function BreadcrumbRouterLinks() {
   return (
     <Breadcrumb>
       <BreadcrumbItem link asChild>

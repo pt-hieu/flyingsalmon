@@ -16,7 +16,7 @@ import {
 import { Form } from '@/registry/ui/form'
 import { Input } from '@/registry/ui/input'
 
-export function DrawerPending() {
+export default function DrawerPending() {
   const formId = useId()
   const [open, setOpen] = useState(false)
   const [checking, setChecking] = useState(false)

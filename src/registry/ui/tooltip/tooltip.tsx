@@ -13,7 +13,7 @@ export interface TooltipProps extends Omit<
   children: React.ReactElement
 }
 
-export function Tooltip({
+export default function Tooltip({
   content,
   side = TooltipSide.Top,
   align = TooltipAlign.Center,

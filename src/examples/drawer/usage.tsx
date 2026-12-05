@@ -10,7 +10,7 @@ import {
   DrawerTrigger,
 } from '@/registry/ui/drawer'
 
-export function DrawerUsage() {
+export default function DrawerUsage() {
   return (
     <Drawer>
       <DrawerTrigger>

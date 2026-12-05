@@ -1,6 +1,6 @@
 import { RadioGroup, RadioGroupItem } from '@/registry/ui/radio-group'
 
-export function RadioGroupDemo() {
+export default function RadioGroupDemo() {
   return (
     <RadioGroup label="Pace" defaultValue="two-plans">
       <RadioGroupItem value="slow" label="Slow mornings, one plan a day" />

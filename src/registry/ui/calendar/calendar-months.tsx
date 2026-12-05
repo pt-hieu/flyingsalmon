@@ -4,14 +4,14 @@ import {
   RangeCalendarStateContext,
 } from 'react-aria-components'
 
-import { CalendarMonth } from './calendar-month'
+import CalendarMonth from './calendar-month'
 import { usePageDirection } from './use-page-direction'
 
 export interface CalendarMonthsProps {
   months: number
 }
 
-export function CalendarMonths({ months }: CalendarMonthsProps) {
+export default function CalendarMonths({ months }: CalendarMonthsProps) {
   const singleState = useContext(CalendarStateContext)
   const rangeState = useContext(RangeCalendarStateContext)
   const state = singleState ?? rangeState

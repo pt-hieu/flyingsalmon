@@ -11,7 +11,7 @@ import {
 } from '@/registry/ui/dialog'
 import { Input } from '@/registry/ui/input'
 
-export function DialogUsage() {
+export default function DialogUsage() {
   return (
     <Dialog>
       <DialogTrigger>

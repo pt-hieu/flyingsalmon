@@ -3,7 +3,7 @@ import { useState } from 'react'
 import { Button, ButtonSize, ButtonVariant } from '@/registry/ui/button'
 import { Switch } from '@/registry/ui/switch'
 
-export function SwitchFailedToggle() {
+export default function SwitchFailedToggle() {
   const [sharing, setSharing] = useState(false)
   const [saving, setSaving] = useState(false)
   const [failed, setFailed] = useState(false)

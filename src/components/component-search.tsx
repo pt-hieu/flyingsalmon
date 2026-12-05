@@ -36,7 +36,7 @@ function toOptionId(listboxId: string, index: number) {
   return `${listboxId}-option-${index}`
 }
 
-export function ComponentSearch() {
+export default function ComponentSearch() {
   const navigate = useNavigate()
   const triggerRef = useRef<HTMLButtonElement>(null)
   const listboxId = useId()

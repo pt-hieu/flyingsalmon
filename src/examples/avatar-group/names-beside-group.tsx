@@ -11,7 +11,7 @@ const travellers = [
 
 const visibleCount = 3
 
-export function AvatarGroupNamesBesideGroup() {
+export default function AvatarGroupNamesBesideGroup() {
   const firstNames = travellers
     .slice(0, visibleCount)
     .map((traveller) => traveller.name.split(' ')[0])

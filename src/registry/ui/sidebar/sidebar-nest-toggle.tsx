@@ -11,7 +11,10 @@ export interface SidebarNestToggleProps {
   label: React.ReactNode
 }
 
-export function SidebarNestToggle({ nest, label }: SidebarNestToggleProps) {
+export default function SidebarNestToggle({
+  nest,
+  label,
+}: SidebarNestToggleProps) {
   return (
     <button
       type="button"

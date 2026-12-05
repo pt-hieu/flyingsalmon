@@ -29,7 +29,7 @@ export interface ComboboxItemProps extends Omit<
   children: string
 }
 
-export function ComboboxItem({
+export default function ComboboxItem({
   value,
   disabled = false,
   description,

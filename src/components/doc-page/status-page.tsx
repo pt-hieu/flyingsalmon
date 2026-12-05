@@ -12,7 +12,7 @@ export interface StatusPageProps {
   actions?: React.ReactNode
 }
 
-export function StatusPage({ title, lead, actions }: StatusPageProps) {
+export default function StatusPage({ title, lead, actions }: StatusPageProps) {
   return (
     <article className={docPageClassName}>
       <header className={docPageHeaderClassName}>

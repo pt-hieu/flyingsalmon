@@ -3,7 +3,7 @@ import { useState } from 'react'
 
 import { Button, ButtonVariant } from '@/registry/ui/button'
 
-export function ButtonLoading() {
+export default function ButtonLoading() {
   const [saving, setSaving] = useState(false)
   const [searching, setSearching] = useState(false)
 

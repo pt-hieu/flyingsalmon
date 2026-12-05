@@ -6,7 +6,7 @@ export interface FormProps extends React.ComponentProps<'form'> {
   result?: React.ReactNode
 }
 
-export function Form({
+export default function Form({
   result,
   className,
   noValidate = true,

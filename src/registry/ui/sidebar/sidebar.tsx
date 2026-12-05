@@ -12,7 +12,7 @@ export type SidebarProps = Omit<
   'id' | 'onAnimationStart' | 'onDrag' | 'onDragStart' | 'onDragEnd'
 >
 
-export function Sidebar({ className, ...props }: SidebarProps) {
+export default function Sidebar({ className, ...props }: SidebarProps) {
   const { collapsed, layout, sidebarId, measured } = useSidebarSharedState()
 
   const isStrip = layout === SidebarLayout.Strip

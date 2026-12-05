@@ -7,7 +7,7 @@ export interface DropdownMenuTriggerProps extends Omit<
   children: React.ReactElement
 }
 
-export function DropdownMenuTrigger({
+export default function DropdownMenuTrigger({
   children,
   ...props
 }: DropdownMenuTriggerProps) {

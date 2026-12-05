@@ -2,7 +2,7 @@ import { useState } from 'react'
 
 import { Switch } from '@/registry/ui/switch'
 
-export function SwitchUsage() {
+export default function SwitchUsage() {
   const [offlineMaps, setOfflineMaps] = useState(false)
 
   return (

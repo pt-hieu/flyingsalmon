@@ -10,7 +10,7 @@ const places = [
   { id: 'place-da-nang', name: 'Da Nang', country: 'Vietnam' },
 ]
 
-export function ComboboxDemo() {
+export default function ComboboxDemo() {
   const [placeId, setPlaceId] = useState<string | null>(null)
   const [query, setQuery] = useState('')
 

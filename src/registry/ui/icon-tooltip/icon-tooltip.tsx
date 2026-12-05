@@ -9,7 +9,7 @@ export interface IconTooltipProps {
   children: React.ReactNode
 }
 
-export function IconTooltip({
+export default function IconTooltip({
   content,
   className,
   children,

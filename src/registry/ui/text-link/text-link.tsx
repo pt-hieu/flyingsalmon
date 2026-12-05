@@ -8,7 +8,7 @@ export interface TextLinkProps extends React.ComponentProps<'a'> {
   asChild?: boolean
 }
 
-export function TextLink({
+export default function TextLink({
   asChild = false,
   className,
   ...props

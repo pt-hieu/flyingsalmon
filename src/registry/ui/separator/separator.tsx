@@ -12,7 +12,7 @@ export interface SeparatorProps extends Omit<
   orientation?: SeparatorOrientation
 }
 
-export function Separator({
+export default function Separator({
   orientation = SeparatorOrientation.Horizontal,
   decorative = true,
   className,

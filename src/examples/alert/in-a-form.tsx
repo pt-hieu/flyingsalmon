@@ -10,7 +10,7 @@ import { Button, ButtonVariant } from '@/registry/ui/button'
 import { Form } from '@/registry/ui/form'
 import { Input, InputType } from '@/registry/ui/input'
 
-export function AlertInAForm() {
+export default function AlertInAForm() {
   const [loading, setLoading] = useState(false)
   const [failed, setFailed] = useState(false)
 

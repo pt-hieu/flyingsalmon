@@ -1,8 +1,8 @@
 import { Children, isValidElement } from 'react'
 
-import { ComboboxGroup } from './combobox-group'
-import { ComboboxLabel } from './combobox-label'
-import { ComboboxSeparator } from './combobox-separator'
+import ComboboxGroup from './combobox-group'
+import ComboboxLabel from './combobox-label'
+import ComboboxSeparator from './combobox-separator'
 
 const panelStructureParts = new Set<unknown>([
   ComboboxGroup,

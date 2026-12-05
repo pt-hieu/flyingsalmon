@@ -1,6 +1,6 @@
 import { Switch, SwitchSize } from '@/registry/ui/switch'
 
-export function SwitchSizes() {
+export default function SwitchSizes() {
   return (
     <div className="flex flex-col gap-4">
       {[SwitchSize.Default, SwitchSize.Small].map((size) => (

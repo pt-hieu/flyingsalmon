@@ -16,7 +16,7 @@ export interface NotesProps {
   children: React.ReactNode
 }
 
-export function Notes({ children }: NotesProps) {
+export default function Notes({ children }: NotesProps) {
   return (
     <section aria-labelledby="notes" className={docSectionClassName}>
       <Accordion type={AccordionType.Single}>

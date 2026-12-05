@@ -2,7 +2,7 @@ import { useRef, useState } from 'react'
 
 import { NumberField } from '@/registry/ui/number-field'
 
-export function NumberFieldLoading() {
+export default function NumberFieldLoading() {
   const [budgetPerPerson, setBudgetPerPerson] = useState<number | null>(1500)
   const [tripCount, setTripCount] = useState<number>()
   const [pricing, setPricing] = useState(false)

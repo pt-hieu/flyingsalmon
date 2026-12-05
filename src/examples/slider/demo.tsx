@@ -2,7 +2,7 @@ import { useState } from 'react'
 
 import { Slider } from '@/registry/ui/slider'
 
-export function SliderDemo() {
+export default function SliderDemo() {
   const [nightlyBudget, setNightlyBudget] = useState(150)
 
   return (

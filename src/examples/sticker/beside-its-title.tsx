@@ -6,7 +6,7 @@ import {
 import { Button } from '@/registry/ui/button'
 import { Sticker } from '@/registry/ui/sticker'
 
-export function StickerBesideItsTitle() {
+export default function StickerBesideItsTitle() {
   return (
     <div className="flex w-full max-w-lg items-center gap-6">
       <Sticker

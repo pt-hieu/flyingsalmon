@@ -10,7 +10,7 @@ export interface EmptyStateTitleProps extends React.ComponentProps<'h2'> {
   as?: EmptyStateTitleElement
 }
 
-export function EmptyStateTitle({
+export default function EmptyStateTitle({
   as = EmptyStateTitleElement.H2,
   id,
   className,

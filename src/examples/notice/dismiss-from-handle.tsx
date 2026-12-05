@@ -6,7 +6,7 @@ import { Card, CardContent } from '@/registry/ui/card'
 import { useNotice } from '@/registry/ui/notice'
 import type { NoticeHandle } from '@/registry/ui/notice'
 
-export function NoticeDismissFromHandle() {
+export default function NoticeDismissFromHandle() {
   const { show } = useNotice()
   const noticeHandle = useRef<NoticeHandle | null>(null)
   const [tripVisible, setTripVisible] = useState(false)

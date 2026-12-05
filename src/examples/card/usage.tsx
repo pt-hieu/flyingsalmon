@@ -6,7 +6,7 @@ import {
   CardTitle,
 } from '@/registry/ui/card'
 
-export function CardUsage() {
+export default function CardUsage() {
   return (
     <Card>
       <CardHeader>

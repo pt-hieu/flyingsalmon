@@ -10,7 +10,7 @@ import {
 } from '@/registry/ui/card'
 import { Skeleton, SkeletonVariant } from '@/registry/ui/skeleton'
 
-export function SkeletonLoadingRegion() {
+export default function SkeletonLoadingRegion() {
   const [loading, setLoading] = useState(true)
 
   return (

@@ -12,7 +12,7 @@ export interface NumberFieldSpinButtonProps {
   children: React.ReactNode
 }
 
-export function NumberFieldSpinButton({
+export default function NumberFieldSpinButton({
   label,
   size,
   error,

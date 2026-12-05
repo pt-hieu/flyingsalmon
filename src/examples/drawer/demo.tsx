@@ -21,7 +21,7 @@ const trips = [
   { destination: 'Da Nang', summary: '1 to 8 Aug, 2 travellers' },
 ]
 
-export function DrawerDemo() {
+export default function DrawerDemo() {
   const [destinationFilter, setDestinationFilter] = useState('')
 
   const visibleTrips = trips.filter((trip) =>

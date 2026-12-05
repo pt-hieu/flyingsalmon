@@ -1,6 +1,6 @@
 import { PageHeader, PageHeaderTitle } from '@/registry/ui/page-header'
 
-export function PageHeaderTitleOnly() {
+export default function PageHeaderTitleOnly() {
   return (
     <div className="w-full">
       <PageHeader>

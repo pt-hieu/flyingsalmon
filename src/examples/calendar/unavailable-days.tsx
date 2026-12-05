@@ -10,7 +10,7 @@ import { Calendar } from '@/registry/ui/calendar'
 
 const localToday = today(getLocalTimeZone())
 
-export function CalendarUnavailableDays() {
+export default function CalendarUnavailableDays() {
   const [departure, setDeparture] = useState<string | null>(null)
 
   return (

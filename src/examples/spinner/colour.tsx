@@ -1,6 +1,6 @@
 import { Spinner } from '@/registry/ui/spinner'
 
-export function SpinnerColour() {
+export default function SpinnerColour() {
   return (
     <>
       <span className="text-foreground">

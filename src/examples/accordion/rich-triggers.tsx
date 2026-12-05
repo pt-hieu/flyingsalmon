@@ -13,7 +13,7 @@ const travellers = [
   { name: 'Ken Sato', color: AvatarColor.Fuchsia },
 ]
 
-export function AccordionRichTriggers() {
+export default function AccordionRichTriggers() {
   return (
     <Accordion className="w-full max-w-sm" defaultValue={['flights']}>
       <AccordionItem value="flights">

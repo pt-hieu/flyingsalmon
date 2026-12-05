@@ -12,7 +12,7 @@ export type SidebarNestItemsProps = Omit<
   'id' | 'onAnimationStart' | 'onDrag' | 'onDragStart' | 'onDragEnd'
 >
 
-export function SidebarNestItems({
+export default function SidebarNestItems({
   className,
   ...props
 }: SidebarNestItemsProps) {

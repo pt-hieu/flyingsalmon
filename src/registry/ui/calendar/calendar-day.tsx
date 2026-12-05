@@ -14,7 +14,7 @@ export interface CalendarDayProps {
   date: CalendarDate
 }
 
-export function CalendarDay({ date }: CalendarDayProps) {
+export default function CalendarDay({ date }: CalendarDayProps) {
   const { mode, calendarDisabled } = useContext(CalendarAppearanceContext)
 
   return (

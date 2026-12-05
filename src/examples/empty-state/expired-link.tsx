@@ -9,7 +9,7 @@ import {
   EmptyStateTitle,
 } from '@/registry/ui/empty-state'
 
-export function EmptyStateExpiredLink() {
+export default function EmptyStateExpiredLink() {
   return (
     <div className="w-full max-w-md">
       <EmptyState>

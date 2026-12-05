@@ -13,7 +13,7 @@ interface Place {
   country: string
 }
 
-export function ComboboxRemoteResults() {
+export default function ComboboxRemoteResults() {
   const [placeId, setPlaceId] = useState<string | null>(null)
   const [query, setQuery] = useState('')
   const [results, setResults] = useState<Place[]>([])

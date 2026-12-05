@@ -12,7 +12,7 @@ import {
 } from '@/registry/ui/empty-state'
 import { ErrorState } from '@/registry/ui/error-state'
 
-export function ErrorStateDemo() {
+export default function ErrorStateDemo() {
   return (
     <ErrorState>
       <EmptyStateSticker

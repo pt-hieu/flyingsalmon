@@ -27,7 +27,7 @@ export interface AccordionMultipleProps extends AccordionSharedProps {
 
 export type AccordionProps = AccordionSingleProps | AccordionMultipleProps
 
-export function Accordion(props: AccordionProps) {
+export default function Accordion(props: AccordionProps) {
   const className = cn(accordionRootClassName, props.className)
 
   if (props.type === AccordionType.Single) {

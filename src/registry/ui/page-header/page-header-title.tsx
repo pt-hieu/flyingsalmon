@@ -2,7 +2,7 @@ import { cn } from '@/lib/utils'
 
 import { pageHeaderTitleClassName } from './classnames'
 
-export function PageHeaderTitle({
+export default function PageHeaderTitle({
   className,
   ...props
 }: React.ComponentProps<'h1'>) {

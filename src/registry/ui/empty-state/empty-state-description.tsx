@@ -4,7 +4,7 @@ import { emptyStateDescriptionClassName } from './classnames'
 
 export interface EmptyStateDescriptionProps extends React.ComponentProps<'p'> {}
 
-export function EmptyStateDescription({
+export default function EmptyStateDescription({
   className,
   ...props
 }: EmptyStateDescriptionProps) {

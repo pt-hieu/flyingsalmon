@@ -25,7 +25,7 @@ const tripPages = [
   { key: 'receipts', label: 'Receipts', icon: <Receipt /> },
 ]
 
-export function PageHeaderBesideSidebar() {
+export default function PageHeaderBesideSidebar() {
   const [currentKey, setCurrentKey] = useState('itinerary')
   const currentPage =
     tripPages.find((page) => page.key === currentKey) ?? tripPages[0]

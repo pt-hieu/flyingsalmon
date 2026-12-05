@@ -7,7 +7,7 @@ import {
 } from '@/registry/ui/card'
 import { TextLink } from '@/registry/ui/text-link'
 
-export function TextLinkOnACard() {
+export default function TextLinkOnACard() {
   return (
     <Card className="w-full max-w-sm">
       <CardHeader>

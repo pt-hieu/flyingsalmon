@@ -12,7 +12,7 @@ export interface SidebarNestProps extends React.ComponentProps<'div'> {
   onOpenChange?: (open: boolean) => void
 }
 
-export function SidebarNest({
+export default function SidebarNest({
   open: openProp,
   defaultOpen = false,
   onOpenChange,

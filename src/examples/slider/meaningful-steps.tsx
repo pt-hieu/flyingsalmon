@@ -8,7 +8,7 @@ const paceLevels = [
   'Packed days, early starts',
 ]
 
-export function SliderMeaningfulSteps() {
+export default function SliderMeaningfulSteps() {
   const [paceLevel, setPaceLevel] = useState(1)
 
   return (

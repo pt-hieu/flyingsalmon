@@ -2,8 +2,8 @@ import { Link, useSearch } from '@tanstack/react-router'
 
 import { Pagination } from '@/registry/ui/pagination'
 
-export function PaginationLinks() {
-  const { linkPage } = useSearch({ from: '/_docs/components/pagination' })
+export default function PaginationLinks() {
+  const { linkPage } = useSearch({ from: '/_docs/components/pagination/' })
 
   return (
     <Pagination

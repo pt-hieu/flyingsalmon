@@ -2,7 +2,7 @@ import { act, render, screen } from '@testing-library/react'
 import userEvent from '@testing-library/user-event'
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest'
 
-import { AlertInAForm } from '@/examples/alert/in-a-form'
+import AlertInAForm from '@/examples/alert/in-a-form'
 
 describe('AlertInAForm', () => {
   beforeEach(() => {

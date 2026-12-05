@@ -7,7 +7,7 @@ const frequentTravellers = [
   { id: 'traveller-linh', name: 'Linh Tran' },
 ]
 
-export function ComboboxMultipleFreeText() {
+export default function ComboboxMultipleFreeText() {
   const [travellers, setTravellers] = useState<string[]>(['traveller-brian'])
 
   return (

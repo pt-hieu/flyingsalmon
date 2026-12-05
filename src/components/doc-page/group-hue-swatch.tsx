@@ -11,7 +11,7 @@ export interface GroupHueSwatchProps {
   hue: GroupHue
 }
 
-export function GroupHueSwatch({ hue }: GroupHueSwatchProps) {
+export default function GroupHueSwatch({ hue }: GroupHueSwatchProps) {
   return (
     <div className={groupHueSwatchClassName}>
       <span className={cn(hue.solidClassName, groupHueChipClassName)}>

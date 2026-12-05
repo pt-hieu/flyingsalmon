@@ -16,7 +16,7 @@ import {
   ToggleGroupMode,
 } from '@/registry/ui/toggle-group'
 
-export function ToggleGroupInAForm() {
+export default function ToggleGroupInAForm() {
   const [savedInterests, setSavedInterests] = useState<string[]>(['food'])
   const [draftInterests, setDraftInterests] = useState<string[]>(['food'])
   const [saving, setSaving] = useState(false)

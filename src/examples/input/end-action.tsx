@@ -6,7 +6,7 @@ import { Input } from '@/registry/ui/input'
 
 const inviteLink = 'https://example.com/join/lisbon-long-weekend'
 
-export function InputEndAction() {
+export default function InputEndAction() {
   const [copied, setCopied] = useState(false)
   const [copyFailed, setCopyFailed] = useState(false)
 

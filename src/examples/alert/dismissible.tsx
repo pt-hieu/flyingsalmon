@@ -8,7 +8,7 @@ import {
 } from '@/registry/ui/alert'
 import { Button, ButtonSize, ButtonVariant } from '@/registry/ui/button'
 
-export function AlertDismissible() {
+export default function AlertDismissible() {
   const [open, setOpen] = useState(true)
 
   return (

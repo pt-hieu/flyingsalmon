@@ -7,7 +7,7 @@ The files that move together when the registry changes. `pnpm check` catches the
 1. `src/registry/ui/<name>/`, laid out as `CODING_STANDARDS.md` describes.
 2. A `registry:ui` item in `registry.json` listing every file in the folder outside `__test__`. `guidelines.md` is a `registry:file` with the target `@ui/<name>/guidelines.md`, so `shadcn add` copies it unchanged into the consumer's folder for the component; a `registry:ui` file goes through the CLI's code transforms.
 3. An entry in `src/components/component-catalog.ts`, and its overview tile in `src/components/component-preview.tsx`. _Checked_ by the type check: `previewByRoute` is typed over every catalog route.
-4. A docs page at `src/routes/_docs/components/<name>.tsx`.
+4. A docs page at `src/routes/_docs/components/<name>/index.tsx`.
 5. The component's root export in a group of `GROUPS` in `.design-sync/prepare.mjs`, and a preview at `.design-sync/previews/<Name>.tsx`.
 6. A `GLOSSARY.md` term when the component names a concept the glossary lacks.
 

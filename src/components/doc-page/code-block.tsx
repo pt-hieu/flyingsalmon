@@ -6,7 +6,7 @@ import {
   codeBlockPreClassName,
   codeTokenClassName,
 } from './classnames'
-import { CopyButton } from './copy-button'
+import CopyButton from './copy-button'
 import { highlightCode } from './highlight-code'
 import { CodeLanguage } from './types'
 import type { CodeTokenStyle } from './types'
@@ -17,7 +17,7 @@ export interface CodeBlockProps {
   label: string
 }
 
-export function CodeBlock({
+export default function CodeBlock({
   code,
   language = CodeLanguage.Tsx,
   label,

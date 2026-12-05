@@ -6,7 +6,7 @@ import {
   TabsTrigger,
 } from '@/registry/ui/tabs'
 
-export function TabsManualActivation() {
+export default function TabsManualActivation() {
   return (
     <Tabs
       defaultValue="overview"

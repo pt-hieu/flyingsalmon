@@ -8,7 +8,7 @@ import {
 
 const stops = ['Hanoi', 'Ninh Binh', 'Hoi An']
 
-export function TimelineSpacing() {
+export default function TimelineSpacing() {
   return (
     <Timeline className="[--timeline-spacing:--spacing(2)]">
       {stops.map((stop) => (

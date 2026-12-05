@@ -76,7 +76,7 @@ const travellerLinks: TripNavLink[] = [
   { key: 'settings', label: 'Settings', icon: <Settings /> },
 ]
 
-export function SidebarDemo() {
+export default function SidebarDemo() {
   const [currentKey, setCurrentKey] = useState('itinerary')
 
   function renderLink(link: TripNavLink) {

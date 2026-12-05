@@ -4,7 +4,7 @@ import { NumberField } from '@/registry/ui/number-field'
 
 const travellers = 4
 
-export function NumberFieldDescription() {
+export default function NumberFieldDescription() {
   const [budgetPerPerson, setBudgetPerPerson] = useState<number | null>(1800)
 
   const description =

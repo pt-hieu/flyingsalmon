@@ -2,7 +2,7 @@ import { useState } from 'react'
 
 import { Select, SelectItem } from '@/registry/ui/select'
 
-export function SelectUsage() {
+export default function SelectUsage() {
   const [currency, setCurrency] = useState<string>()
 
   return (

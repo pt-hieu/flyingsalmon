@@ -8,7 +8,7 @@ import {
   TableRow,
 } from '@/registry/ui/table'
 
-export function BadgeInATableRow() {
+export default function BadgeInATableRow() {
   return (
     <Table>
       <TableHeader>

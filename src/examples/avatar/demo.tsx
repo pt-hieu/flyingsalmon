@@ -1,6 +1,6 @@
 import { Avatar, AvatarColor } from '@/registry/ui/avatar'
 
-export function AvatarDemo() {
+export default function AvatarDemo() {
   return (
     <>
       <Avatar src="/avatar-sample-sky-300.svg" name="Brian Nguyen" />

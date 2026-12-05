@@ -8,7 +8,7 @@ export interface DialogTitleProps extends React.ComponentProps<
   typeof DialogPrimitive.Title
 > {}
 
-export function DialogTitle({ className, ...props }: DialogTitleProps) {
+export default function DialogTitle({ className, ...props }: DialogTitleProps) {
   return (
     <DialogPrimitive.Title
       className={cn(dialogTitleClassName, className)}

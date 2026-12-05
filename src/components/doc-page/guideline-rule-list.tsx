@@ -15,7 +15,7 @@ export interface GuidelineRuleListProps {
   rules: GuidelineRule[]
 }
 
-export function GuidelineRuleList({ rules }: GuidelineRuleListProps) {
+export default function GuidelineRuleList({ rules }: GuidelineRuleListProps) {
   return (
     <ul className={guidelineRuleListClassName}>
       {rules.map(({ verdict, rule, reason }) => {

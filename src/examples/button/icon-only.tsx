@@ -2,7 +2,7 @@ import { Heart, Pencil, Plus } from 'lucide-react'
 
 import { Button, ButtonSize, ButtonVariant } from '@/registry/ui/button'
 
-export function ButtonIconOnly() {
+export default function ButtonIconOnly() {
   return (
     <>
       <Button size={ButtonSize.Icon} aria-label="Add a place" icon={<Plus />} />

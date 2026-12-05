@@ -31,7 +31,7 @@ const packingItems = [
   'Spare cash',
 ]
 
-export function DialogScrollingBody() {
+export default function DialogScrollingBody() {
   const [packed, setPacked] = useState<string[]>([])
 
   function togglePacked(item: string, checked: boolean) {

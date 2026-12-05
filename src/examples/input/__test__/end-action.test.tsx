@@ -2,7 +2,7 @@ import { render, screen } from '@testing-library/react'
 import userEvent from '@testing-library/user-event'
 import { describe, expect, it, vi } from 'vitest'
 
-import { InputEndAction } from '@/examples/input/end-action'
+import InputEndAction from '@/examples/input/end-action'
 
 describe('InputEndAction', () => {
   it('confirms the copy once the invite link is on the clipboard', async () => {
