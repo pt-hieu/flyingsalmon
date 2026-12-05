@@ -10,6 +10,8 @@ export const tabsTriggerClassName = cn(
   'disabled:pointer-events-none disabled:opacity-50',
 )
 
+export const tabsContentClassName = 'pt-4'
+
 export const tabsActiveIndicatorClassName =
   'bg-indicator absolute inset-x-0 -bottom-2 h-0.5 rounded-full'
 

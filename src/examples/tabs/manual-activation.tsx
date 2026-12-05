@@ -18,20 +18,20 @@ export default function TabsManualActivation() {
         <TabsTrigger value="map">Map</TabsTrigger>
         <TabsTrigger value="photos">Photos</TabsTrigger>
       </TabsList>
-      <TabsContent
-        value="overview"
-        className="text-muted-foreground pt-4 text-sm"
-      >
-        Dates, destination, and travellers for Lisbon long weekend.
+      <TabsContent value="overview">
+        <p className="text-muted-foreground text-sm">
+          Dates, destination, and travellers for Lisbon long weekend.
+        </p>
       </TabsContent>
-      <TabsContent value="map" className="text-muted-foreground pt-4 text-sm">
-        An interactive map that loads when you open it.
+      <TabsContent value="map">
+        <p className="text-muted-foreground text-sm">
+          An interactive map that loads when you open it.
+        </p>
       </TabsContent>
-      <TabsContent
-        value="photos"
-        className="text-muted-foreground pt-4 text-sm"
-      >
-        A gallery of photos from past visits.
+      <TabsContent value="photos">
+        <p className="text-muted-foreground text-sm">
+          A gallery of photos from past visits.
+        </p>
       </TabsContent>
     </Tabs>
   )

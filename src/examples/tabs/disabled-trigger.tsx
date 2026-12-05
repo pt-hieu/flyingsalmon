@@ -10,17 +10,13 @@ export default function TabsDisabledTrigger() {
           Receipts
         </TabsTrigger>
       </TabsList>
-      <TabsContent
-        value="itinerary"
-        className="text-muted-foreground pt-4 text-sm"
-      >
-        Three days in Lisbon, one plan each morning.
+      <TabsContent value="itinerary">
+        <p className="text-muted-foreground text-sm">
+          Three days in Lisbon, one plan each morning.
+        </p>
       </TabsContent>
-      <TabsContent
-        value="bookings"
-        className="text-muted-foreground pt-4 text-sm"
-      >
-        Nothing is booked yet.
+      <TabsContent value="bookings">
+        <p className="text-muted-foreground text-sm">Nothing is booked yet.</p>
       </TabsContent>
     </Tabs>
   )

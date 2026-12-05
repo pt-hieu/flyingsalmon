@@ -8,14 +8,13 @@ export default function TabsKeepPanelState() {
         <TabsTrigger value="notes">Notes</TabsTrigger>
         <TabsTrigger value="places">Places</TabsTrigger>
       </TabsList>
-      <TabsContent value="notes" forceMount className="pt-4">
+      <TabsContent value="notes" forceMount>
         <Input label="Note for the trip" placeholder="Book Sintra tickets" />
       </TabsContent>
-      <TabsContent
-        value="places"
-        className="text-muted-foreground pt-4 text-sm"
-      >
-        Alfama, Belém, and Time Out Market.
+      <TabsContent value="places">
+        <p className="text-muted-foreground text-sm">
+          Alfama, Belém, and Time Out Market.
+        </p>
       </TabsContent>
     </Tabs>
   )
