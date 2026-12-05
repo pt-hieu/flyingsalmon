@@ -28,7 +28,7 @@ export interface TextareaProps extends Omit<TextareaElementProps, 'rows'> {
   maxRows?: number
 }
 
-export function Textarea({
+export default function Textarea({
   label,
   error,
   description,

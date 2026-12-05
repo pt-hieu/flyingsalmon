@@ -5,7 +5,7 @@ import {
   AccordionTrigger,
 } from '@/registry/ui/accordion'
 
-export function AccordionDemo() {
+export default function AccordionDemo() {
   return (
     <Accordion className="w-full max-w-sm" defaultValue={['bookings']}>
       <AccordionItem value="bookings">

@@ -17,7 +17,7 @@ import {
   numberFieldInputClassName,
   numberFieldWrapperClassName,
 } from './classnames'
-import { NumberFieldControls } from './number-field-controls'
+import NumberFieldControls from './number-field-controls'
 import {
   formatNumber,
   resolveLocale,
@@ -55,7 +55,7 @@ export interface NumberFieldProps extends Omit<
   locale?: string
 }
 
-export function NumberField({
+export default function NumberField({
   label,
   size = NumberFieldSize.Default,
   error,

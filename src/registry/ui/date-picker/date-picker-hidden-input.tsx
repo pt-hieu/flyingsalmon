@@ -7,7 +7,7 @@ export interface DatePickerHiddenInputProps {
   disabled: boolean
 }
 
-export function DatePickerHiddenInput({
+export default function DatePickerHiddenInput({
   name,
   value,
   required,

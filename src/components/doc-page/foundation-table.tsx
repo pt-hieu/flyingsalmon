@@ -3,13 +3,13 @@ import {
   tableGroupClassName,
   tableTextCellClassName,
 } from './classnames'
-import { DataTable } from './data-table'
-import { DocSubheading } from './doc-subheading'
+import DataTable from './data-table'
+import DocSubheading from './doc-subheading'
 import type { FoundationTableSection } from './types'
 
 export interface FoundationTableProps extends FoundationTableSection {}
 
-export function FoundationTable({
+export default function FoundationTable({
   title,
   description,
   headings = ['Sample', 'Token', 'Value', 'Job'],

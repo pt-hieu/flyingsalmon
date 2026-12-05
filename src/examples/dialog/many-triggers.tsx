@@ -19,7 +19,7 @@ import {
 } from '@/registry/ui/dropdown-menu'
 import { Input } from '@/registry/ui/input'
 
-export function DialogManyTriggers() {
+export default function DialogManyTriggers() {
   const [planOpen, setPlanOpen] = useState(false)
 
   return (

@@ -15,7 +15,7 @@ const registryConfiguration = `{
   }
 }`
 
-export function HomeIntro() {
+export default function HomeIntro() {
   return (
     <div className={cn(docPageClassName, 'max-w-none pb-0')}>
       <header className="flex flex-col gap-4">

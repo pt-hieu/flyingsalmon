@@ -5,7 +5,7 @@ import { cn } from '@/lib/utils'
 import { timelineItemClassName } from './classnames'
 import { TimelineOrientationContext } from './context'
 
-export function TimelineItem({
+export default function TimelineItem({
   className,
   ...props
 }: React.ComponentProps<'li'>) {

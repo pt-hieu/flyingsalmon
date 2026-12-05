@@ -6,7 +6,7 @@ import {
   numberFieldLoadingSlotVariants,
   numberFieldSpinnerErrorClassName,
 } from './classnames'
-import { NumberFieldSpinButton } from './number-field-spin-button'
+import NumberFieldSpinButton from './number-field-spin-button'
 import type { NumberFieldSize } from './types'
 import { spinnerSizeFor } from './utils'
 
@@ -21,7 +21,7 @@ export interface NumberFieldControlsProps {
   onIncrease: () => void
 }
 
-export function NumberFieldControls({
+export default function NumberFieldControls({
   size,
   error,
   loading,

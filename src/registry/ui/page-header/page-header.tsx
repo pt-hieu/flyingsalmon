@@ -5,7 +5,7 @@ import {
   pageHeaderRowClassName,
 } from './classnames'
 
-export function PageHeader({
+export default function PageHeader({
   className,
   children,
   ...props

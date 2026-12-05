@@ -16,7 +16,7 @@ export interface DropdownMenuItemProps extends Omit<
   asChild?: boolean
 }
 
-export function DropdownMenuItem({
+export default function DropdownMenuItem({
   variant = DropdownMenuItemVariant.Default,
   icon,
   asChild = false,

@@ -2,7 +2,7 @@ import { useState } from 'react'
 
 import { Textarea } from '@/registry/ui/textarea'
 
-export function TextareaUsage() {
+export default function TextareaUsage() {
   const [tripNotes, setTripNotes] = useState('')
 
   return (

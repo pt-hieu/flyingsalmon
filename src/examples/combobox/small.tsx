@@ -7,7 +7,7 @@ import {
   ComboboxSize,
 } from '@/registry/ui/combobox'
 
-export function ComboboxSmall() {
+export default function ComboboxSmall() {
   const [interestIds, setInterestIds] = useState<string[]>(['food'])
 
   return (

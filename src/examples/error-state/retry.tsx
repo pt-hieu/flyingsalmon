@@ -15,7 +15,7 @@ enum PlacesStatus {
   Loaded = 'loaded',
 }
 
-export function ErrorStateRetry() {
+export default function ErrorStateRetry() {
   const [status, setStatus] = useState(PlacesStatus.Failed)
   const [attempts, setAttempts] = useState(0)
 

@@ -7,7 +7,7 @@ import {
   PageHeaderTitle,
 } from '@/registry/ui/page-header'
 
-export function PageHeaderWrapping() {
+export default function PageHeaderWrapping() {
   return (
     <div className="w-full space-y-10">
       <TripPageHeader />

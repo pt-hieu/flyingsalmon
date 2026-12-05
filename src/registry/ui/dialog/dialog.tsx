@@ -12,7 +12,7 @@ export interface DialogProps extends Omit<
   pending?: boolean
 }
 
-export function Dialog({
+export default function Dialog({
   size = DialogSize.Default,
   dismissible = true,
   pending = false,

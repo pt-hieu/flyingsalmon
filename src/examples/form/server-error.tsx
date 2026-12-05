@@ -10,7 +10,7 @@ import { Button, ButtonVariant } from '@/registry/ui/button'
 import { Form, FormActions } from '@/registry/ui/form'
 import { Input } from '@/registry/ui/input'
 
-export function FormServerError() {
+export default function FormServerError() {
   const [saving, setSaving] = useState(false)
   const [failed, setFailed] = useState(false)
 

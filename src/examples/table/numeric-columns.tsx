@@ -8,7 +8,7 @@ import {
   TableRow,
 } from '@/registry/ui/table'
 
-export function TableNumericColumns() {
+export default function TableNumericColumns() {
   return (
     <Table>
       <TableHeader>

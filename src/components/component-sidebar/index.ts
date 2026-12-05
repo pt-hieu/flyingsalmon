@@ -1,1 +1,1 @@
-export { ComponentSidebar } from './component-sidebar'
+export { default as ComponentSidebar } from './component-sidebar'

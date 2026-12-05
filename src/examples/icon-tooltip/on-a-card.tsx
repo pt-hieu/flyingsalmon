@@ -9,7 +9,7 @@ import {
 } from '@/registry/ui/card'
 import { IconTooltip } from '@/registry/ui/icon-tooltip'
 
-export function IconTooltipOnACard() {
+export default function IconTooltipOnACard() {
   return (
     <Card className="w-72">
       <CardHeader>

@@ -46,7 +46,7 @@ const notices: { label: string; notice: NoticeInput }[] = [
   },
 ]
 
-export function NoticeVariants() {
+export default function NoticeVariants() {
   const { show } = useNotice()
 
   return (

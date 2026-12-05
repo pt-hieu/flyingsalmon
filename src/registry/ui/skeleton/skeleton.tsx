@@ -10,7 +10,7 @@ export interface SkeletonProps extends Omit<
   variant?: SkeletonVariant
 }
 
-export function Skeleton({
+export default function Skeleton({
   variant = SkeletonVariant.Text,
   className,
   ...props

@@ -1,6 +1,6 @@
 import { Skeleton, SkeletonVariant } from '@/registry/ui/skeleton'
 
-export function SkeletonVariants() {
+export default function SkeletonVariants() {
   return (
     <div className="w-full max-w-xs space-y-3">
       <Skeleton />

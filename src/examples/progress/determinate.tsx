@@ -3,7 +3,7 @@ import { useState } from 'react'
 import { Button, ButtonSize, ButtonVariant } from '@/registry/ui/button'
 import { Progress } from '@/registry/ui/progress'
 
-export function ProgressDeterminate() {
+export default function ProgressDeterminate() {
   const [value, setValue] = useState(20)
 
   return (

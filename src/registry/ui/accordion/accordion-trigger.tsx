@@ -17,7 +17,7 @@ export type AccordionTriggerProps = React.ComponentProps<
   typeof AccordionPrimitive.Trigger
 >
 
-export function AccordionTrigger({
+export default function AccordionTrigger({
   asChild = false,
   className,
   children,

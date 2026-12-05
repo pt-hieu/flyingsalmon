@@ -1,6 +1,6 @@
 import { Input, InputType } from '@/registry/ui/input'
 
-export function InputError() {
+export default function InputError() {
   return (
     <Input
       className="w-72"

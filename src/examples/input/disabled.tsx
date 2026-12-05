@@ -1,6 +1,6 @@
 import { Input } from '@/registry/ui/input'
 
-export function InputDisabled() {
+export default function InputDisabled() {
   return (
     <Input
       className="w-72"

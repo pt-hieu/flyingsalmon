@@ -2,7 +2,7 @@ import { cn } from '@/lib/utils'
 
 import { pageHeaderActionsClassName } from './classnames'
 
-export function PageHeaderActions({
+export default function PageHeaderActions({
   className,
   ...props
 }: React.ComponentProps<'div'>) {

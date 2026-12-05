@@ -35,7 +35,7 @@ interface Trip {
   dates: DatePickerRange | null
 }
 
-export function DialogDemo() {
+export default function DialogDemo() {
   const formId = useId()
   const [open, setOpen] = useState(false)
   const [trips, setTrips] = useState<Trip[]>([

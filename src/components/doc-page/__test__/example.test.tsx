@@ -2,7 +2,7 @@ import { render, screen } from '@testing-library/react'
 import userEvent from '@testing-library/user-event'
 import { describe, expect, it, vi } from 'vitest'
 
-import { Example } from '@/components/doc-page/example'
+import Example from '@/components/doc-page/example'
 
 const source = `import { Button } from '@/registry/ui/button'
 import { cn } from '@/registry/lib/utils'

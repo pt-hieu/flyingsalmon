@@ -36,7 +36,7 @@ const noticeOffsetsByLayout = {
   [SidebarLayout.Strip]: '[--notice-offset-top:calc(var(--bar-height)*2)]',
 }
 
-export function NoticePlacedInAppShell() {
+export default function NoticePlacedInAppShell() {
   const [currentKey, setCurrentKey] = useState('itinerary')
   const currentPage =
     tripPages.find((page) => page.key === currentKey) ?? tripPages[0]

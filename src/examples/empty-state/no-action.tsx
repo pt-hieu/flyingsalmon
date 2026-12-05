@@ -10,7 +10,7 @@ import {
   EmptyStateTitleElement,
 } from '@/registry/ui/empty-state'
 
-export function EmptyStateNoAction() {
+export default function EmptyStateNoAction() {
   return (
     <Card className="w-full max-w-md">
       <CardContent>

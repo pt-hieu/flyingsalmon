@@ -19,7 +19,7 @@ export interface KeyboardTableProps {
   rows: KeyboardRow[]
 }
 
-export function KeyboardTable({ rows }: KeyboardTableProps) {
+export default function KeyboardTable({ rows }: KeyboardTableProps) {
   return (
     <Table>
       <TableHeader>

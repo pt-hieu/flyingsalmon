@@ -1,11 +1,11 @@
-import { CodeBlock } from './code-block'
+import CodeBlock from './code-block'
 import { CodeLanguage } from './types'
 
 export interface InstallCommandProps {
   name: string
 }
 
-export function InstallCommand({ name }: InstallCommandProps) {
+export default function InstallCommand({ name }: InstallCommandProps) {
   return (
     <CodeBlock
       code={`npx shadcn@latest add @flyingsalmon/${name}`}

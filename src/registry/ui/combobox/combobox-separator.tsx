@@ -2,7 +2,7 @@ import { cn } from '@/lib/utils'
 
 import { comboboxSeparatorClassName } from './classnames'
 
-export function ComboboxSeparator({
+export default function ComboboxSeparator({
   className,
   ...props
 }: React.ComponentProps<'div'>) {

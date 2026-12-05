@@ -1,6 +1,6 @@
 import { Tabs, TabsContent, TabsList, TabsTrigger } from '@/registry/ui/tabs'
 
-export function TabsUsage() {
+export default function TabsUsage() {
   return (
     <Tabs defaultValue="itinerary">
       <TabsList>

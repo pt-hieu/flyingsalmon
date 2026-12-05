@@ -3,7 +3,7 @@ import { Share2 } from 'lucide-react'
 import { Button, ButtonSize, ButtonVariant } from '@/registry/ui/button'
 import { Tooltip } from '@/registry/ui/tooltip'
 
-export function TooltipUsage() {
+export default function TooltipUsage() {
   return (
     <Tooltip content="Share the trip">
       <Button

@@ -8,7 +8,7 @@ import {
   DropdownMenuTrigger,
 } from '@/registry/ui/dropdown-menu'
 
-export function DropdownMenuDisabledItem() {
+export default function DropdownMenuDisabledItem() {
   return (
     <DropdownMenu>
       <DropdownMenuTrigger>

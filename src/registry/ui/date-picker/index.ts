@@ -1,5 +1,5 @@
 export {
-  DatePicker,
+  default as DatePicker,
   type DatePickerProps,
   type DatePickerRangeProps,
   type DatePickerSingleProps,

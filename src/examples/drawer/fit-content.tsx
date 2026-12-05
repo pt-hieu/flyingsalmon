@@ -42,7 +42,7 @@ const stops = [
   },
 ]
 
-export function DrawerFitContent() {
+export default function DrawerFitContent() {
   return (
     <Drawer>
       <DrawerTrigger>

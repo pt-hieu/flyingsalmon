@@ -5,6 +5,6 @@ export interface DropdownMenuProps extends Omit<
   'modal'
 > {}
 
-export function DropdownMenu(props: DropdownMenuProps) {
+export default function DropdownMenu(props: DropdownMenuProps) {
   return <DropdownMenuPrimitive.Root modal {...props} />
 }

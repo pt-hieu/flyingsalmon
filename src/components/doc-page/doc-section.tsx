@@ -10,7 +10,7 @@ export interface DocSectionProps {
   children: React.ReactNode
 }
 
-export function DocSection({ title, children }: DocSectionProps) {
+export default function DocSection({ title, children }: DocSectionProps) {
   const anchorId = toAnchorId(title)
 
   return (

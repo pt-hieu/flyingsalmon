@@ -15,7 +15,7 @@ const travellers = [
   { id: 'minh', name: 'Minh Pham', color: AvatarColor.Fuchsia },
 ]
 
-export function AvatarGroupOnACard() {
+export default function AvatarGroupOnACard() {
   return (
     <Card className="w-full max-w-sm">
       <CardHeader>

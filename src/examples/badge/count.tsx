@@ -1,6 +1,6 @@
 import { Badge, BadgeVariant } from '@/registry/ui/badge'
 
-export function BadgeCount() {
+export default function BadgeCount() {
   return (
     <p className="flex items-center gap-2 text-sm font-medium">
       Places to visit

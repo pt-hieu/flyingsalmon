@@ -1,6 +1,6 @@
 import { Separator } from '@/registry/ui/separator'
 
-export function SeparatorSpacing() {
+export default function SeparatorSpacing() {
   return (
     <>
       <div className="flex w-full max-w-xs flex-col gap-2">

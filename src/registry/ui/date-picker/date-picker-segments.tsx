@@ -23,7 +23,7 @@ export interface DatePickerSegmentsProps extends DatePickerLimits {
   invalid: boolean
 }
 
-export function DatePickerSegments({
+export default function DatePickerSegments({
   'aria-label': ariaLabel,
   value,
   onChange,

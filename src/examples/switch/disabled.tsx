@@ -1,6 +1,6 @@
 import { Switch } from '@/registry/ui/switch'
 
-export function SwitchDisabled() {
+export default function SwitchDisabled() {
   return (
     <div className="flex flex-wrap items-center gap-6">
       <Switch label="Offline maps" disabled />

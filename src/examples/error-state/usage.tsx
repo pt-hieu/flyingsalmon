@@ -6,7 +6,7 @@ import {
 } from '@/registry/ui/empty-state'
 import { ErrorState } from '@/registry/ui/error-state'
 
-export function ErrorStateUsage({ onRetry }: { onRetry: () => void }) {
+export default function ErrorStateUsage({ onRetry }: { onRetry: () => void }) {
   return (
     <ErrorState>
       <EmptyStateTitle>The places did not load</EmptyStateTitle>

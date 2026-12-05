@@ -1,7 +1,7 @@
 import { NumberField, NumberFieldSize } from '@/registry/ui/number-field'
 import { Switch, SwitchSize } from '@/registry/ui/switch'
 
-export function SwitchInARowOfFields() {
+export default function SwitchInARowOfFields() {
   return (
     <div className="flex w-full flex-col gap-8">
       <div className="flex items-end gap-4">

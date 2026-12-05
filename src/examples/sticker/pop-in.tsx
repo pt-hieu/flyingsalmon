@@ -5,7 +5,7 @@ import {
 } from '@/components/house-sticker'
 import { Sticker } from '@/registry/ui/sticker'
 
-export function StickerPopIn() {
+export default function StickerPopIn() {
   return (
     <Sticker
       art={houseStickerArt}

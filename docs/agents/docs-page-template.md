@@ -1,6 +1,6 @@
 # Docs page template
 
-Every component page is one `DocPage` from `src/components/doc-page`. The template fixes the section order and headings; the page supplies content. The route's `head` is `docPageHead(title, lead)`, and a link to another docs page in prose is a `DocTextLink`. The three reference pages are `src/routes/_docs/components/button.tsx` (simple), `dialog.tsx` (composed parts, a notice-backed example), and `combobox.tsx` (a long example ladder). Copy their shape.
+Every component page is one `DocPage` from `src/components/doc-page`. The template fixes the section order and headings; the page supplies content. The route's `head` is `docPageHead(title, lead)`, and a link to another docs page in prose is a `DocTextLink`. The three reference pages are `src/routes/_docs/components/button/index.tsx` (simple), `dialog/index.tsx` (composed parts, a notice-backed example), and `combobox/index.tsx` (a long example ladder). Copy their shape.
 
 ## Sections
 
@@ -64,12 +64,12 @@ Design guidelines for the flyingsalmon Dialog component. An alternative linked t
 
 ## Examples
 
-One file per example at `src/examples/<component>/<example-name>.tsx`, in kebab case. Each file exports one component named `<Component><ExampleName>` in PascalCase (`src/examples/dialog/server-error.tsx` exports `DialogServerError`). The hero is `demo.tsx` and the usage snippet is `usage.tsx`.
+One file per example at `src/examples/<component>/<example-name>.tsx`, in kebab case. Each file default-exports one component named `<Component><ExampleName>` in PascalCase (`src/examples/dialog/server-error.tsx` is `export default function DialogServerError()`). The hero is `demo.tsx` and the usage snippet is `usage.tsx`.
 
 The page imports each file twice, once to render and once as text:
 
 ```tsx
-import { DialogLarge } from '@/examples/dialog/large'
+import DialogLarge from '@/examples/dialog/large'
 import largeSource from '@/examples/dialog/large.tsx?raw'
 
 ;<Example caption="Large size" description="…" source={largeSource}>

@@ -5,7 +5,7 @@ import { DatePicker } from '@/registry/ui/date-picker'
 
 const localToday = today(getLocalTimeZone())
 
-export function DatePickerDemo() {
+export default function DatePickerDemo() {
   const [departure, setDeparture] = useState<string | null>(
     localToday.add({ days: 3 }).toString(),
   )

@@ -1,7 +1,7 @@
 import { createFileRoute } from '@tanstack/react-router'
 
-import { ComponentsOverview } from '@/components/components-overview'
-import { HomeIntro } from '@/components/home-intro'
+import ComponentsOverview from '@/components/components-overview'
+import HomeIntro from '@/components/home-intro'
 import { useSearchParamDraft } from '@/components/use-search-param-draft'
 
 interface OverviewSearch {

@@ -6,7 +6,7 @@ import {
   BreadcrumbSeparator,
 } from '@/registry/ui/breadcrumb'
 
-export function BreadcrumbCollapsed() {
+export default function BreadcrumbCollapsed() {
   return (
     <Breadcrumb>
       <BreadcrumbItem link href="#">

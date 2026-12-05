@@ -7,7 +7,7 @@ export interface DropdownMenuSeparatorProps extends React.ComponentProps<
   typeof DropdownMenuPrimitive.Separator
 > {}
 
-export function DropdownMenuSeparator({
+export default function DropdownMenuSeparator({
   className,
   ...props
 }: DropdownMenuSeparatorProps) {

@@ -4,6 +4,6 @@ export interface DropdownMenuGroupProps extends React.ComponentProps<
   typeof DropdownMenuPrimitive.Group
 > {}
 
-export function DropdownMenuGroup(props: DropdownMenuGroupProps) {
+export default function DropdownMenuGroup(props: DropdownMenuGroupProps) {
   return <DropdownMenuPrimitive.Group {...props} />
 }

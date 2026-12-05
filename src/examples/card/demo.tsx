@@ -8,7 +8,7 @@ import {
   CardTitleElement,
 } from '@/registry/ui/card'
 
-export function CardDemo() {
+export default function CardDemo() {
   return (
     <Card className="w-72">
       <CardHeader>

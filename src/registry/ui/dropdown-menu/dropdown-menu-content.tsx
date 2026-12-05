@@ -13,7 +13,7 @@ export interface DropdownMenuContentProps extends Pick<
   align?: PanelAlign
 }
 
-export function DropdownMenuContent({
+export default function DropdownMenuContent({
   side = PanelSide.Bottom,
   align = PanelAlign.Center,
   className,

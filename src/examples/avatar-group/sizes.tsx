@@ -8,7 +8,7 @@ const travellers = [
   { id: 'hoa', name: 'Hoa Le', color: AvatarColor.Blue },
 ]
 
-export function AvatarGroupSizes() {
+export default function AvatarGroupSizes() {
   return (
     <>
       <AvatarGroup items={travellers} aria-label="Hanoi in spring travellers" />

@@ -6,7 +6,7 @@ import { errorStateClassName } from './classnames'
 
 export interface ErrorStateProps extends Omit<EmptyStateProps, 'role'> {}
 
-export function ErrorState({ className, ...props }: ErrorStateProps) {
+export default function ErrorState({ className, ...props }: ErrorStateProps) {
   return (
     <EmptyState
       data-slot="error-state"

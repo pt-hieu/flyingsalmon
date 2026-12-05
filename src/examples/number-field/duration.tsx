@@ -1,6 +1,6 @@
 import { NumberField } from '@/registry/ui/number-field'
 
-export function NumberFieldDuration() {
+export default function NumberFieldDuration() {
   return (
     <NumberField
       className="w-64"

@@ -1,6 +1,6 @@
 import { Avatar, AvatarColor } from '@/registry/ui/avatar'
 
-export function AvatarNameBesideAvatar() {
+export default function AvatarNameBesideAvatar() {
   return (
     <span className="flex items-center gap-2">
       <Avatar name="Linh Tran" alt="" color={AvatarColor.Cyan} />

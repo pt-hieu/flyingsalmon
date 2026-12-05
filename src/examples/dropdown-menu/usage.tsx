@@ -11,7 +11,7 @@ interface DropdownMenuUsageProps {
   onDuplicate: () => void
 }
 
-export function DropdownMenuUsage({
+export default function DropdownMenuUsage({
   onRename,
   onDuplicate,
 }: DropdownMenuUsageProps) {

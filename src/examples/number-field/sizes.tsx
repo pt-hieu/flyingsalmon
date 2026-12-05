@@ -1,6 +1,6 @@
 import { NumberField, NumberFieldSize } from '@/registry/ui/number-field'
 
-export function NumberFieldSizes() {
+export default function NumberFieldSizes() {
   return (
     <>
       <NumberField

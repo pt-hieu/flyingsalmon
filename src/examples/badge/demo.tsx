@@ -1,6 +1,6 @@
 import { Badge, BadgeVariant } from '@/registry/ui/badge'
 
-export function BadgeDemo() {
+export default function BadgeDemo() {
   return (
     <>
       <Badge>Underway</Badge>

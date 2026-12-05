@@ -4,7 +4,7 @@ import { useCallback, useMemo, useRef, useState } from 'react'
 import { springSettle } from '@/registry/lib/motion'
 
 import { noticeLiveRegionClassName, noticeOutletClassName } from './classnames'
-import { NoticeCard } from './notice-card'
+import NoticeCard from './notice-card'
 import { NoticeContext } from './notice-context'
 import {
   NoticeDismissReason,
@@ -22,7 +22,7 @@ export interface NoticeProviderProps {
   children?: React.ReactNode
 }
 
-export function NoticeProvider({ children }: NoticeProviderProps) {
+export default function NoticeProvider({ children }: NoticeProviderProps) {
   const [shownNotice, setShownNotice] = useState<ShownNotice | null>(null)
   const shownNoticeRef = useRef<ShownNotice | null>(null)
   const nextSequence = useRef(0)

@@ -9,7 +9,7 @@ import {
   EmptyStateTitle,
 } from '@/registry/ui/empty-state'
 
-export function EmptyStateIconArt() {
+export default function EmptyStateIconArt() {
   return (
     <EmptyState>
       <EmptyStateIcon>

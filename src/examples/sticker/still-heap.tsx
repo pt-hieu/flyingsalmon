@@ -15,7 +15,7 @@ import {
 } from '@/components/snapped-pencil-sticker'
 import { Sticker } from '@/registry/ui/sticker'
 
-export function StickerStillHeap() {
+export default function StickerStillHeap() {
   return (
     <div className="flex w-full max-w-lg items-center">
       <Sticker

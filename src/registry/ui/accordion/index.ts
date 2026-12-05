@@ -1,16 +1,19 @@
 export {
-  Accordion,
+  default as Accordion,
   type AccordionMultipleProps,
   type AccordionProps,
   type AccordionSingleProps,
 } from './accordion'
 export {
-  AccordionContent,
+  default as AccordionContent,
   type AccordionContentProps,
 } from './accordion-content'
-export { AccordionItem, type AccordionItemProps } from './accordion-item'
 export {
-  AccordionTrigger,
+  default as AccordionItem,
+  type AccordionItemProps,
+} from './accordion-item'
+export {
+  default as AccordionTrigger,
   type AccordionTriggerProps,
 } from './accordion-trigger'
 export { AccordionType } from './types'

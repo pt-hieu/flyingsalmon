@@ -51,6 +51,12 @@ Every registry component is a folder under `src/registry/ui/`, named after the c
 
 Consumers import from the folder, never from a file inside it.
 
+## Exports
+
+A file whose only export is one component writes it `export default function Name()`, so the file and its one component read as one unit. This holds for registry components, examples, and docs-site chrome alike. A folder's `index.ts` re-exports that default under the component's name, together with its props type: `export { default as DialogFooter, type DialogFooterProps } from './dialog-footer'`. The public names a consumer imports stay named. A type export such as the props interface does not count against the rule; a file that exports another runtime value beside its component keeps named exports.
+
+A route file under `src/routes/` is the exception: its only export is `Route`, which TanStack Router requires by that name.
+
 A `.tsx` file defines exactly one component, named after the file in PascalCase. A folder that ships several components has one file per component beside the main one.
 
 Utility functions do not each need a file. The ones with low cognitive complexity, short and with no nested logic, share the folder's `utils.ts`. Two or more that share a subject narrower than the component, such as the text of an amount field, share a file named after that subject, because a reader picks a file by its name and `utils.ts` names no subject. A utility function whose branching or nesting takes effort to follow gets its own file, named after the function.

@@ -2,7 +2,7 @@ import { useState } from 'react'
 
 import { Pagination } from '@/registry/ui/pagination'
 
-export function PaginationCustomLabel() {
+export default function PaginationCustomLabel() {
   const [page, setPage] = useState(2)
 
   return (

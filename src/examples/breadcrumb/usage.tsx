@@ -4,7 +4,7 @@ import {
   BreadcrumbSeparator,
 } from '@/registry/ui/breadcrumb'
 
-export function BreadcrumbUsage() {
+export default function BreadcrumbUsage() {
   return (
     <Breadcrumb>
       <BreadcrumbItem link href="/trips">

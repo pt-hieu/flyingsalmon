@@ -5,14 +5,14 @@ import {
   docPageTitleClassName,
   exampleListClassName,
 } from './classnames'
-import { CodeBlock } from './code-block'
-import { DocSection } from './doc-section'
-import { ExampleFrame } from './example-frame'
-import { Guidelines } from './guidelines'
-import { InstallCommand } from './install-command'
-import { Notes } from './notes'
+import CodeBlock from './code-block'
+import DocSection from './doc-section'
+import ExampleFrame from './example-frame'
+import Guidelines from './guidelines'
+import InstallCommand from './install-command'
+import Notes from './notes'
 import { parseGuidelines } from './parse-guidelines'
-import { Related } from './related'
+import Related from './related'
 import type { ExampleSource, RelatedPage } from './types'
 import { toConsumerSource } from './utils'
 
@@ -30,7 +30,7 @@ export interface DocPageProps {
   related?: RelatedPage[]
 }
 
-export function DocPage({
+export default function DocPage({
   title,
   lead,
   preview,

@@ -32,7 +32,7 @@ interface Traveller {
   dateOfBirth: string | null
 }
 
-export function DialogLarge() {
+export default function DialogLarge() {
   const formId = useId()
   const [open, setOpen] = useState(false)
   const [traveller, setTraveller] = useState<Traveller>({

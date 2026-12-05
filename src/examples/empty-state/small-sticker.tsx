@@ -12,7 +12,7 @@ import {
   EmptyStateTitleElement,
 } from '@/registry/ui/empty-state'
 
-export function EmptyStateSmallSticker() {
+export default function EmptyStateSmallSticker() {
   return (
     <EmptyState size={EmptyStateSize.Small}>
       <EmptyStateSticker

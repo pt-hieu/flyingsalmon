@@ -2,7 +2,7 @@ import { render, screen } from '@testing-library/react'
 import userEvent from '@testing-library/user-event'
 import { describe, expect, it } from 'vitest'
 
-import { DropdownMenuTripCardActions } from '@/examples/dropdown-menu/trip-card-actions'
+import DropdownMenuTripCardActions from '@/examples/dropdown-menu/trip-card-actions'
 
 function tripNamesInOrder() {
   return screen

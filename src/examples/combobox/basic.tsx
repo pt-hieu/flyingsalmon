@@ -9,7 +9,7 @@ const departureCities = [
   { id: 'city-bristol', name: 'Bristol' },
 ]
 
-export function ComboboxBasic() {
+export default function ComboboxBasic() {
   const [cityId, setCityId] = useState<string | null>(null)
   const [query, setQuery] = useState('')
 

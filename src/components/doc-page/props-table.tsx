@@ -13,7 +13,7 @@ import {
   tableGroupClassName,
   tableTextCellClassName,
 } from './classnames'
-import { DocSubheading } from './doc-subheading'
+import DocSubheading from './doc-subheading'
 import type { PropRow } from './types'
 
 export interface PropsTableProps {
@@ -22,7 +22,11 @@ export interface PropsTableProps {
   rows: PropRow[]
 }
 
-export function PropsTable({ component, description, rows }: PropsTableProps) {
+export default function PropsTable({
+  component,
+  description,
+  rows,
+}: PropsTableProps) {
   return (
     <div className={tableGroupClassName}>
       <DocSubheading>

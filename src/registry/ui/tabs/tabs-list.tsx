@@ -6,7 +6,7 @@ import { tabsListClassName } from './classnames'
 
 export type TabsListProps = React.ComponentProps<typeof TabsPrimitive.List>
 
-export function TabsList({ className, ...props }: TabsListProps) {
+export default function TabsList({ className, ...props }: TabsListProps) {
   return (
     <TabsPrimitive.List
       className={cn(tabsListClassName, className)}

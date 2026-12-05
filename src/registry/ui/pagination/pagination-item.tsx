@@ -21,7 +21,7 @@ export interface PaginationItemProps {
   children: React.ReactNode
 }
 
-export function PaginationItem({
+export default function PaginationItem({
   label,
   targetPage,
   current = false,

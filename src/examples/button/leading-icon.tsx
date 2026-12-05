@@ -2,7 +2,7 @@ import { CalendarPlus, Share2, Trash2 } from 'lucide-react'
 
 import { Button, ButtonVariant } from '@/registry/ui/button'
 
-export function ButtonLeadingIcon() {
+export default function ButtonLeadingIcon() {
   return (
     <>
       <Button icon={<CalendarPlus />}>Add a day</Button>

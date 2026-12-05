@@ -9,7 +9,7 @@ const travellers = [
   { id: 'anh', name: 'Anh Vo', color: AvatarColor.Pink },
 ]
 
-export function AvatarGroupOverflow() {
+export default function AvatarGroupOverflow() {
   return (
     <>
       <AvatarGroup

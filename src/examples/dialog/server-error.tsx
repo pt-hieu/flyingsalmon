@@ -17,7 +17,7 @@ import { Form } from '@/registry/ui/form'
 import { Input } from '@/registry/ui/input'
 import { useNotice } from '@/registry/ui/notice'
 
-export function DialogServerError() {
+export default function DialogServerError() {
   const formId = useId()
   const { show } = useNotice()
   const [open, setOpen] = useState(false)

@@ -12,7 +12,7 @@ export interface BreadcrumbSeparatorProps extends Omit<
   'children'
 > {}
 
-export function BreadcrumbSeparator({
+export default function BreadcrumbSeparator({
   className,
   ...props
 }: BreadcrumbSeparatorProps) {

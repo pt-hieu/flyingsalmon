@@ -1,5 +1,5 @@
 import { ComponentSidebar } from '@/components/component-sidebar'
-import { SiteHeader } from '@/components/site-header'
+import SiteHeader from '@/components/site-header'
 
 import {
   docsShellBodyClassName,
@@ -15,7 +15,7 @@ export interface DocsShellProps {
   children: React.ReactNode
 }
 
-export function DocsShell({ children }: DocsShellProps) {
+export default function DocsShell({ children }: DocsShellProps) {
   return (
     <DocsShellContext value={true}>
       <div className={docsShellClassName}>

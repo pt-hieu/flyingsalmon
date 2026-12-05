@@ -14,7 +14,7 @@ import { Input } from '@/registry/ui/input'
 
 const savedTripName = 'Lisbon long weekend'
 
-export function ButtonSubmitInAForm() {
+export default function ButtonSubmitInAForm() {
   const [tripName, setTripName] = useState(savedTripName)
   const [draftName, setDraftName] = useState(savedTripName)
   const [saving, setSaving] = useState(false)

@@ -18,7 +18,7 @@ export interface TimelineMarkerProps extends React.ComponentProps<'span'> {
   size?: TimelineMarkerSize
 }
 
-export function TimelineMarker({
+export default function TimelineMarker({
   size = TimelineMarkerSize.Default,
   className,
   children,

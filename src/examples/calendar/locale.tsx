@@ -3,7 +3,7 @@ import { useState } from 'react'
 
 import { Calendar } from '@/registry/ui/calendar'
 
-export function CalendarLocale() {
+export default function CalendarLocale() {
   const [departure, setDeparture] = useState<string | null>(
     today(getLocalTimeZone()).add({ days: 4 }).toString(),
   )

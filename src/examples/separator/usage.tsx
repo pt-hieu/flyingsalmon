@@ -1,6 +1,6 @@
 import { Separator } from '@/registry/ui/separator'
 
-export function PlaceList() {
+export default function PlaceList() {
   return (
     <div className="flex flex-col gap-3">
       <p>Kyoto</p>

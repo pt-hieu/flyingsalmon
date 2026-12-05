@@ -7,7 +7,7 @@ import {
 
 export type SidebarGroupLabelProps = React.ComponentProps<'div'>
 
-export function SidebarGroupLabel({
+export default function SidebarGroupLabel({
   className,
   children,
   ...props

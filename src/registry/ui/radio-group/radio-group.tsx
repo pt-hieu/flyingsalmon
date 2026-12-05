@@ -24,7 +24,7 @@ export interface RadioGroupProps extends Omit<
   orientation?: RadioGroupOrientation
 }
 
-export function RadioGroup({
+export default function RadioGroup({
   label,
   error,
   orientation = RadioGroupOrientation.Vertical,

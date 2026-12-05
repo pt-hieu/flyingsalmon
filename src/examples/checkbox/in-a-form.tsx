@@ -12,7 +12,7 @@ import {
 import { Checkbox } from '@/registry/ui/checkbox'
 import { Form, FormActions } from '@/registry/ui/form'
 
-export function CheckboxInAForm() {
+export default function CheckboxInAForm() {
   const [policyRead, setPolicyRead] = useState(false)
   const [policyError, setPolicyError] = useState<string>()
   const [booked, setBooked] = useState(false)

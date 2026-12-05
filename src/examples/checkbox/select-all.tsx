@@ -5,7 +5,7 @@ import type { CheckboxCheckedState } from '@/registry/ui/checkbox'
 
 const places = ['Alfama', 'Belém', 'Sintra'] as const
 
-export function CheckboxSelectAll() {
+export default function CheckboxSelectAll() {
   const [selectedPlaces, setSelectedPlaces] = useState<string[]>(['Belém'])
 
   const allSelected = selectedPlaces.length === places.length

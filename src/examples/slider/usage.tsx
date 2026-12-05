@@ -2,7 +2,7 @@ import { useState } from 'react'
 
 import { Slider } from '@/registry/ui/slider'
 
-export function SliderUsage() {
+export default function SliderUsage() {
   const [nights, setNights] = useState(3)
 
   return (

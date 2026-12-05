@@ -1,8 +1,8 @@
 import { Link } from '@tanstack/react-router'
 
-import { ComponentSearch } from '@/components/component-search'
+import ComponentSearch from '@/components/component-search'
 
-export function SiteHeader() {
+export default function SiteHeader() {
   return (
     <header className="border-border bg-background sticky top-0 z-40 border-b">
       <div className="mx-auto flex h-14 max-w-6xl items-center justify-between px-6">

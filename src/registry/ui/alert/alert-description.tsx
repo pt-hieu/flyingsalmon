@@ -2,7 +2,7 @@ import { cn } from '@/lib/utils'
 
 import { alertDescriptionClassName } from './classnames'
 
-export function AlertDescription({
+export default function AlertDescription({
   className,
   ...props
 }: React.ComponentProps<'div'>) {

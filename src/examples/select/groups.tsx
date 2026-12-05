@@ -8,7 +8,7 @@ import {
   SelectSeparator,
 } from '@/registry/ui/select'
 
-export function SelectGroups() {
+export default function SelectGroups() {
   return (
     <Select
       className="w-64"

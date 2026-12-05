@@ -1,6 +1,6 @@
 import { Input, InputSize } from '@/registry/ui/input'
 
-export function InputSizes() {
+export default function InputSizes() {
   return (
     <>
       <Input

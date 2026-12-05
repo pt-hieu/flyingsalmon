@@ -25,7 +25,7 @@ export interface AlertProps extends React.ComponentProps<'div'> {
   animateOpen?: boolean
 }
 
-export function Alert({
+export default function Alert({
   variant = AlertVariant.Info,
   size = AlertSize.Default,
   icon,

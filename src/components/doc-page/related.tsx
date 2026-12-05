@@ -14,7 +14,7 @@ export interface RelatedProps {
   pages: RelatedPage[]
 }
 
-export function Related({ pages }: RelatedProps) {
+export default function Related({ pages }: RelatedProps) {
   return (
     <ul className={relatedListClassName}>
       {pages.map((page) => (

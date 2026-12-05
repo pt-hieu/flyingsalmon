@@ -7,7 +7,7 @@ import {
   TimelineTitle,
 } from '@/registry/ui/timeline'
 
-export function TimelineDemo() {
+export default function TimelineDemo() {
   return (
     <div className="w-full max-w-md">
       <Timeline>

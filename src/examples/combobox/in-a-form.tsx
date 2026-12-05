@@ -29,7 +29,7 @@ interface PlannedTrip {
   end: string
 }
 
-export function ComboboxInAForm() {
+export default function ComboboxInAForm() {
   const [placeId, setPlaceId] = useState<string | null>(null)
   const [dates, setDates] = useState<DatePickerRange | null>(null)
   const [placeError, setPlaceError] = useState<string>()

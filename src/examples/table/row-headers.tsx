@@ -8,7 +8,7 @@ import {
   TableRow,
 } from '@/registry/ui/table'
 
-export function TableRowHeaders() {
+export default function TableRowHeaders() {
   return (
     <Table>
       <TableHeader>

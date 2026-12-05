@@ -12,7 +12,7 @@ export interface NoticeCardProps {
   onDismiss: () => void
 }
 
-export function NoticeCard({ notice, onDismiss }: NoticeCardProps) {
+export default function NoticeCard({ notice, onDismiss }: NoticeCardProps) {
   const subject = notice.subject
 
   return (

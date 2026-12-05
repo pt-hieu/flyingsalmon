@@ -3,7 +3,7 @@ import { Form, FormActions } from '@/registry/ui/form'
 import { Input, InputType } from '@/registry/ui/input'
 import { Textarea } from '@/registry/ui/textarea'
 
-export function FormFieldErrors() {
+export default function FormFieldErrors() {
   return (
     <Form
       className="w-full max-w-sm"

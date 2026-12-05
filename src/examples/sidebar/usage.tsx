@@ -10,9 +10,9 @@ import {
   SidebarTrigger,
 } from '@/registry/ui/sidebar'
 
-export function SidebarUsage() {
+export default function SidebarUsage() {
   return (
-    <SidebarProvider className="h-screen">
+    <SidebarProvider className="h-dvh">
       <Sidebar>
         <SidebarHeader>
           <SidebarTrigger>

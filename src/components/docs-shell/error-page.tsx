@@ -3,9 +3,9 @@ import type { ErrorComponentProps } from '@tanstack/react-router'
 import { DocTextLink, StatusPage } from '@/components/doc-page'
 import { Button } from '@/registry/ui/button'
 
-import { InDocsShell } from './in-docs-shell'
+import InDocsShell from './in-docs-shell'
 
-export function ErrorPage({ reset }: ErrorComponentProps) {
+export default function ErrorPage({ reset }: ErrorComponentProps) {
   return (
     <InDocsShell>
       <StatusPage

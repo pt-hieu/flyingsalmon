@@ -5,7 +5,7 @@ import { Stepper } from '@/registry/ui/stepper'
 
 const questionCount = 4
 
-export function StepperForwardAndBack() {
+export default function StepperForwardAndBack() {
   const [currentQuestion, setCurrentQuestion] = useState(1)
 
   return (

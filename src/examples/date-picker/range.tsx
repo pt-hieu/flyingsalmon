@@ -6,7 +6,7 @@ import type { DatePickerRange } from '@/registry/ui/date-picker'
 
 const localToday = today(getLocalTimeZone())
 
-export function DatePickerRangeExample() {
+export default function DatePickerRangeExample() {
   const [tripDates, setTripDates] = useState<DatePickerRange | null>({
     start: localToday.add({ days: 9 }).toString(),
     end: localToday.add({ days: 16 }).toString(),

@@ -8,7 +8,7 @@ import {
   CalendarHeading,
 } from 'react-aria-components'
 
-import { CalendarDay } from './calendar-day'
+import CalendarDay from './calendar-day'
 import {
   calendarGridBodyClassName,
   calendarGridClassName,
@@ -30,7 +30,7 @@ export interface CalendarMonthProps {
   showsNext: boolean
 }
 
-export function CalendarMonth({
+export default function CalendarMonth({
   monthIndex,
   pageKey,
   direction,

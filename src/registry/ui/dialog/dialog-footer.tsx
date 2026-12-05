@@ -4,6 +4,9 @@ import { dialogFooterClassName } from './classnames'
 
 export interface DialogFooterProps extends React.ComponentProps<'div'> {}
 
-export function DialogFooter({ className, ...props }: DialogFooterProps) {
+export default function DialogFooter({
+  className,
+  ...props
+}: DialogFooterProps) {
   return <div className={cn(dialogFooterClassName, className)} {...props} />
 }

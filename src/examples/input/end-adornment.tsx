@@ -2,7 +2,7 @@ import { Search } from 'lucide-react'
 
 import { Input, InputType } from '@/registry/ui/input'
 
-export function InputEndAdornment() {
+export default function InputEndAdornment() {
   return (
     <Input
       className="w-72"

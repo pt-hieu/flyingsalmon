@@ -6,7 +6,7 @@ export interface FramePreviewProps {
   to: DocRoute
 }
 
-export function FramePreview({ title, to }: FramePreviewProps) {
+export default function FramePreview({ title, to }: FramePreviewProps) {
   return (
     <iframe
       title={title}

@@ -2,7 +2,7 @@ import { act, render, screen } from '@testing-library/react'
 import userEvent from '@testing-library/user-event'
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest'
 
-import { ComboboxRemoteResults } from '@/examples/combobox/remote-results'
+import ComboboxRemoteResults from '@/examples/combobox/remote-results'
 
 function optionNames() {
   return screen.queryAllByRole('option').map((option) => option.textContent)

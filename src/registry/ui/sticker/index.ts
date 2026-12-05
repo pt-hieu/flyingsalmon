@@ -1,4 +1,4 @@
-export { Sticker, type StickerProps } from './sticker'
+export { default as Sticker, type StickerProps } from './sticker'
 export {
   StickerPaint,
   type StickerArt,

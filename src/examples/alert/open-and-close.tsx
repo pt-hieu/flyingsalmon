@@ -8,7 +8,7 @@ import {
 } from '@/registry/ui/alert'
 import { Button, ButtonSize, ButtonVariant } from '@/registry/ui/button'
 
-export function AlertOpenAndClose() {
+export default function AlertOpenAndClose() {
   const [open, setOpen] = useState(false)
 
   return (

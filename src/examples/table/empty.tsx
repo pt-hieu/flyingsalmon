@@ -7,7 +7,7 @@ import {
   TableRow,
 } from '@/registry/ui/table'
 
-export function TableEmpty() {
+export default function TableEmpty() {
   return (
     <Table>
       <TableHeader>

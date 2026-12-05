@@ -15,7 +15,7 @@ const travellers: AvatarGroupItem[] = [
   { id: 'anh', name: 'Anh Vo', color: AvatarColor.Pink },
 ]
 
-export function AvatarGroupDemo() {
+export default function AvatarGroupDemo() {
   return (
     <AvatarGroup items={travellers} aria-label="Hanoi in spring travellers" />
   )

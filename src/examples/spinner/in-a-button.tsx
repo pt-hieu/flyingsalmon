@@ -2,7 +2,7 @@ import { useState } from 'react'
 
 import { Button } from '@/registry/ui/button'
 
-export function SpinnerInAButton() {
+export default function SpinnerInAButton() {
   const [loading, setLoading] = useState(false)
 
   async function saveTrip() {

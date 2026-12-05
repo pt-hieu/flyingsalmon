@@ -1,12 +1,15 @@
-export { CodeBlock, type CodeBlockProps } from './code-block'
+export { default as CodeBlock, type CodeBlockProps } from './code-block'
 export { docPageClassName } from './classnames'
-export { DataTable, type DataTableProps } from './data-table'
-export { DocPage, type DocPageProps } from './doc-page'
+export { default as DataTable, type DataTableProps } from './data-table'
+export { default as DocPage, type DocPageProps } from './doc-page'
 export { docPageHead } from './doc-page-head'
-export { DocSection, type DocSectionProps } from './doc-section'
-export { DocSubheading, type DocSubheadingProps } from './doc-subheading'
-export { DocTextLink, type DocTextLinkProps } from './doc-text-link'
-export { Example, type ExampleProps } from './example'
+export { default as DocSection, type DocSectionProps } from './doc-section'
+export {
+  default as DocSubheading,
+  type DocSubheadingProps,
+} from './doc-subheading'
+export { default as DocTextLink, type DocTextLinkProps } from './doc-text-link'
+export { default as Example, type ExampleProps } from './example'
 export {
   fieldDescriptionRow,
   fieldDisabledRow,
@@ -21,17 +24,32 @@ export {
   fieldsRelatedPage,
   formRelatedPage,
 } from './field-related-pages'
-export { FoundationPage, type FoundationPageProps } from './foundation-page'
-export { FramePreview, type FramePreviewProps } from './frame-preview'
-export { GroupHueSwatch, type GroupHueSwatchProps } from './group-hue-swatch'
-export { InstallCommand, type InstallCommandProps } from './install-command'
-export { KeyboardTable, type KeyboardTableProps } from './keyboard-table'
-export { NoticeFrame, type NoticeFrameProps } from './notice-frame'
-export { PropsTable, type PropsTableProps } from './props-table'
-export { Related, type RelatedProps } from './related'
-export { StatusPage, type StatusPageProps } from './status-page'
-export { Swatch, type SwatchProps } from './swatch'
-export { TokenSample, type TokenSampleProps } from './token-sample'
+export {
+  default as FoundationPage,
+  type FoundationPageProps,
+} from './foundation-page'
+export {
+  default as FramePreview,
+  type FramePreviewProps,
+} from './frame-preview'
+export {
+  default as GroupHueSwatch,
+  type GroupHueSwatchProps,
+} from './group-hue-swatch'
+export {
+  default as InstallCommand,
+  type InstallCommandProps,
+} from './install-command'
+export {
+  default as KeyboardTable,
+  type KeyboardTableProps,
+} from './keyboard-table'
+export { default as NoticeFrame, type NoticeFrameProps } from './notice-frame'
+export { default as PropsTable, type PropsTableProps } from './props-table'
+export { default as Related, type RelatedProps } from './related'
+export { default as StatusPage, type StatusPageProps } from './status-page'
+export { default as Swatch, type SwatchProps } from './swatch'
+export { default as TokenSample, type TokenSampleProps } from './token-sample'
 export {
   CodeLanguage,
   GuidelineVerdict,

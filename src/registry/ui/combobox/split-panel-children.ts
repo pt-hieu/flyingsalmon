@@ -1,6 +1,6 @@
 import { Children, isValidElement } from 'react'
 
-import { ComboboxEmpty } from './combobox-empty'
+import ComboboxEmpty from './combobox-empty'
 
 export function splitPanelChildren(children: React.ReactNode) {
   const listChildren: React.ReactNode[] = []

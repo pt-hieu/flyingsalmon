@@ -14,7 +14,7 @@ import {
   EmptyStateTitle,
 } from '@/registry/ui/empty-state'
 
-export function EmptyStateDemo() {
+export default function EmptyStateDemo() {
   return (
     <EmptyState>
       <EmptyStateSticker

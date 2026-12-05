@@ -1,1 +1,1 @@
-export { IconTooltip, type IconTooltipProps } from './icon-tooltip'
+export { default as IconTooltip, type IconTooltipProps } from './icon-tooltip'

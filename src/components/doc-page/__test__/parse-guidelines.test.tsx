@@ -4,7 +4,7 @@ import { describe, expect, it } from 'vitest'
 import { componentCatalog } from '@/components/component-catalog'
 import { renderWithRouter } from '@/test/render-with-router'
 
-import { Guidelines } from '../guidelines'
+import Guidelines from '../guidelines'
 import { parseGuidelines } from '../parse-guidelines'
 import { GuidelineVerdict } from '../types'
 
@@ -57,7 +57,7 @@ const docRoutes = new Set(
   Object.keys(import.meta.glob('/src/routes/_docs/**/*.tsx'))
     .map((path) => path.replace('/src/routes/_docs', '').replace(/\.tsx$/, ''))
     .filter((route) => route !== '/route')
-    .map((route) => route.replace(/\/index$/, '/')),
+    .map((route) => route.replace(/\/index$/, '') || '/'),
 )
 
 const shippedGuidelines = Object.entries(shippedGuidelinesByPath).map(

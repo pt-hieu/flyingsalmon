@@ -6,7 +6,7 @@ import {
   SelectSeparator,
 } from '@/registry/ui/select'
 
-export function SelectLongList() {
+export default function SelectLongList() {
   return (
     <Select
       className="w-64"

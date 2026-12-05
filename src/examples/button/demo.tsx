@@ -2,7 +2,7 @@ import { Plus, UserPlus } from 'lucide-react'
 
 import { Button, ButtonVariant } from '@/registry/ui/button'
 
-export function ButtonDemo() {
+export default function ButtonDemo() {
   return (
     <>
       <Button icon={<Plus />}>Plan a trip</Button>

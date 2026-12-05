@@ -7,7 +7,10 @@ export interface DialogTriggerProps extends Omit<
   children: React.ReactElement
 }
 
-export function DialogTrigger({ children, ...props }: DialogTriggerProps) {
+export default function DialogTrigger({
+  children,
+  ...props
+}: DialogTriggerProps) {
   return (
     <DialogPrimitive.Trigger asChild {...props}>
       {children}

@@ -10,7 +10,7 @@ export interface SpinnerProps extends React.ComponentProps<'svg'> {
   label?: string
 }
 
-export function Spinner({
+export default function Spinner({
   size = SpinnerSize.Default,
   label = 'Loading',
   className,

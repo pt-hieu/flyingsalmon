@@ -9,7 +9,7 @@ import {
   CardTitleElement,
 } from '@/registry/ui/card'
 
-export function CardInteractive() {
+export default function CardInteractive() {
   return (
     <Card interactive className="w-72">
       <CardHeader>

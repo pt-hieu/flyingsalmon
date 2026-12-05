@@ -13,7 +13,7 @@ const nextSaturday = localToday.add({
   days: 6 - getDayOfWeek(localToday, 'en-US'),
 })
 
-export function DatePickerUnavailableDays() {
+export default function DatePickerUnavailableDays() {
   return (
     <DatePicker
       className="w-64"

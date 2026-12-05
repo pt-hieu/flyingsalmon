@@ -4,7 +4,7 @@ import {
   RadioGroupOrientation,
 } from '@/registry/ui/radio-group'
 
-export function RadioGroupHorizontal() {
+export default function RadioGroupHorizontal() {
   return (
     <RadioGroup
       label="Seat"

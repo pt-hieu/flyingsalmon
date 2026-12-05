@@ -6,6 +6,6 @@ const travellers = [
   { id: 'linh', name: 'Linh Tran', color: AvatarColor.Teal },
 ]
 
-export function TripTravellers() {
+export default function TripTravellers() {
   return <AvatarGroup items={travellers} aria-label="Trip travellers" />
 }

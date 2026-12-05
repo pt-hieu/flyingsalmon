@@ -2,7 +2,7 @@ import { useState } from 'react'
 
 import { NumberField } from '@/registry/ui/number-field'
 
-export function NumberFieldUsage() {
+export default function NumberFieldUsage() {
   const [travellers, setTravellers] = useState<number | null>(2)
 
   return (

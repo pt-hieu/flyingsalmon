@@ -1,6 +1,6 @@
 import { Button, ButtonVariant } from '@/registry/ui/button'
 
-export function ButtonVariants() {
+export default function ButtonVariants() {
   return (
     <>
       <Button>Book trip</Button>

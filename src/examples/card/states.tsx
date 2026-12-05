@@ -8,7 +8,7 @@ import {
 } from '@/registry/ui/card'
 import { Skeleton } from '@/registry/ui/skeleton'
 
-export function CardStates() {
+export default function CardStates() {
   return (
     <div className="flex flex-wrap gap-4">
       <Card className="w-56">

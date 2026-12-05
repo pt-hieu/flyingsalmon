@@ -5,11 +5,11 @@ import {
   docPageTitleClassName,
   docSectionBodyClassName,
 } from './classnames'
-import { DocSection } from './doc-section'
-import { FoundationTable } from './foundation-table'
-import { GuidelineRuleList } from './guideline-rule-list'
-import { Notes } from './notes'
-import { Related } from './related'
+import DocSection from './doc-section'
+import FoundationTable from './foundation-table'
+import GuidelineRuleList from './guideline-rule-list'
+import Notes from './notes'
+import Related from './related'
 import type {
   FoundationSection,
   FoundationTableSection,
@@ -29,7 +29,7 @@ export interface FoundationPageProps {
   related: RelatedPage[]
 }
 
-export function FoundationPage({
+export default function FoundationPage({
   title,
   principle,
   introduction,

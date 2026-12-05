@@ -4,6 +4,9 @@ import { sidebarGroupClassName } from './classnames'
 
 export type SidebarGroupProps = React.ComponentProps<'div'>
 
-export function SidebarGroup({ className, ...props }: SidebarGroupProps) {
+export default function SidebarGroup({
+  className,
+  ...props
+}: SidebarGroupProps) {
   return <div className={cn(sidebarGroupClassName, className)} {...props} />
 }

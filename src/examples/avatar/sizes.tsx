@@ -1,6 +1,6 @@
 import { Avatar, AvatarSize } from '@/registry/ui/avatar'
 
-export function AvatarSizes() {
+export default function AvatarSizes() {
   return (
     <>
       <Avatar src="/avatar-sample-sky-300.svg" name="Brian Nguyen" />

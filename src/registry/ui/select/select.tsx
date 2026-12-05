@@ -22,7 +22,7 @@ import {
   selectValueClassName,
   selectWrapperClassName,
 } from './classnames'
-import { SelectPanel } from './select-panel'
+import SelectPanel from './select-panel'
 import { SelectSize } from './types'
 import { spinnerSizeFor } from './utils'
 
@@ -44,7 +44,7 @@ export interface SelectProps extends Omit<
   children?: React.ReactNode
 }
 
-export function Select({
+export default function Select({
   label,
   size = SelectSize.Default,
   error,

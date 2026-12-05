@@ -3,15 +3,15 @@ import {
   guidelinesGroupClassName,
   guidelinesListClassName,
 } from './classnames'
-import { DocSubheading } from './doc-subheading'
-import { DocTextLink } from './doc-text-link'
-import { GuidelineRuleList } from './guideline-rule-list'
+import DocSubheading from './doc-subheading'
+import DocTextLink from './doc-text-link'
+import GuidelineRuleList from './guideline-rule-list'
 import type { GuidelinesContent } from './types'
 import { toTextContent } from './utils'
 
 export interface GuidelinesProps extends GuidelinesContent {}
 
-export function Guidelines({
+export default function Guidelines({
   whenToUse,
   whenNotToUse,
   rules,

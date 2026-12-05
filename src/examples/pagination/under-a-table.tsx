@@ -24,7 +24,7 @@ const places = [
   { name: 'Gion at dusk', neighbourhood: 'Higashiyama', day: 'Day 3' },
 ]
 
-export function PaginationUnderATable() {
+export default function PaginationUnderATable() {
   const [page, setPage] = useState(1)
   const pageCount = Math.ceil(places.length / pageSize)
   const visiblePlaces = places.slice((page - 1) * pageSize, page * pageSize)

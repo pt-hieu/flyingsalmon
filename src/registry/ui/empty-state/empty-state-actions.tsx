@@ -4,7 +4,7 @@ import { emptyStateActionsClassName } from './classnames'
 
 export interface EmptyStateActionsProps extends React.ComponentProps<'div'> {}
 
-export function EmptyStateActions({
+export default function EmptyStateActions({
   className,
   ...props
 }: EmptyStateActionsProps) {

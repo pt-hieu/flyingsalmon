@@ -30,7 +30,7 @@ import {
 import { Form } from '@/registry/ui/form'
 import { Input } from '@/registry/ui/input'
 
-export function DrawerEditOnSubmit() {
+export default function DrawerEditOnSubmit() {
   const formId = useId()
   const [open, setOpen] = useState(false)
   const [tripName, setTripName] = useState('Kyoto in autumn')

@@ -6,7 +6,7 @@ import {
   EmptyStateTitle,
 } from '@/registry/ui/empty-state'
 
-export function EmptyStateUsage() {
+export default function EmptyStateUsage() {
   return (
     <EmptyState>
       <EmptyStateTitle>No trips yet</EmptyStateTitle>

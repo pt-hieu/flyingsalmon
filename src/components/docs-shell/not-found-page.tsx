@@ -1,8 +1,8 @@
 import { DocTextLink, StatusPage } from '@/components/doc-page'
 
-import { InDocsShell } from './in-docs-shell'
+import InDocsShell from './in-docs-shell'
 
-export function NotFoundPage() {
+export default function NotFoundPage() {
   return (
     <InDocsShell>
       <StatusPage

@@ -4,7 +4,7 @@ import {
   ToggleGroupSize,
 } from '@/registry/ui/toggle-group'
 
-export function ToggleGroupSizes() {
+export default function ToggleGroupSizes() {
   return (
     <div className="flex flex-col gap-8">
       <ToggleGroup label="Default" defaultValue="food">

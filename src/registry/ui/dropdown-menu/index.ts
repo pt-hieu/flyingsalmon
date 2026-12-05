@@ -1,30 +1,33 @@
-export { DropdownMenu, type DropdownMenuProps } from './dropdown-menu'
 export {
-  DropdownMenuContent,
+  default as DropdownMenu,
+  type DropdownMenuProps,
+} from './dropdown-menu'
+export {
+  default as DropdownMenuContent,
   type DropdownMenuContentProps,
 } from './dropdown-menu-content'
 export {
-  DropdownMenuGroup,
+  default as DropdownMenuGroup,
   type DropdownMenuGroupProps,
 } from './dropdown-menu-group'
 export {
-  DropdownMenuItem,
+  default as DropdownMenuItem,
   type DropdownMenuItemProps,
 } from './dropdown-menu-item'
 export {
-  DropdownMenuLabel,
+  default as DropdownMenuLabel,
   type DropdownMenuLabelProps,
 } from './dropdown-menu-label'
 export {
-  DropdownMenuSeparator,
+  default as DropdownMenuSeparator,
   type DropdownMenuSeparatorProps,
 } from './dropdown-menu-separator'
 export {
-  DropdownMenuShortcut,
+  default as DropdownMenuShortcut,
   type DropdownMenuShortcutProps,
 } from './dropdown-menu-shortcut'
 export {
-  DropdownMenuTrigger,
+  default as DropdownMenuTrigger,
   type DropdownMenuTriggerProps,
 } from './dropdown-menu-trigger'
 export { DropdownMenuItemVariant } from './types'

@@ -5,7 +5,7 @@ import {
   AlertVariant,
 } from '@/registry/ui/alert'
 
-export function AlertDemo() {
+export default function AlertDemo() {
   return (
     <div className="flex w-80 flex-col gap-3">
       <Alert variant={AlertVariant.Success}>

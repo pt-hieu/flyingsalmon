@@ -26,9 +26,9 @@ import {
   datePickerSpinnerSlotVariants,
   datePickerWrapperVariants,
 } from './classnames'
-import { DatePickerHiddenInput } from './date-picker-hidden-input'
-import { DatePickerPanel } from './date-picker-panel'
-import { DatePickerSegments } from './date-picker-segments'
+import DatePickerHiddenInput from './date-picker-hidden-input'
+import DatePickerPanel from './date-picker-panel'
+import DatePickerSegments from './date-picker-segments'
 import { describeRejection } from './describe-rejection'
 import { readEntryValue } from './read-entry-value'
 import { spinnerSizeByDatePickerSize } from './spinner-size-by-date-picker-size'
@@ -82,7 +82,7 @@ export interface DatePickerRangeProps extends DatePickerBaseProps {
 
 export type DatePickerProps = DatePickerSingleProps | DatePickerRangeProps
 
-export function DatePicker(props: DatePickerProps) {
+export default function DatePicker(props: DatePickerProps) {
   const {
     label,
     labelPlacement = FieldLabelPlacement.Above,

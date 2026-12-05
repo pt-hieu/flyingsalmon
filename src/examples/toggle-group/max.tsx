@@ -4,7 +4,7 @@ import {
   ToggleGroupMode,
 } from '@/registry/ui/toggle-group'
 
-export function ToggleGroupMax() {
+export default function ToggleGroupMax() {
   return (
     <ToggleGroup
       label="Pick up to 3 interests"

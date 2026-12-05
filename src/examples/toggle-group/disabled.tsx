@@ -1,6 +1,6 @@
 import { ToggleGroup, ToggleGroupItem } from '@/registry/ui/toggle-group'
 
-export function ToggleGroupDisabled() {
+export default function ToggleGroupDisabled() {
   return (
     <div className="flex flex-col gap-8">
       <ToggleGroup label="One chip disabled" defaultValue="food">

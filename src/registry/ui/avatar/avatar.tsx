@@ -22,7 +22,7 @@ export interface AvatarProps extends Omit<
   color?: AvatarColor
 }
 
-export function Avatar({
+export default function Avatar({
   size = AvatarSize.Default,
   src,
   name,

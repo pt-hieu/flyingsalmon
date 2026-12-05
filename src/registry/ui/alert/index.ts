@@ -1,4 +1,4 @@
-export { Alert, type AlertProps } from './alert'
-export { AlertDescription } from './alert-description'
-export { AlertTitle } from './alert-title'
+export { default as Alert, type AlertProps } from './alert'
+export { default as AlertDescription } from './alert-description'
+export { default as AlertTitle } from './alert-title'
 export { AlertSize, AlertVariant } from './types'

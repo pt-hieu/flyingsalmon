@@ -15,7 +15,7 @@ export type TabsTriggerProps = React.ComponentProps<
   typeof TabsPrimitive.Trigger
 >
 
-export function TabsTrigger({
+export default function TabsTrigger({
   value,
   className,
   onFocus,

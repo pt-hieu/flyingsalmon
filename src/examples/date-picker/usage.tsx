@@ -2,7 +2,7 @@ import { useState } from 'react'
 
 import { DatePicker } from '@/registry/ui/date-picker'
 
-export function DatePickerUsage() {
+export default function DatePickerUsage() {
   const [departure, setDeparture] = useState<string | null>(null)
 
   return (

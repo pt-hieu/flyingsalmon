@@ -9,7 +9,7 @@ const travellers = [
   { name: 'Khoa Dang', color: AvatarColor.Blue },
 ]
 
-export function AvatarColors() {
+export default function AvatarColors() {
   return (
     <>
       {travellers.map((traveller) => (

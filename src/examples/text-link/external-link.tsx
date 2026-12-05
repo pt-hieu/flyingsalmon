@@ -2,7 +2,7 @@ import { ArrowUpRight } from 'lucide-react'
 
 import { TextLink } from '@/registry/ui/text-link'
 
-export function TextLinkExternalLink() {
+export default function TextLinkExternalLink() {
   return (
     <p className="max-w-sm text-sm">
       Japan&rsquo;s rail passes are explained in the{' '}

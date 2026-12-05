@@ -1,1 +1,1 @@
-export { ErrorState, type ErrorStateProps } from './error-state'
+export { default as ErrorState, type ErrorStateProps } from './error-state'

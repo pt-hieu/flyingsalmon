@@ -19,7 +19,7 @@ import {
   SidebarTrigger,
 } from '@/registry/ui/sidebar'
 
-export function SidebarNestedItems() {
+export default function SidebarNestedItems() {
   const [currentKey, setCurrentKey] = useState('alfama')
 
   function currentProps(key: string) {

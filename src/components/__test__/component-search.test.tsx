@@ -2,7 +2,7 @@ import { screen, waitFor, within } from '@testing-library/react'
 import userEvent from '@testing-library/user-event'
 import { afterEach, describe, expect, it, vi } from 'vitest'
 
-import { ComponentSearch } from '@/components/component-search'
+import ComponentSearch from '@/components/component-search'
 import { componentCatalog } from '@/components/component-catalog'
 import { renderWithRouter } from '@/test/render-with-router'
 

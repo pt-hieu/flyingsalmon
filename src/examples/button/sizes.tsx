@@ -1,6 +1,6 @@
 import { Button, ButtonSize } from '@/registry/ui/button'
 
-export function ButtonSizes() {
+export default function ButtonSizes() {
   return (
     <>
       <Button>Book trip</Button>

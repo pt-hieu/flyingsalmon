@@ -1,7 +1,7 @@
 import { Input } from '@/registry/ui/input'
 import { Tabs, TabsContent, TabsList, TabsTrigger } from '@/registry/ui/tabs'
 
-export function TabsKeepPanelState() {
+export default function TabsKeepPanelState() {
   return (
     <Tabs defaultValue="notes" className="w-full max-w-sm">
       <TabsList>

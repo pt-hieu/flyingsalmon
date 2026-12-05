@@ -1,6 +1,6 @@
 import { Alert, AlertVariant } from '@/registry/ui/alert'
 
-export function AlertVariants() {
+export default function AlertVariants() {
   return (
     <div className="flex w-72 flex-col gap-3">
       <Alert>Saved as a draft</Alert>

@@ -11,7 +11,7 @@ export type AccordionContentProps = React.ComponentProps<
   typeof AccordionPrimitive.Content
 >
 
-export function AccordionContent({
+export default function AccordionContent({
   className,
   children,
   ...props

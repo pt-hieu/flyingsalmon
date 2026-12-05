@@ -10,9 +10,9 @@ import {
   sidebarLinkClassName,
   sidebarNavClassName,
 } from './classnames'
-import { SidebarLinkGroup } from './sidebar-link-group'
+import SidebarLinkGroup from './sidebar-link-group'
 
-export function ComponentSidebar() {
+export default function ComponentSidebar() {
   return (
     <aside className={sidebarClassName}>
       <nav className={sidebarNavClassName}>

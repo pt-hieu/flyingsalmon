@@ -20,7 +20,7 @@ export interface ButtonProps extends Omit<
   icon?: React.ReactNode
 }
 
-export function Button({
+export default function Button({
   variant = ButtonVariant.Default,
   size = ButtonSize.Default,
   loading = false,

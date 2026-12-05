@@ -2,7 +2,7 @@ import { getLocalTimeZone, today } from '@internationalized/date'
 
 import { Calendar } from '@/registry/ui/calendar'
 
-export function CalendarDisabled() {
+export default function CalendarDisabled() {
   return (
     <Calendar
       aria-label="Departure"

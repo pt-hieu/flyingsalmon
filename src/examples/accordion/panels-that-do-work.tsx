@@ -13,7 +13,7 @@ import { Input } from '@/registry/ui/input'
 
 const packingItems = ['Two-pin adapter', 'Rain shell', 'Passport and copies']
 
-export function AccordionPanelsThatDoWork() {
+export default function AccordionPanelsThatDoWork() {
   const [note, setNote] = useState('')
   const [noteError, setNoteError] = useState<string>()
   const [sending, setSending] = useState(false)

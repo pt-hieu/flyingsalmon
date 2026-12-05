@@ -9,7 +9,7 @@ const schoolTrip = Array.from({ length: 254 }, (_unused, index) => ({
 
 const smallTrip = schoolTrip.slice(0, 7)
 
-export function AvatarGroupCappedCount() {
+export default function AvatarGroupCappedCount() {
   return (
     <>
       <AvatarGroup

@@ -2,7 +2,7 @@ import { useState } from 'react'
 
 import { Combobox, ComboboxItem, ComboboxMode } from '@/registry/ui/combobox'
 
-export function ComboboxDescription() {
+export default function ComboboxDescription() {
   const [cityId, setCityId] = useState<string | null>(null)
 
   return (

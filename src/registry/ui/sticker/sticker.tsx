@@ -20,7 +20,7 @@ export interface StickerProps extends React.ComponentProps<'svg'> {
   boil?: boolean
 }
 
-export function Sticker({
+export default function Sticker({
   art,
   label,
   roleClassNames,

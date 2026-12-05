@@ -11,7 +11,7 @@ import type { CalendarRange } from '@/registry/ui/calendar'
 
 const localToday = today(getLocalTimeZone())
 
-export function CalendarRangeExample() {
+export default function CalendarRangeExample() {
   const [tripDates, setTripDates] = useState<CalendarRange | null>({
     start: localToday.add({ days: 9 }).toString(),
     end: localToday.add({ days: 16 }).toString(),

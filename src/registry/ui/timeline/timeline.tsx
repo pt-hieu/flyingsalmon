@@ -13,7 +13,7 @@ export interface TimelineProps extends React.ComponentProps<'ol'> {
   orientation?: TimelineOrientation
 }
 
-export function Timeline({
+export default function Timeline({
   orientation = TimelineOrientation.Vertical,
   className,
   children,

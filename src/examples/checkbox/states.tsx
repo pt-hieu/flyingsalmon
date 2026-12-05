@@ -1,6 +1,6 @@
 import { Checkbox } from '@/registry/ui/checkbox'
 
-export function CheckboxStates() {
+export default function CheckboxStates() {
   return (
     <div className="flex flex-col gap-4">
       <Checkbox label="Share the itinerary" />

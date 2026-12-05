@@ -1,6 +1,6 @@
 import { Badge, BadgeVariant } from '@/registry/ui/badge'
 
-export function BadgeInALineOfText() {
+export default function BadgeInALineOfText() {
   return (
     <p className="text-sm">
       Brian Nguyen invited you to{' '}

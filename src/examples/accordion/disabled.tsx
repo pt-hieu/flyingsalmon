@@ -5,7 +5,7 @@ import {
   AccordionTrigger,
 } from '@/registry/ui/accordion'
 
-export function AccordionDisabled() {
+export default function AccordionDisabled() {
   return (
     <Accordion className="w-full max-w-sm" defaultValue={['receipt']}>
       <AccordionItem value="receipt" disabled>

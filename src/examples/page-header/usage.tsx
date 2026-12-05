@@ -5,7 +5,7 @@ import {
   PageHeaderTitle,
 } from '@/registry/ui/page-header'
 
-export function PageHeaderUsage() {
+export default function PageHeaderUsage() {
   return (
     <PageHeader>
       <PageHeaderTitle>Kyoto in autumn</PageHeaderTitle>

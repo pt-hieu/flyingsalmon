@@ -18,7 +18,7 @@ export interface SelectItemProps extends Omit<
   children: string
 }
 
-export function SelectItem({
+export default function SelectItem({
   icon,
   className,
   children,

@@ -9,7 +9,7 @@ export interface DocTextLinkProps {
   children: React.ReactNode
 }
 
-export function DocTextLink({ to, children }: DocTextLinkProps) {
+export default function DocTextLink({ to, children }: DocTextLinkProps) {
   return (
     <TextLink asChild>
       <Link to={to}>{children}</Link>

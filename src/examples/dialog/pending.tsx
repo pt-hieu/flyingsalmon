@@ -21,7 +21,7 @@ import {
 import { Form } from '@/registry/ui/form'
 import { Input } from '@/registry/ui/input'
 
-export function DialogPending() {
+export default function DialogPending() {
   const formId = useId()
   const [open, setOpen] = useState(false)
   const [checking, setChecking] = useState(false)

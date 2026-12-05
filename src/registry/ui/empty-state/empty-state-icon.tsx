@@ -10,7 +10,10 @@ export interface EmptyStateIconProps extends Omit<
   'aria-hidden'
 > {}
 
-export function EmptyStateIcon({ className, ...props }: EmptyStateIconProps) {
+export default function EmptyStateIcon({
+  className,
+  ...props
+}: EmptyStateIconProps) {
   const { size } = use(EmptyStateContext)
 
   return (

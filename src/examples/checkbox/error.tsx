@@ -1,6 +1,6 @@
 import { Checkbox } from '@/registry/ui/checkbox'
 
-export function CheckboxError() {
+export default function CheckboxError() {
   return (
     <div className="flex flex-col gap-4">
       <Checkbox

@@ -1,6 +1,6 @@
 import { RadioGroup, RadioGroupItem } from '@/registry/ui/radio-group'
 
-export function RadioGroupError() {
+export default function RadioGroupError() {
   return (
     <RadioGroup label="Room" required error="Pick a room to continue">
       <RadioGroupItem value="single" label="Single room" />

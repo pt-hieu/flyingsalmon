@@ -9,7 +9,7 @@ import {
   TimelineTitle,
 } from '@/registry/ui/timeline'
 
-export function TimelineLinkedTitle() {
+export default function TimelineLinkedTitle() {
   return (
     <div className="w-full max-w-md">
       <Timeline>

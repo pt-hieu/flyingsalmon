@@ -13,5 +13,8 @@ export {
   type DialogTriggerProps as DrawerTriggerProps,
 } from '../dialog'
 
-export { Drawer, type DrawerProps } from './drawer'
-export { DrawerContent, type DrawerContentProps } from './drawer-content'
+export { default as Drawer, type DrawerProps } from './drawer'
+export {
+  default as DrawerContent,
+  type DrawerContentProps,
+} from './drawer-content'

@@ -8,7 +8,7 @@ export interface DialogDescriptionProps extends React.ComponentProps<
   typeof DialogPrimitive.Description
 > {}
 
-export function DialogDescription({
+export default function DialogDescription({
   className,
   ...props
 }: DialogDescriptionProps) {

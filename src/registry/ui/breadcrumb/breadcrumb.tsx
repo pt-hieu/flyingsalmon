@@ -4,7 +4,7 @@ import { breadcrumbListClassName } from './classnames'
 
 export interface BreadcrumbProps extends React.ComponentProps<'ol'> {}
 
-export function Breadcrumb({
+export default function Breadcrumb({
   'aria-label': ariaLabel = 'Breadcrumb',
   className,
   ...props

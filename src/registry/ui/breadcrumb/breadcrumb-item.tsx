@@ -32,7 +32,7 @@ export type BreadcrumbItemProps =
   | BreadcrumbActiveItemProps
   | BreadcrumbPlainItemProps
 
-export function BreadcrumbItem(props: BreadcrumbItemProps) {
+export default function BreadcrumbItem(props: BreadcrumbItemProps) {
   if (props.link) {
     const { link, asChild = false, className, ...anchorProps } = props
     const Anchor = asChild ? Slot.Root : 'a'

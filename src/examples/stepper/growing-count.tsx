@@ -5,7 +5,7 @@ import { Stepper } from '@/registry/ui/stepper'
 
 const initialQuestionCount = 3
 
-export function StepperGrowingCount() {
+export default function StepperGrowingCount() {
   const [questionCount, setQuestionCount] = useState(initialQuestionCount)
 
   return (

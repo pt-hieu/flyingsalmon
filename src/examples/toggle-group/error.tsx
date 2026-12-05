@@ -1,6 +1,6 @@
 import { ToggleGroup, ToggleGroupItem } from '@/registry/ui/toggle-group'
 
-export function ToggleGroupError() {
+export default function ToggleGroupError() {
   return (
     <ToggleGroup
       label="Trip pace"

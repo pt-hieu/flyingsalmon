@@ -1,6 +1,6 @@
 import { ToggleGroup, ToggleGroupItem } from '@/registry/ui/toggle-group'
 
-export function ToggleGroupRequired() {
+export default function ToggleGroupRequired() {
   return (
     <ToggleGroup label="Trip pace" required defaultValue="steady">
       <ToggleGroupItem value="slow">Slow</ToggleGroupItem>

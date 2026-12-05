@@ -3,7 +3,7 @@ import { dropdownMenuShortcut } from './classnames'
 
 export interface DropdownMenuShortcutProps extends React.ComponentProps<'span'> {}
 
-export function DropdownMenuShortcut({
+export default function DropdownMenuShortcut({
   className,
   ...props
 }: DropdownMenuShortcutProps) {

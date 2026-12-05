@@ -14,7 +14,7 @@ export interface DataTableProps {
   rows: DataTableRow[]
 }
 
-export function DataTable({ columns, rows }: DataTableProps) {
+export default function DataTable({ columns, rows }: DataTableProps) {
   return (
     <Table>
       <TableHeader>

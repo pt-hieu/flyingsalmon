@@ -2,7 +2,7 @@ import { useState } from 'react'
 
 import { Textarea } from '@/registry/ui/textarea'
 
-export function TextareaLoading() {
+export default function TextareaLoading() {
   const [tripNotes, setTripNotes] = useState(
     'Saving this draft of the Da Nang notes, which runs long enough to wrap onto a second line.',
   )

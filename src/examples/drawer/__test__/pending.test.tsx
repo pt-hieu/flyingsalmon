@@ -2,7 +2,7 @@ import { act, render, screen, within } from '@testing-library/react'
 import userEvent from '@testing-library/user-event'
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest'
 
-import { DrawerPending } from '@/examples/drawer/pending'
+import DrawerPending from '@/examples/drawer/pending'
 import { TooltipProvider } from '@/registry/ui/tooltip'
 
 async function advance(milliseconds: number) {

@@ -8,7 +8,7 @@ const costSplitOptions = [
   { value: 'organiser', label: 'Organiser pays' },
 ]
 
-export function RadioGroupControlled() {
+export default function RadioGroupControlled() {
   const [costSplit, setCostSplit] = useState('evenly')
   const costSplitLabel = costSplitOptions.find(
     (option) => option.value === costSplit,

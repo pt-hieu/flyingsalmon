@@ -1,6 +1,6 @@
 import { Select, SelectItem } from '@/registry/ui/select'
 
-export function SelectDisabled() {
+export default function SelectDisabled() {
   return (
     <Select
       className="w-64"

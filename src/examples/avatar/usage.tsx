@@ -7,7 +7,11 @@ interface Traveller {
   color: AvatarColor
 }
 
-export function TravellerAvatar({ traveller }: { traveller: Traveller }) {
+export default function TravellerAvatar({
+  traveller,
+}: {
+  traveller: Traveller
+}) {
   return (
     <Avatar
       src={traveller.photoUrl}

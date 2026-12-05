@@ -10,7 +10,7 @@ import {
   SidebarTrigger,
 } from '@/registry/ui/sidebar'
 
-export function SidebarStartsCollapsed() {
+export default function SidebarStartsCollapsed() {
   return (
     <SidebarProvider defaultCollapsed className="h-60 w-full">
       <Sidebar>

@@ -1,7 +1,7 @@
 import { Avatar, AvatarSize } from '@/registry/ui/avatar'
 import { Button, ButtonVariant } from '@/registry/ui/button'
 
-export function AvatarClickable() {
+export default function AvatarClickable() {
   return (
     <Button
       variant={ButtonVariant.Ghost}

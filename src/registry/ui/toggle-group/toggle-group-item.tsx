@@ -14,7 +14,7 @@ export interface ToggleGroupItemProps extends ToggleGroupItemRootProps {
   icon?: React.ReactNode
 }
 
-export function ToggleGroupItem({
+export default function ToggleGroupItem({
   icon,
   value,
   disabled,

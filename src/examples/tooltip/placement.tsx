@@ -1,7 +1,7 @@
 import { Button, ButtonVariant } from '@/registry/ui/button'
 import { Tooltip, TooltipAlign, TooltipSide } from '@/registry/ui/tooltip'
 
-export function TooltipPlacement() {
+export default function TooltipPlacement() {
   return (
     <div className="flex flex-wrap gap-2">
       <Tooltip content="Opens above" side={TooltipSide.Top}>

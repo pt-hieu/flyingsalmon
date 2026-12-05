@@ -18,7 +18,7 @@ import {
   ToggleGroupMode,
 } from '@/registry/ui/toggle-group'
 
-export function FormEveryField() {
+export default function FormEveryField() {
   const [placeId, setPlaceId] = useState<string | null>(null)
   const [pace, setPace] = useState(3)
 

@@ -1,6 +1,6 @@
 import { Spinner, SpinnerSize } from '@/registry/ui/spinner'
 
-export function SpinnerSizes() {
+export default function SpinnerSizes() {
   return (
     <>
       <Spinner />

@@ -10,7 +10,11 @@ export interface SelectPanelProps {
   children?: React.ReactNode
 }
 
-export function SelectPanel({ side, align, children }: SelectPanelProps) {
+export default function SelectPanel({
+  side,
+  align,
+  children,
+}: SelectPanelProps) {
   return (
     <SelectPrimitive.Content
       position="popper"

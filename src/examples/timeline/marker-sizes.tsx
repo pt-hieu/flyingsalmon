@@ -10,7 +10,7 @@ import {
   TimelineTitle,
 } from '@/registry/ui/timeline'
 
-export function TimelineMarkerSizes() {
+export default function TimelineMarkerSizes() {
   return (
     <div className="w-full max-w-md">
       <Timeline>

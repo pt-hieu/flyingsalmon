@@ -3,7 +3,7 @@ import userEvent from '@testing-library/user-event'
 import { useState } from 'react'
 import { describe, expect, it } from 'vitest'
 
-import { ComponentsOverview } from '@/components/components-overview'
+import ComponentsOverview from '@/components/components-overview'
 import { componentCatalog } from '@/components/component-catalog'
 import { renderWithRouter } from '@/test/render-with-router'
 

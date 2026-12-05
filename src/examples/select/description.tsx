@@ -1,6 +1,6 @@
 import { Select, SelectItem } from '@/registry/ui/select'
 
-export function SelectDescription() {
+export default function SelectDescription() {
   return (
     <Select
       className="w-64"
