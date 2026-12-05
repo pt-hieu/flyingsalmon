@@ -255,6 +255,7 @@
           "w-[calc(100%+var(--timeline-spacing)-(--spacing(6)))]",
           "w-[calc(100%+var(--timeline-spacing)-(--spacing(4)))]",
           "rounded-[calc(var(--radius-md)-(--spacing(1)))]",
+          "rounded-t-[calc(var(--radius-lg)-1px)]",
 
           "h-[1em]",
           "size-[1em]",
@@ -301,7 +302,8 @@
       {
         "allow": [
           "^\\[--(card|dialog|timeline)-spacing:",
-          "^\\[--page-header-inset:"
+          "^\\[--page-header-inset:",
+          "^line-clamp-"
         ]
       }
     ],
@@ -346,11 +348,7 @@
       }
     },
     {
-      "files": [
-        "src/components/components-overview.tsx",
-        "src/components/component-preview.tsx",
-        "src/components/component-search.tsx"
-      ],
+      "files": ["src/components/component-preview.tsx"],
       "rules": {
         "design-system/layout-only-classname": "off"
       }
