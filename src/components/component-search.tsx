@@ -182,7 +182,7 @@ export default function ComponentSearch() {
       >
         <DialogTitle>Search components</DialogTitle>
 
-        <DialogBody className="space-y-3 pb-(--dialog-spacing)">
+        <DialogBody className="space-y-3">
           <Input
             type={InputType.Search}
             role="combobox"

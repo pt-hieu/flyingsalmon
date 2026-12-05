@@ -258,7 +258,9 @@ function DialogPage() {
           <p>
             There is no <code>DialogHeader</code>: the content stacks title,
             description, body, and footer with one gap, and the description
-            pulls itself up under the title. There is no alert dialog either:
+            pulls itself up under the title. The dialog owns its bottom padding,
+            so a body with no footer under it still ends on{' '}
+            <code>--dialog-spacing</code>. There is no alert dialog either:
             Radix&rsquo;s <code>AlertDialog</code> adds an announcement mode and
             no keyboard difference, so a destructive confirm is a{' '}
             <code>Dialog</code> with <code>dismissible={'{false}'}</code>.
