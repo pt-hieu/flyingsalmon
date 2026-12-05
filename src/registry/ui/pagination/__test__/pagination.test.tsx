@@ -3,7 +3,7 @@ import userEvent from '@testing-library/user-event'
 import { useState } from 'react'
 import { describe, expect, it, vi } from 'vitest'
 
-import { Pagination } from '@/registry/ui/pagination'
+import { Pagination, PaginationVariant } from '@/registry/ui/pagination'
 
 function ControlledPagination({
   firstPage,
@@ -215,10 +215,15 @@ describe('Pagination', () => {
   })
 })
 
-describe('Pagination in compact form', () => {
+describe('Pagination in its Position variant', () => {
   it('reads the position instead of showing page items', () => {
     render(
-      <Pagination page={3} pageCount={12} onPageChange={vi.fn()} compact />,
+      <Pagination
+        page={3}
+        pageCount={12}
+        onPageChange={vi.fn()}
+        variant={PaginationVariant.Position}
+      />,
     )
 
     expect(screen.getByText('Page 3 of 12')).toHaveAttribute(
@@ -237,7 +242,7 @@ describe('Pagination in compact form', () => {
         page={3}
         pageCount={12}
         onPageChange={vi.fn()}
-        compact
+        variant={PaginationVariant.Position}
         formatPageLabel={(page, pageCount) => `${page} / ${pageCount}`}
       />,
     )
@@ -254,7 +259,7 @@ describe('Pagination in compact form', () => {
         page={3}
         pageCount={12}
         onPageChange={onPageChange}
-        compact
+        variant={PaginationVariant.Position}
       />,
     )
 

@@ -1,6 +1,6 @@
 import { useState } from 'react'
 
-import { Pagination } from '@/registry/ui/pagination'
+import { Pagination, PaginationVariant } from '@/registry/ui/pagination'
 
 export default function PaginationCustomLabel() {
   const [page, setPage] = useState(2)
@@ -10,7 +10,7 @@ export default function PaginationCustomLabel() {
       page={page}
       pageCount={6}
       onPageChange={setPage}
-      compact
+      variant={PaginationVariant.Position}
       formatPageLabel={(currentPage, pageCount) =>
         `Day ${currentPage} of ${pageCount}`
       }

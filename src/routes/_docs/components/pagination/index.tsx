@@ -58,7 +58,7 @@ function PaginationPage() {
           </Example>
 
           <Example
-            caption="Compact"
+            caption="Position"
             description="Where the row has no space for numbers (a toolbar, a card footer, a phone-width list) the numbers give way to the position. Previous and next keep their size."
             source={compactSource}
           >
@@ -67,7 +67,7 @@ function PaginationPage() {
 
           <Example
             caption="Custom position text"
-            description="formatPageLabel writes the compact text yourself, for another wording or another language."
+            description="formatPageLabel writes the position text yourself, for another wording or another language."
             source={customLabelSource}
           >
             <PaginationCustomLabel />
@@ -113,9 +113,9 @@ function PaginationPage() {
             &ldquo;Page 5&rdquo; and the current one carries{' '}
             <code>aria-current=&quot;page&quot;</code>. Previous and next are
             named &ldquo;Previous page&rdquo; and &ldquo;Next page&rdquo;, the
-            ellipsis is hidden from the accessibility tree, and the compact text
-            is a polite live region, so a screen reader hears the new position
-            without being interrupted.
+            ellipsis is hidden from the accessibility tree, and the position
+            text is a polite live region, so a screen reader hears the new
+            position without being interrupted.
           </p>
           <p>
             There are no arrow keys: pagination is a navigation region of
@@ -158,11 +158,11 @@ function PaginationPage() {
                 'Called with the target page. It is not called for the current page.',
             },
             {
-              name: 'compact',
-              type: 'boolean',
-              default: 'false',
+              name: 'variant',
+              type: 'PaginationVariant',
+              default: 'PaginationVariant.Numbers',
               description:
-                'Replaces the page numbers with the position text between previous and next. The component never measures its width and has no breakpoint, so you choose compact where the row has no room for numbers: a toolbar, a card footer, a phone-width list.',
+                'Numbers shows the page items; Position replaces them with the position text between previous and next. The component never measures its width and has no breakpoint, so you choose Position where the row has no room for numbers: a toolbar, a card footer, a phone-width list.',
             },
             {
               name: 'formatPageLabel',
@@ -228,10 +228,10 @@ function PaginationPage() {
             <code>layoutId</code> on <code>springBounce</code>, the marker tabs
             and sidebar use, inside a <code>LayoutGroup</code> of its own so two
             paginations on one page never trade bars. The numbers swap with no
-            animation and the compact form animates nothing.
+            animation and the Position variant animates nothing.
           </p>
           <p>
-            Items at rest, the ellipsis, and the compact text measure 7.01:1 (
+            Items at rest, the ellipsis, and the position text measure 7.01:1 (
             <code>--muted-foreground</code> on <code>--background</code>); hover
             and the current page measure 17.20:1. The current-page bar is{' '}
             <code>--indicator</code> at 3.38:1, clearing the 3:1 bar for
