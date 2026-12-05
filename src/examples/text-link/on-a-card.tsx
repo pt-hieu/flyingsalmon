@@ -13,12 +13,17 @@ export default function TextLinkOnACard() {
       <CardHeader>
         <CardTitle as={CardTitleElement.H4}>Weekend in Kyoto</CardTitle>
       </CardHeader>
-      <CardContent className="text-muted-foreground text-sm">
-        Three days, ten stops, and one very long{' '}
-        <TextLink href="#river-walk" className="focus-visible:ring-offset-card">
-          river walk at dusk
-        </TextLink>
-        .
+      <CardContent>
+        <p className="text-muted-foreground">
+          Three days, ten stops, and one very long{' '}
+          <TextLink
+            href="#river-walk"
+            className="focus-visible:ring-offset-card"
+          >
+            river walk at dusk
+          </TextLink>
+          .
+        </p>
       </CardContent>
     </Card>
   )

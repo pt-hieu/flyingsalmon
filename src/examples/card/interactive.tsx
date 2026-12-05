@@ -18,7 +18,7 @@ export default function CardInteractive() {
         </CardTitle>
         <CardDescription>Three days, ten stops</CardDescription>
       </CardHeader>
-      <CardContent className="text-sm">
+      <CardContent>
         Temples in the morning, tea in the afternoon, a river walk at dusk.
       </CardContent>
       <CardAction>

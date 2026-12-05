@@ -13,7 +13,7 @@ import {
   snappedPencilStickerLabel,
   snappedPencilStickerRoleClassNames,
 } from '@/components/snapped-pencil-sticker'
-import { Sticker } from '@/registry/ui/sticker'
+import { Sticker, StickerTilt } from '@/registry/ui/sticker'
 
 export default function StickerStillHeap() {
   return (
@@ -24,7 +24,8 @@ export default function StickerStillHeap() {
         roleClassNames={routeStickerRoleClassNames}
         popIn={false}
         boil={false}
-        className="max-w-48 -rotate-6"
+        tilt={StickerTilt.SteepLeft}
+        className="max-w-48"
       />
       <Sticker
         art={houseStickerArt}
@@ -32,7 +33,8 @@ export default function StickerStillHeap() {
         roleClassNames={houseStickerRoleClassNames}
         popIn={false}
         boil={false}
-        className="-mr-28 -ml-16 mt-16 max-w-56 rotate-2"
+        tilt={StickerTilt.SlightRight}
+        className="-mr-28 -ml-16 mt-16 max-w-56"
       />
       <Sticker
         art={snappedPencilStickerArt}
@@ -40,7 +42,8 @@ export default function StickerStillHeap() {
         roleClassNames={snappedPencilStickerRoleClassNames}
         popIn={false}
         boil={false}
-        className="max-w-48 rotate-6"
+        tilt={StickerTilt.SteepRight}
+        className="max-w-48"
       />
     </div>
   )

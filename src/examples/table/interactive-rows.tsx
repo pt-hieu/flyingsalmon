@@ -3,6 +3,7 @@ import {
   Table,
   TableBody,
   TableCell,
+  TableCellAlign,
   TableHeadCell,
   TableHeader,
   TableRow,
@@ -30,7 +31,7 @@ export default function TableInteractiveRows() {
               <a href={`#${stop.id}`}>{stop.name}</a>
             </TableCell>
             <TableCell>{stop.lodging}</TableCell>
-            <TableCell className="text-right">
+            <TableCell align={TableCellAlign.End}>
               <Button variant={ButtonVariant.Ghost} size={ButtonSize.Small}>
                 Share
               </Button>

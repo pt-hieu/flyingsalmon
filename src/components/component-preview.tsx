@@ -88,7 +88,7 @@ import { Skeleton } from '@/registry/ui/skeleton'
 import { Slider } from '@/registry/ui/slider'
 import { Spinner } from '@/registry/ui/spinner'
 import { Stepper } from '@/registry/ui/stepper'
-import { Sticker } from '@/registry/ui/sticker'
+import { Sticker, StickerTilt } from '@/registry/ui/sticker'
 import { Switch } from '@/registry/ui/switch'
 import { Tabs, TabsContent, TabsList, TabsTrigger } from '@/registry/ui/tabs'
 import {
@@ -297,7 +297,8 @@ const previewByRoute: Record<ComponentRoute, React.ReactNode> = {
       label={houseStickerLabel}
       roleClassNames={houseStickerRoleClassNames}
       popIn={false}
-      className="w-40 -rotate-2"
+      tilt={StickerTilt.SlightLeft}
+      className="w-40"
     />
   ),
 

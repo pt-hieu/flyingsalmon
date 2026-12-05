@@ -11,9 +11,10 @@ import {
   paginationListClassName,
 } from './classnames'
 import PaginationItem from './pagination-item'
-import type {
-  PaginationPageLabelFormatter,
-  PaginationPageLinkRenderer,
+import {
+  type PaginationPageLabelFormatter,
+  type PaginationPageLinkRenderer,
+  PaginationVariant,
 } from './types'
 import { defaultPageLabel, pageItemLabel } from './page-labels'
 import { pageWindow } from './page-window'
@@ -25,7 +26,7 @@ export interface PaginationProps extends Omit<
   page: number
   pageCount: number
   onPageChange?: (page: number) => void
-  compact?: boolean
+  variant?: PaginationVariant
   formatPageLabel?: PaginationPageLabelFormatter
   renderPageLink?: PaginationPageLinkRenderer
 }
@@ -34,7 +35,7 @@ export default function Pagination({
   page,
   pageCount,
   onPageChange,
-  compact = false,
+  variant = PaginationVariant.Numbers,
   formatPageLabel = defaultPageLabel,
   renderPageLink,
   className,
@@ -77,7 +78,7 @@ export default function Pagination({
             </PaginationItem>
           </li>
 
-          {compact ? (
+          {variant === PaginationVariant.Position ? (
             <li>
               <span
                 aria-live="polite"

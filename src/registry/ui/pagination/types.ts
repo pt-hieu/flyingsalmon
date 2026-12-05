@@ -7,3 +7,8 @@ export type PaginationPageLabelFormatter = (
   page: number,
   pageCount: number,
 ) => string
+
+export enum PaginationVariant {
+  Numbers = 'numbers',
+  Position = 'position',
+}

@@ -41,7 +41,7 @@ export default function NoticeDismissFromHandle() {
       </Button>
       {tripVisible ? (
         <Card>
-          <CardContent className="text-sm">Lisbon, six days</CardContent>
+          <CardContent>Lisbon, six days</CardContent>
         </Card>
       ) : null}
     </>

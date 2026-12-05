@@ -3,7 +3,7 @@ import { cva } from 'class-variance-authority'
 import { cn } from '@/lib/utils'
 import { offsetFocusRingGeometry } from '@/registry/lib/interaction'
 
-import { TableHeadCellScope } from './types'
+import { TableCellAlign, TableHeadCellScope } from './types'
 
 export const tableContainerClassName = cn(
   'w-full overflow-x-auto',
@@ -60,4 +60,14 @@ export const tableHeadCellVariants = cva(
   },
 )
 
-export const tableCellClassName = 'px-4 py-3 align-middle'
+export const tableCellVariants = cva('px-4 py-3 align-middle', {
+  variants: {
+    align: {
+      [TableCellAlign.Start]: 'text-start',
+      [TableCellAlign.End]: 'text-end',
+    },
+  },
+  defaultVariants: {
+    align: TableCellAlign.Start,
+  },
+})

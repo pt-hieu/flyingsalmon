@@ -73,11 +73,11 @@ export const cardActionVariants = cva(
 )
 
 export const cardContentVariants = cva(
-  'px-(--card-spacing)',
+  'px-(--card-spacing) text-sm',
   aboveStretchedLinkVariants,
 )
 
 export const cardFooterVariants = cva(
-  'flex items-center gap-2 px-(--card-spacing)',
+  'flex items-center gap-2 px-(--card-spacing) text-sm',
   aboveStretchedLinkVariants,
 )

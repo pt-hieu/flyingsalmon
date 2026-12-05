@@ -2,6 +2,7 @@ import {
   Table,
   TableBody,
   TableCell,
+  TableCellAlign,
   TableFooter,
   TableHeadCell,
   TableHeader,
@@ -21,20 +22,20 @@ export default function TableNumericColumns() {
       <TableBody>
         <TableRow>
           <TableCell>Kyoto</TableCell>
-          <TableCell className="text-right">3</TableCell>
-          <TableCell className="text-right">¥48,000</TableCell>
+          <TableCell align={TableCellAlign.End}>3</TableCell>
+          <TableCell align={TableCellAlign.End}>¥48,000</TableCell>
         </TableRow>
         <TableRow>
           <TableCell>Kanazawa</TableCell>
-          <TableCell className="text-right">2</TableCell>
-          <TableCell className="text-right">¥26,500</TableCell>
+          <TableCell align={TableCellAlign.End}>2</TableCell>
+          <TableCell align={TableCellAlign.End}>¥26,500</TableCell>
         </TableRow>
       </TableBody>
       <TableFooter>
         <TableRow>
           <TableCell>Total</TableCell>
-          <TableCell className="text-right">5</TableCell>
-          <TableCell className="text-right">¥74,500</TableCell>
+          <TableCell align={TableCellAlign.End}>5</TableCell>
+          <TableCell align={TableCellAlign.End}>¥74,500</TableCell>
         </TableRow>
       </TableFooter>
     </Table>

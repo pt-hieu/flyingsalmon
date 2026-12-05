@@ -6,6 +6,16 @@ export enum StickerPaint {
   Stroke = 'stroke',
 }
 
+export enum StickerTilt {
+  None = 'none',
+  SlightLeft = 'slight-left',
+  Left = 'left',
+  SteepLeft = 'steep-left',
+  SlightRight = 'slight-right',
+  Right = 'right',
+  SteepRight = 'steep-right',
+}
+
 export interface StickerLayer {
   readonly role: string
   readonly paint: StickerPaint

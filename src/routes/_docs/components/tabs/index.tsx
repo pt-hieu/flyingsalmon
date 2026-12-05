@@ -192,6 +192,11 @@ function TabsPage() {
             exported, so a consumer cannot place it wrong.
           </p>
           <p>
+            <code>TabsContent</code> sets 16px above the panel, clearing the
+            indicator under the list. It sets no text style, because a panel
+            holds whatever its tab shows: a form, a list, a card.
+          </p>
+          <p>
             Inactive labels are <code>--muted-foreground</code> and the active
             label is <code>--foreground</code> over a 2px{' '}
             <code>--indicator</code> bar. Hover steps an inactive label to{' '}

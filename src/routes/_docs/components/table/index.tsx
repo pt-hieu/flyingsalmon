@@ -184,10 +184,18 @@ function TablePage() {
             component="TableCell"
             description={
               <>
-                Also takes every <code>&lt;td&gt;</code> attribute.
+                Also takes every <code>&lt;td&gt;</code> attribute except{' '}
+                <code>align</code>.
               </>
             }
             rows={[
+              {
+                name: 'align',
+                type: 'TableCellAlign',
+                default: 'TableCellAlign.Start',
+                description:
+                  'End for a column of numbers, so digits line up by place value. Set it on every cell in the column, footer included; the column label keeps the default.',
+              },
               {
                 name: 'rowLink',
                 type: 'boolean',
@@ -241,10 +249,9 @@ function TablePage() {
             the header rule as its top line.
           </p>
           <p>
-            There is one size and no <code>density</code> or <code>align</code>{' '}
-            prop; <code>align</code> is a real HTML attribute on a cell. Head
-            cells are 40px tall with 16px side padding; body cells and row
-            headers take 16px sides and 12px top and bottom. Every cell is{' '}
+            There is one size and no <code>density</code> prop. Head cells are
+            40px tall with 16px side padding; body cells and row headers take
+            16px sides and 12px top and bottom. Every cell is{' '}
             <code>--foreground</code> and head cells differ by{' '}
             <code>font-medium</code> alone.
           </p>

@@ -2,14 +2,17 @@ import type { ComponentProps } from 'react'
 
 import { cn } from '@/lib/utils'
 
-import { tableCellClassName } from './classnames'
+import { tableCellVariants } from './classnames'
+import { TableCellAlign } from './types'
 
-export interface TableCellProps extends ComponentProps<'td'> {
+export interface TableCellProps extends Omit<ComponentProps<'td'>, 'align'> {
   rowLink?: boolean
+  align?: TableCellAlign
 }
 
 export default function TableCell({
   rowLink = false,
+  align = TableCellAlign.Start,
   className,
   ...props
 }: TableCellProps) {
@@ -17,7 +20,7 @@ export default function TableCell({
     <td
       data-slot="table-cell"
       data-row-link={rowLink || undefined}
-      className={cn(tableCellClassName, className)}
+      className={cn(tableCellVariants({ align }), className)}
       {...props}
     />
   )

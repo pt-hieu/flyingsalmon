@@ -8,4 +8,8 @@ export {
 } from './table-head-cell'
 export { default as TableHeader } from './table-header'
 export { default as TableRow, type TableRowProps } from './table-row'
-export { TableHeadCellScope, type TableSectionProps } from './types'
+export {
+  TableCellAlign,
+  TableHeadCellScope,
+  type TableSectionProps,
+} from './types'

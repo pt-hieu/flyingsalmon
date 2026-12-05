@@ -5,10 +5,11 @@ import { cutPasses } from './cut-passes'
 import { frameContent, layerContent, withContentKeys } from './content-keys'
 import { unpaintedFill, unpaintedStroke } from './layer-paint'
 import { cutLayers, drawingLayers } from './layer-roles'
-import type {
-  StickerArt,
-  StickerFrameStyle,
-  StickerRoleClassNames,
+import {
+  type StickerArt,
+  type StickerFrameStyle,
+  type StickerRoleClassNames,
+  StickerTilt,
 } from './types'
 import { boilFrameDelay, drawingStrokeWidth, stickerViewBox } from './utils'
 
@@ -18,6 +19,7 @@ export interface StickerProps extends React.ComponentProps<'svg'> {
   roleClassNames: StickerRoleClassNames
   popIn?: boolean
   boil?: boolean
+  tilt?: StickerTilt
 }
 
 export default function Sticker({
@@ -26,6 +28,7 @@ export default function Sticker({
   roleClassNames,
   popIn = true,
   boil = true,
+  tilt = StickerTilt.None,
   className,
   ...props
 }: StickerProps) {
@@ -39,7 +42,7 @@ export default function Sticker({
       viewBox={stickerViewBox(art)}
       strokeLinecap="round"
       strokeLinejoin="round"
-      className={cn(stickerVariants({ popIn }), className)}
+      className={cn(stickerVariants({ popIn, tilt }), className)}
     >
       {withContentKeys(shownFrames, frameContent).map(
         ({ key: frameKey, item: layers }, frameIndex) => {

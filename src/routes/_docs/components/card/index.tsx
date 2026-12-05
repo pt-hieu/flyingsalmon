@@ -184,7 +184,9 @@ function CardPage() {
           <p>
             The card separates from the page with a solid 1px border and a
             surface step, never a shadow. Padding and the gap between slots both
-            come from <code>--card-spacing</code>, 16px by default.
+            come from <code>--card-spacing</code>, 16px by default. Content and
+            footer set <code>text-sm</code> and leave the colour to you, because
+            body copy is not always secondary.
           </p>
           <p>
             Hover turns the border to the indicator colour. Press grows a 2px
