@@ -136,8 +136,8 @@ Where things live in this repo, one fact per line.
 - **Add, rename, or remove a component, a component file, an enum member, or a theme token:** `docs/agents/change-recipes.md` lists every file that moves with it.
 - **Add or edit a docs page:** `docs/agents/docs-page-template.md` gives the page format.
 - **Add a component:** the folder goes in `src/registry/ui/<name>/`, its item in `registry.json`, its entry in `src/components/component-catalog.ts`, its overview tile in `src/components/component-preview.tsx`, and its page in `src/routes/_docs/components/<name>/index.tsx`.
-- **Add a component:** its demos go in `src/examples/<name>/`, its preview in `.design-sync/previews/` with its export in `GROUPS` in `.design-sync/prepare.mjs`, and `pnpm check` runs afterwards.
-- **Rename or remove a component:** search `.design-sync/previews/` too, because the root type check skips it, and fix the links in other components' `src/registry/ui/<name>/guidelines.md`.
+- **Add a component:** its demos go in `src/examples/<name>/`, and `pnpm check` runs afterwards.
+- **Rename or remove a component:** fix the links in other components' `src/registry/ui/<name>/guidelines.md`.
 - **Add an example to a component page:** the file goes in `src/examples/<name>/` and is imported as an `Example` in `src/routes/_docs/components/<name>/index.tsx`.
 - **Change a component's guidelines (when to use, do and don't):** edit `src/registry/ui/<name>/guidelines.md`; `src/components/doc-page/__test__/parse-guidelines.test.tsx` checks its format and links.
 - **Add a search alias or change a component's category or description:** `componentCatalog` in `src/components/component-catalog.ts`.
@@ -192,5 +192,4 @@ Where things live in this repo, one fact per line.
 - Skip `src/routeTree.gen.ts`: `tsr generate` writes it, and it is git-ignored.
 - Skip `public/r/`: `shadcn build` writes it, and it is git-ignored.
 - Skip `dist/`: it is the build output, and it is git-ignored.
-- Skip `.design-sync/`, `.ds-sync/`, and `ds-bundle/`: they are design-sync tooling and output, and are git-ignored.
 - Skip `node_modules/`, `.wrangler/`, and `.tanstack/`: they are tool caches, and are git-ignored.
