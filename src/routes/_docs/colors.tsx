@@ -193,6 +193,12 @@ const loadingRows: FoundationTableRow[] = [
     detail: 'orange-600',
     job: 'The progress and stepper fill, an alias of --indicator.',
   },
+  {
+    sample: <Swatch className="bg-surface" />,
+    name: '--surface',
+    detail: 'background, card, or popover',
+    job: 'The colour beneath a component: the gap of a focus ring and the ring around each avatar. The page sets it to --background; a card, alert, dialog, drawer, or menu sets it to its own fill.',
+  },
 ]
 
 const chartRows: FoundationTableRow[] = [

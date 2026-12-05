@@ -15,5 +15,5 @@ export const noticeSubjectClassName = cn(
   'transition-colors duration-(--motion-fast)',
   'hover:text-primary-text active:text-primary-text',
   offsetFocusRingGeometry,
-  'ring-ring focus-visible:ring-offset-card rounded-sm',
+  'ring-ring rounded-sm',
 )

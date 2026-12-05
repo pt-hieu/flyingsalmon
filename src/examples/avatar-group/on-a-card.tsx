@@ -25,7 +25,6 @@ export default function AvatarGroupOnACard() {
       <CardContent>
         <AvatarGroup
           items={travellers}
-          className="[&>*]:ring-card"
           aria-label="Hanoi in spring travellers"
         />
       </CardContent>

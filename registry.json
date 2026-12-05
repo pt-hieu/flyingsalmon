@@ -141,7 +141,8 @@
           "--color-pink-800": "oklch(45.9% 0.187 341.8)",
           "--color-pink-900": "oklch(40.8% 0.153 340.4)",
           "--color-pink-950": "oklch(28.4% 0.109 341.9)",
-          "--progress-fill": "var(--indicator)"
+          "--progress-fill": "var(--indicator)",
+          "--surface": "var(--background)"
         },
         "@layer base": {
           "*": {
@@ -333,6 +334,7 @@
           "motion-fast": "100ms",
           "motion-base": "150ms",
           "color-progress-fill": "var(--progress-fill)",
+          "color-surface": "var(--surface)",
           "animate-floating-anchored-enter": "floating-anchored-enter 250ms linear(0, 0.4188, 0.869, 1.0326, 1.04, 1.0153, 1.0011, 1)",
           "animate-floating-anchored-exit": "floating-anchored-exit 350ms linear(0, 0.3049, 0.6506, 0.8453, 0.936, 0.9746, 0.9902, 0.9963, 0.9986, 0.9995, 1, 1)",
           "animate-floating-dialog-enter": "floating-dialog-enter 250ms linear(0, 0.4188, 0.869, 1.0326, 1.04, 1.0153, 1.0011, 1)",

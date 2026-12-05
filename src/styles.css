@@ -487,6 +487,7 @@ body {
   --color-border: var(--border);
   --color-skeleton: var(--skeleton);
   --color-progress-fill: var(--progress-fill);
+  --color-surface: var(--surface);
   --color-progress-track: var(--progress-track);
   --color-slider-fill: var(--slider-fill);
   --color-destructive: var(--destructive);
@@ -541,6 +542,7 @@ body {
   --skeleton: var(--color-orange-200);
   --progress-track: var(--color-orange-200);
   --progress-fill: var(--indicator);
+  --surface: var(--background);
   --slider-fill: var(--color-orange-300);
   --accent: var(--color-orange-200);
   --accent-foreground: var(--color-neutral-900);

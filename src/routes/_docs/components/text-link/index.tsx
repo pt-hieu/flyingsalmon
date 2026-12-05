@@ -66,7 +66,7 @@ function TextLinkPage() {
 
           <Example
             caption="On a card"
-            description="Tab to the link. The focus ring's gap paints the page colour, so on a card pass focus-visible:ring-offset-card and the gap matches the surface."
+            description="Tab to the link. The gap between the link and its focus ring takes the colour of the surface it sits on, so on a card the gap is white with nothing to pass."
             source={onACardSource}
           >
             <TextLinkOnACard />
