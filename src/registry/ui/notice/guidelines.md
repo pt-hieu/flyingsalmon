@@ -17,6 +17,8 @@ Design guidelines for the flyingsalmon Notice component. An alternative linked t
 
 - **Do:** Give every notice a subject: a link to the item it is about, or a button that reopens the dialog with what the traveller typed.
   **Why:** A message with no way back to its subject cannot be acted on, and the traveller has to hunt for what it meant.
+- **Do:** Pass a plain `<a>`, router link, or `<button>` as the subject, not a [Button](https://flyingsalmon.superbrian.dev/components/button).
+  **Why:** The notice dresses its subject as an underlined link in the message. A Button brings its own fill and border, and the notice would carry a second call to action that competes with its title.
 - **Do:** Leave the notice on screen until the traveller follows its subject or dismisses it.
   **Why:** It carries a result with no other home, so it stays until it is seen. A timer would take it from someone who looked away. That is what separates it from a toast.
 - **Do:** Place the notice below the page header and centre it on the content area, beside the sidebar rather than across it.
