@@ -15,11 +15,11 @@ export default function CardDemo() {
         <CardTitle as={CardTitleElement.H2}>Weekend in Kyoto</CardTitle>
         <CardDescription>Three days, ten stops</CardDescription>
       </CardHeader>
-      <CardContent className="text-sm">
+      <CardContent>
         Temples in the morning, tea in the afternoon, a river walk at dusk.
       </CardContent>
-      <CardFooter className="text-muted-foreground text-xs">
-        Updated today
+      <CardFooter>
+        <p className="text-muted-foreground text-xs">Updated today</p>
       </CardFooter>
     </Card>
   )

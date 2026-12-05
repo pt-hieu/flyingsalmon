@@ -109,8 +109,8 @@ export default function DropdownMenuTripCardActions() {
 
       {trips.length === 0 ? (
         <Card>
-          <CardContent className="text-muted-foreground text-sm">
-            No trips left.
+          <CardContent>
+            <p className="text-muted-foreground">No trips left.</p>
           </CardContent>
         </Card>
       ) : null}

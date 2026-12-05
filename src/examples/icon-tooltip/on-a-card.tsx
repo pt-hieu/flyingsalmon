@@ -23,8 +23,10 @@ export default function IconTooltipOnACard() {
           </IconTooltip>
         </CardTitle>
       </CardHeader>
-      <CardContent className="text-muted-foreground text-sm">
-        Three days, two temples, one very long train ride.
+      <CardContent>
+        <p className="text-muted-foreground">
+          Three days, two temples, one very long train ride.
+        </p>
       </CardContent>
     </Card>
   )
