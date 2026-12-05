@@ -105,7 +105,7 @@ function StickerPage() {
 
           <Example
             caption="Size and tilt"
-            description="The sticker fills the width its parent gives it and keeps the art’s aspect ratio. It sets no size and no tilt of its own, so set both with className."
+            description="The sticker fills the width its parent gives it and keeps the art’s aspect ratio. It sets no size of its own, so give it one with className, and lean it with tilt."
             source={sizeAndTiltSource}
           >
             <StickerSizeAndTilt />
@@ -176,6 +176,13 @@ function StickerPage() {
                 default: 'true',
                 description:
                   'Boils the lines, swapping the three frames on a loop. Pass false to hold the sticker still on its first drawing.',
+              },
+              {
+                name: 'tilt',
+                type: 'StickerTilt',
+                default: 'StickerTilt.None',
+                description:
+                  'Leans the sticker left or right: Slight for two degrees, the plain direction for three, Steep for six. Slight or plain beside a title; Steep only inside a heap.',
               },
             ]}
           />

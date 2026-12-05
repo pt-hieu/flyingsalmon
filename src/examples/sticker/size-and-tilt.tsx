@@ -3,7 +3,7 @@ import {
   houseStickerLabel,
   houseStickerRoleClassNames,
 } from '@/components/house-sticker'
-import { Sticker } from '@/registry/ui/sticker'
+import { Sticker, StickerTilt } from '@/registry/ui/sticker'
 
 export default function StickerSizeAndTilt() {
   return (
@@ -13,14 +13,16 @@ export default function StickerSizeAndTilt() {
         label={houseStickerLabel}
         roleClassNames={houseStickerRoleClassNames}
         popIn={false}
-        className="max-w-52 -rotate-2"
+        tilt={StickerTilt.SlightLeft}
+        className="max-w-52"
       />
       <Sticker
         art={houseStickerArt}
         label={houseStickerLabel}
         roleClassNames={houseStickerRoleClassNames}
         popIn={false}
-        className="max-w-60 rotate-3"
+        tilt={StickerTilt.Right}
+        className="max-w-60"
       />
     </>
   )

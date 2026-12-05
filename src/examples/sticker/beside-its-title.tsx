@@ -4,7 +4,7 @@ import {
   houseStickerRoleClassNames,
 } from '@/components/house-sticker'
 import { Button } from '@/registry/ui/button'
-import { Sticker } from '@/registry/ui/sticker'
+import { Sticker, StickerTilt } from '@/registry/ui/sticker'
 
 export default function StickerBesideItsTitle() {
   return (
@@ -14,7 +14,8 @@ export default function StickerBesideItsTitle() {
         label={houseStickerLabel}
         roleClassNames={houseStickerRoleClassNames}
         popIn={false}
-        className="max-w-40 shrink-0 -rotate-2"
+        tilt={StickerTilt.SlightLeft}
+        className="max-w-40 shrink-0"
       />
       <div className="flex flex-col items-start gap-3">
         <h3 className="font-heading text-xl font-bold">Welcome home, Brian</h3>

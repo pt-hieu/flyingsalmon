@@ -87,14 +87,14 @@ describe('Sticker', () => {
         label="A window"
         roleClassNames={roleClassNames}
         id="route-sticker"
-        className="max-w-60 -rotate-3"
+        className="max-w-60"
       />,
     )
 
     const image = screen.getByRole('img', { name: 'A window' })
 
     expect(image).toHaveAttribute('id', 'route-sticker')
-    expect(image).toHaveClass('max-w-60', '-rotate-3')
+    expect(image).toHaveClass('max-w-60')
   })
 
   it('paints each role in the class its paint maps to, and leaves the other paint off', () => {
