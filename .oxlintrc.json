@@ -236,6 +236,8 @@
 
           "[--avatar-group-reveal:*]",
           "[--slider-thumb-width:*]",
+          "[--surface:var(--card)]",
+          "[--surface:var(--popover)]",
 
           "top-[calc(var(--notice-offset-top,--spacing(0))+--spacing(4))]",
           "right-[calc(var(--notice-offset-right,--spacing(0))+--spacing(4))]",
@@ -293,7 +295,19 @@
     "design-system/no-theme-overrides": "error",
     "design-system/no-template-classname": "error",
     "design-system/no-important": "error",
-    "design-system/prefer-shorthand": "error"
+    "design-system/prefer-shorthand": "error",
+    "design-system/layout-only-classname": [
+      "error",
+      {
+        "allow": [
+          "^\\[--(card|dialog|timeline)-spacing:",
+          "^\\[--page-header-inset:"
+        ]
+      }
+    ],
+    "design-system/no-reach-in-selectors": "error",
+    "design-system/no-rebuilt-primitives": "error",
+    "design-system/no-boolean-variants": "error"
   },
   "overrides": [
     {
@@ -314,6 +328,31 @@
         "import/default": "off",
         "import/no-duplicates": "off",
         "design-system/single-export-default": "off"
+      }
+    },
+    {
+      "files": ["**/__test__/**"],
+      "rules": {
+        "design-system/no-rebuilt-primitives": "off"
+      }
+    },
+    {
+      "files": [
+        "src/examples/notice/dismiss-from-handle.tsx",
+        "src/examples/dialog/server-error.tsx"
+      ],
+      "rules": {
+        "design-system/no-rebuilt-primitives": "off"
+      }
+    },
+    {
+      "files": [
+        "src/components/components-overview.tsx",
+        "src/components/component-preview.tsx",
+        "src/components/component-search.tsx"
+      ],
+      "rules": {
+        "design-system/layout-only-classname": "off"
       }
     },
     {
