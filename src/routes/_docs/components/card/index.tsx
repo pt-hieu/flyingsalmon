@@ -18,6 +18,8 @@ import statesSource from '@/examples/card/states.tsx?raw'
 import usageSource from '@/examples/card/usage.tsx?raw'
 import CardWithAction from '@/examples/card/with-action'
 import withActionSource from '@/examples/card/with-action.tsx?raw'
+import CardWithMedia from '@/examples/card/with-media'
+import withMediaSource from '@/examples/card/with-media.tsx?raw'
 import guidelines from '@/registry/ui/card/guidelines.md?raw'
 
 const title = 'Card'
@@ -67,6 +69,20 @@ function CardPage() {
             source={withActionSource}
           >
             <CardWithAction />
+          </Example>
+
+          <Example
+            caption="A picture on top"
+            description={
+              <>
+                <code>CardMedia</code> is the card&rsquo;s first child and runs
+                to its edges, so a photo or a map reads as part of the card. The
+                rest of the card keeps its padding.
+              </>
+            }
+            source={withMediaSource}
+          >
+            <CardWithMedia />
           </Example>
 
           <Example
@@ -171,11 +187,11 @@ function CardPage() {
             ]}
           />
           <p>
-            <code>CardHeader</code>, <code>CardDescription</code>,{' '}
-            <code>CardAction</code>, <code>CardContent</code>, and{' '}
-            <code>CardFooter</code> each render a div and take its props. Use
-            the ones you need. There is no variant and no size: width comes from
-            your layout.
+            <code>CardMedia</code>, <code>CardHeader</code>,{' '}
+            <code>CardDescription</code>, <code>CardAction</code>,{' '}
+            <code>CardContent</code>, and <code>CardFooter</code> each render a
+            div and take its props. Use the ones you need. There is no variant
+            and no size: width comes from your layout.
           </p>
         </>
       }

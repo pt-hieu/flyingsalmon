@@ -12,6 +12,7 @@ import {
   Card,
   CardDescription,
   CardHeader,
+  CardMedia,
   CardTitle,
   CardTitleElement,
 } from '@/registry/ui/card'
@@ -92,13 +93,15 @@ export default function ComponentsOverview({
             <ul className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
               {categoryGroup.components.map((component) => (
                 <li key={component.to} className="flex">
-                  <Card interactive className="flex-1 overflow-hidden pt-0">
-                    <div
-                      inert
-                      className="bg-muted border-border flex h-36 items-center justify-center overflow-hidden border-b"
-                    >
-                      <ComponentPreview to={component.to} />
-                    </div>
+                  <Card interactive className="flex-1">
+                    <CardMedia>
+                      <div
+                        inert
+                        className="bg-muted border-border flex h-36 items-center justify-center overflow-hidden border-b"
+                      >
+                        <ComponentPreview to={component.to} />
+                      </div>
+                    </CardMedia>
 
                     <CardHeader>
                       <CardTitle

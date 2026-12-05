@@ -795,6 +795,10 @@
           "type": "registry:ui"
         },
         {
+          "path": "src/registry/ui/card/card-media.tsx",
+          "type": "registry:ui"
+        },
+        {
           "path": "src/registry/ui/card/card-title.tsx",
           "type": "registry:ui"
         },

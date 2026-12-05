@@ -38,6 +38,9 @@ export const cardVariants = cva(
   },
 )
 
+export const cardMediaClassName =
+  '-mt-(--card-spacing) overflow-hidden rounded-t-[calc(var(--radius-lg)-1px)]'
+
 export const cardHeaderClassName = 'flex flex-col gap-1 px-(--card-spacing)'
 
 export const cardTitleVariants = cva(
