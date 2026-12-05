@@ -2,7 +2,7 @@ export const disabledInteraction =
   'disabled:pointer-events-none disabled:opacity-50'
 
 export const offsetFocusRingGeometry =
-  'focus-visible:ring-offset-background focus-visible:ring-3 focus-visible:ring-offset-2 focus-visible:outline-hidden'
+  'focus-visible:ring-offset-surface focus-visible:ring-3 focus-visible:ring-offset-2 focus-visible:outline-hidden'
 
 export const boundaryFocusRingGeometry =
   'focus-visible:border-card focus-visible:ring-2 focus-visible:outline-hidden'

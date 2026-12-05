@@ -46,15 +46,7 @@ function IconTooltipPage() {
 
           <Example
             caption="On a card"
-            description={
-              <>
-                The focus ring stands off the icon with a gap in the page
-                colour. On a card, pass the matching offset through{' '}
-                <code>className</code>, here{' '}
-                <code>focus-visible:ring-offset-card</code>, so the gap takes
-                the card&rsquo;s colour.
-              </>
-            }
+            description="The focus ring stands off the icon with a gap in the colour of the surface beneath it, so on a card the gap is white with nothing to pass."
             source={onACardSource}
           >
             <IconTooltipOnACard />
@@ -113,7 +105,7 @@ function IconTooltipPage() {
               name: 'className',
               type: 'string',
               description:
-                'Sizes the icon, such as [&>svg]:size-4, or sets the focus ring offset on another surface.',
+                'Places the icon. It sizes an svg child to 16px and colours it muted on its own.',
             },
           ]}
         />

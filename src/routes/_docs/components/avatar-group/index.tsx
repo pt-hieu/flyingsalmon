@@ -68,7 +68,7 @@ function AvatarGroupPage() {
 
           <Example
             caption="On a card"
-            description="Every avatar wears a ring in the page colour so the faces separate. On a card, set the ring to the card colour with className."
+            description="Every avatar wears a ring in the colour of the surface beneath it, so the faces separate on the page and on a card alike."
             source={onACardSource}
           >
             <AvatarGroupOnACard />

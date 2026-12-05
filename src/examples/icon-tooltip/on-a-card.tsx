@@ -15,10 +15,7 @@ export default function IconTooltipOnACard() {
       <CardHeader>
         <CardTitle as={CardTitleElement.H4} className="flex items-center gap-2">
           Kyoto
-          <IconTooltip
-            content="Locked, so the AI won’t change it"
-            className="text-muted-foreground focus-visible:ring-offset-card [&>svg]:size-4"
-          >
+          <IconTooltip content="Locked, so the AI won’t change it">
             <Lock aria-hidden />
           </IconTooltip>
         </CardTitle>

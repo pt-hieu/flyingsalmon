@@ -19,7 +19,7 @@ export const toggleGroupItemVariants = cva(
   cn(
     'inline-flex shrink-0 cursor-pointer items-center justify-center rounded-full border font-medium whitespace-nowrap',
     'transition-[color,background-color,border-color,box-shadow] duration-(--motion-fast)',
-    'active:ring-offset-background active:ring-2 active:ring-offset-2',
+    'active:ring-offset-surface active:ring-2 active:ring-offset-2',
     offsetFocusRingGeometry,
     disabledInteraction,
     'border-secondary bg-secondary text-secondary-foreground ring-accent',

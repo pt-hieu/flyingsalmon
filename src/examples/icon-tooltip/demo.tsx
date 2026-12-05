@@ -4,7 +4,7 @@ import { IconTooltip } from '@/registry/ui/icon-tooltip'
 
 export default function IconTooltipDemo() {
   return (
-    <span className="text-muted-foreground flex items-center gap-3 [&_svg]:size-4">
+    <span className="flex items-center gap-3">
       <IconTooltip content="Locked, so the AI won’t change it">
         <Lock aria-hidden />
       </IconTooltip>

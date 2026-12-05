@@ -16,13 +16,7 @@ export default function TextLinkOnACard() {
       <CardContent>
         <p className="text-muted-foreground">
           Three days, ten stops, and one very long{' '}
-          <TextLink
-            href="#river-walk"
-            className="focus-visible:ring-offset-card"
-          >
-            river walk at dusk
-          </TextLink>
-          .
+          <TextLink href="#river-walk">river walk at dusk</TextLink>.
         </p>
       </CardContent>
     </Card>

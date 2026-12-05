@@ -3,7 +3,7 @@ import { cva } from 'class-variance-authority'
 import { AlertSize, AlertVariant } from './types'
 
 export const alertVariants = cva(
-  'bg-card text-card-foreground border-border flex items-start rounded-lg border text-sm',
+  'bg-card text-card-foreground border-border [--surface:var(--card)] flex items-start rounded-lg border text-sm',
   {
     variants: {
       size: {
@@ -41,7 +41,7 @@ export const alertPresenceClassName = 'overflow-hidden'
 export const alertContentClassName = 'flex min-w-0 flex-1 flex-col gap-1'
 
 export const alertCloseButtonClassName =
-  'text-muted-foreground hover:bg-secondary hover:text-foreground focus-visible:ring-offset-card active:ring-offset-card -my-1.5 -mr-1.5'
+  'text-muted-foreground hover:bg-secondary hover:text-foreground -my-1.5 -mr-1.5'
 
 export const alertTitleClassName = 'font-sans font-medium'
 

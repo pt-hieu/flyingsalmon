@@ -21,7 +21,7 @@ export const dialogCloseSlotClassName = cn(
 
 export const dialogContentVariants = cva(
   cn(
-    'bg-popover text-popover-foreground border-border fixed inset-0 z-50 m-auto flex h-fit w-[calc(100%-(--spacing(8)))] flex-col gap-4',
+    'bg-popover text-popover-foreground border-border fixed [--surface:var(--popover)] inset-0 z-50 m-auto flex h-fit w-[calc(100%-(--spacing(8)))] flex-col gap-4',
     'max-h-[calc(100dvh-(--spacing(8)))] overflow-hidden rounded-xl border outline-hidden',
     'data-[state=open]:animate-floating-dialog-enter',
     'data-[state=closed]:animate-floating-dialog-exit',

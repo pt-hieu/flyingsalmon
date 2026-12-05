@@ -122,7 +122,7 @@ export const datePickerHiddenInputClassName =
   'pointer-events-none absolute inset-0 -z-10 size-full opacity-0'
 
 export const datePickerPanelClassName = cn(
-  'bg-popover text-popover-foreground border-border z-50 rounded-lg border p-3',
+  'bg-popover text-popover-foreground border-border z-50 [--surface:var(--popover)] rounded-lg border p-3',
   'origin-(--radix-popper-transform-origin) outline-hidden',
   'data-[state=open]:animate-floating-anchored-enter',
   'data-[state=closed]:animate-floating-anchored-exit',

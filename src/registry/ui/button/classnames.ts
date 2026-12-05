@@ -60,8 +60,7 @@ export const buttonVariants = cva(
       {
         size: ringedSizes,
         loading: false,
-        class:
-          'active:ring-offset-background active:ring-2 active:ring-offset-2',
+        class: 'active:ring-offset-surface active:ring-2 active:ring-offset-2',
       },
       {
         size: fieldSizes,

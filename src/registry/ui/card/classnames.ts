@@ -19,7 +19,7 @@ const aboveStretchedLinkVariants = {
 
 export const cardVariants = cva(
   cn(
-    'bg-card text-card-foreground border-border flex flex-col rounded-lg border',
+    'bg-card text-card-foreground border-border [--surface:var(--card)] flex flex-col rounded-lg border',
     'gap-(--card-spacing) py-(--card-spacing)',
   ),
   {
