@@ -19,9 +19,11 @@ export default function TableEmpty() {
       </TableHeader>
       <TableBody>
         <TableRow>
-          <TableCell colSpan={3} className="text-muted-foreground">
-            Nobody has joined this trip yet. Invite someone to start planning
-            together.
+          <TableCell colSpan={3}>
+            <p className="text-muted-foreground">
+              Nobody has joined this trip yet. Invite someone to start planning
+              together.
+            </p>
           </TableCell>
         </TableRow>
       </TableBody>
